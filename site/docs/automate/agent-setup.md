@@ -21,7 +21,7 @@ Setting up an agent means giving it standing instructions, choosing its jobs and
    - For agents with one job that runs on a cadence (Content Writer, Release Notes Writer), set a **First start rule**. Choose a **Cadence**: **Only when I run it**, **Every day**, **Every weekday**, **Every week** or **Custom** (a **Cron expression**). Then set the **Day**, **Start time** and **Timezone**.
 7. Click **Create agent**.
 
-<!-- CLIP: automate/agent-setup-form — fill the setup form for Social Manager, untick a job, click Create agent -->
+<video src="/assets/docs/automate/agent-setup-form.mp4" poster="/assets/docs/automate/agent-setup-form.jpg" autoplay muted loop playsinline aria-label="Setting up a Social Manager agent: the Standing instructions are typed, the job Repurpose what we publish is unticked, Create agent is clicked and the new agent shows Not activated"></video>
 
 If a **Before these jobs can work** box appears, it lists what is missing, with a link such as **Connect account**. You can still create the agent now. The jobs wait until the connection is done.
 
@@ -38,7 +38,7 @@ Clara opens the new agent's page. It shows **Not activated**. A job marked to ru
 3. Click **Activate agent**. Clara publishes every job and switches on its start rules. A message says "Agent activated."
 4. To stop the agent, click **Pause agent**. None of its jobs starts until you activate it again. Runs already in progress carry on.
 
-<!-- CLIP: automate/agent-activate — open an agent, click Activate agent, then Pause agent -->
+<video src="/assets/docs/automate/agent-activate.mp4" poster="/assets/docs/automate/agent-activate.jpg" autoplay muted loop playsinline aria-label="A Social Manager agent page: Activate agent is clicked and Status changes to Active, then Pause agent is clicked and the Activate agent button returns"></video>
 
 A job you paused on its own stays paused when you activate the agent, and Clara tells you how many jobs stay paused. Activating doesn't need every connection to be in place. A job without what it needs simply waits. Each job does need a **Trigger** step, and Clara names the job that doesn't have one.
 
@@ -98,7 +98,7 @@ The **Learning** tab holds what the agent uses to do better next time.
 
 Next to each lesson you can click **Edit text**, **Disable** or **Delete**.
 
-<!-- CLIP: automate/agent-learning — Learning tab, add a lesson with type Do more -->
+<video src="/assets/docs/automate/agent-learning.mp4" poster="/assets/docs/automate/agent-learning.jpg" autoplay muted loop playsinline aria-label="The Learning tab: a lesson is typed under Add a lesson, Type is set to Do more, Add is clicked and the lesson appears in Lessons with a Do more label"></video>
 
 ## Turn a workflow into an agent
 

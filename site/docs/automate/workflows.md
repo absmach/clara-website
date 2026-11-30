@@ -121,7 +121,7 @@ The Community Manager's job also uses a **Reply to a comment** block, which isn'
 
 The workflow pauses at this step and carries on later. A wait can last up to 30 days.
 
-<!-- CLIP: automate/workflow-wait-block — drag a Wait block between two blocks and set 2 days -->
+<video src="/assets/docs/automate/workflow-wait-block.mp4" poster="/assets/docs/automate/workflow-wait-block.jpg" autoplay muted loop playsinline aria-label="A workflow with Trigger, Generate content and Human review: a Wait block is dragged onto the canvas, connected between Generate content and Human review, 2 is typed in Days and Save is clicked; the block reads Waits 2 days"></video>
 
 ## Repeat an action for a list of items
 

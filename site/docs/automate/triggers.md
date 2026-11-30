@@ -22,7 +22,7 @@ Every workflow starts from its **Trigger** block. The trigger decides what sets 
 3. Fill in the settings that appear, then click **Save**.
 4. Click **Activate** (**Apply changes** if it already runs).
 
-<!-- CLIP: automate/trigger-how-it-starts — open the Trigger block and switch How it starts through the four options -->
+<video src="/assets/docs/automate/trigger-how-it-starts.mp4" poster="/assets/docs/automate/trigger-how-it-starts.jpg" autoplay muted loop playsinline aria-label="The Trigger block: How it starts is switched through When I ask, On a schedule, When something happens and From another app, then On a schedule is set to every week on Monday at 09:00 with the sentence Every Mon at 09:00 below"></video>
 
 For a job of an agent, the first option reads **On demand or on a schedule**. The times are set on the agent's **Jobs** tab under **Edit start rules**, and the block lists them under **Start rules**. The event and webhook options work the same way as for any workflow. See [Set up and manage an agent](/docs/automate/agent-setup).
 
@@ -56,7 +56,7 @@ A line under the fields describes the schedule in words, so you can check it. A 
    - For the calendar gap, **Start when nothing is planned for the next (days)**.
 4. Click **Save** and activate the workflow.
 
-<!-- CLIP: automate/trigger-event — choose The calendar has a gap and set the number of days -->
+<video src="/assets/docs/automate/trigger-event.mp4" poster="/assets/docs/automate/trigger-event.jpg" autoplay muted loop playsinline aria-label="The Trigger block set to When something happens: The calendar has a gap is chosen and the days field is set to 5"></video>
 
 Each event starts one run. A later step can use the details of the event, such as the published post, its channel and its link.
 
@@ -82,7 +82,7 @@ A webhook lets any tool that can send a web request start the workflow. You need
 4. Under **How to send a request**, click the copy button next to **Example**. Replace `YOUR_WEBHOOK_SECRET` with your secret.
 5. Send a request from your other tool. The workflow starts one run. **Recent deliveries** lists each request and its status.
 
-<!-- CLIP: automate/trigger-webhook — Configure webhook, the credentials appear, copy the example -->
+<video src="/assets/docs/automate/trigger-webhook.mp4" poster="/assets/docs/automate/trigger-webhook.jpg" autoplay muted loop playsinline aria-label="A published workflow with a webhook trigger: Configure webhook shows the Endpoint and Secret in the Copy these credentials now box, then the page scrolls to Example and the copy button is clicked"></video>
 
 This part is for whoever sets up the other tool. Send it to a developer.
 

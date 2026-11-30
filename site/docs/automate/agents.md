@@ -48,7 +48,7 @@ The library holds ready-made agents. Each one comes with jobs that already have 
 3. Click **Preview** on a card. A window shows each job of the agent. For each job you see **When** it starts, **What it does**, **You get** and **What needs you**. A **Needs:** line lists what must be connected first.
 4. Click **Close preview**, or **Set up agent** to start setting it up.
 
-<!-- CLIP: automate/agent-library-preview — scroll the Agent library, open Preview on Social Manager, switch between its jobs, close it -->
+<video src="/assets/docs/automate/agent-library-preview.mp4" poster="/assets/docs/automate/agent-library-preview.jpg" autoplay muted loop playsinline aria-label="The Agent library: the cards scroll, Preview opens on Social Manager, the job Fill calendar gaps is selected, and the preview closes"></video>
 
 The library has these agents:
 

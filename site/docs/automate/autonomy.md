@@ -24,7 +24,7 @@ External actions are the ones that leave Clara or change something outside it: p
 
 If you already have custom settings, the preset opens **Apply** *the preset name*?. It says how many custom settings it replaces. Click **Replace settings** to confirm or **Cancel**. Guardrails, pause and agent restrictions stay in place. For Autopilot, the window adds that Clara will publish posts, reply to comments, send newsletters, open pull requests and post in Slack without asking anyone first.
 
-<!-- CLIP: automate/autonomy-presets — click each preset card and confirm Replace settings -->
+<video src="/assets/docs/automate/autonomy-presets.mp4" poster="/assets/docs/automate/autonomy-presets.jpg" autoplay muted loop playsinline aria-label="The Autonomy settings: Autopilot, Assistant and Co-pilot are each chosen and Replace settings is clicked in the Apply window, ending on Co-pilot"></video>
 
 > **Note:** Creating an agent never turns Autopilot on. Agents made with **Describe it to Clara**, **Make a copy** or **Set up your marketing team** start with approval required for every action, whatever the preset. Their page says the preset name followed by "with stricter rules for this agent." An agent can only be stricter than the organization, never looser. Agents you set up with **Set up agent**, **Build your own** or **Existing workflow** follow the organization's preset, so on Autopilot they can publish without asking.
 
@@ -46,7 +46,7 @@ Each action has a **Mode**:
 2. Change the **Mode** of an action, for example **Publish to LinkedIn** to **Needs approval**.
 3. Click **Save settings** at the bottom of the form.
 
-<!-- CLIP: automate/autonomy-action-mode — search for publish, set one action to Needs approval, Save settings -->
+<video src="/assets/docs/automate/autonomy-action-mode.mp4" poster="/assets/docs/automate/autonomy-action-mode.jpg" autoplay muted loop playsinline aria-label="The Autonomy settings: publish is typed in Search actions, Publish to LinkedIn is set to Needs approval and Save settings is clicked"></video>
 
 ## Set a mode for a channel
 
@@ -91,7 +91,7 @@ The **Planning** part of the form sets how much Clara plans on its own. Clara pl
 2. A banner says "Autopilot is paused. Automatic items stay on the calendar and wait for you to resume."
 3. When you are ready, click **Resume autopilot**.
 
-<!-- CLIP: automate/autonomy-pause — click Pause autopilot, see the banner, click Resume autopilot -->
+<video src="/assets/docs/automate/autonomy-pause.mp4" poster="/assets/docs/automate/autonomy-pause.jpg" autoplay muted loop playsinline aria-label="The Autonomy settings: Pause autopilot is clicked and the amber banner Autopilot is paused appears, then Resume autopilot is clicked and the banner goes"></video>
 
 Pausing holds automatic actions for approval. It doesn't stop jobs from starting, and it doesn't undo work already done. To stop jobs from starting, also pause the agent. See [Set up and manage an agent](/docs/automate/agent-setup).
 
