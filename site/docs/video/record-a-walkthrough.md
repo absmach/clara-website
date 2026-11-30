@@ -90,7 +90,7 @@ Click **New recording** at the top to start over.
 
 **What if a button name is not found?** The step shows "Not found on the page. Pick a label from the list in the name field." Fix the name, or use **Run to here & inspect** to see the names on the page. If it is still missing at recording time, Clara skips the step and tells you.
 
-**Can I reuse a recording in several videos?** Yes. Open the recording and click **Use in a new video** each time you need it, until it expires after 30 days.
+**Can I reuse a recording in several videos?** Yes. Open the recording and click **Use in a new video** each time you need it.
 
 ## Next steps
 - [Make a video](/docs/video/make-a-video)

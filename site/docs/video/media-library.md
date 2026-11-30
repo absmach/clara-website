@@ -73,7 +73,7 @@ Click **Music** to see your music tracks. You can upload a track or, where it is
 
 **Where is my media library?** Under **Plays** → **Video**. The **Videos** tab holds videos and the **Music** tab holds tracks.
 
-**Where do my videos go, and for how long?** They stay in the library for 30 days. After that they show **Expired**. A video made in someone's private chat shows only to that person and to organization admins until the chat is shared.
+**Where do my videos go?** They stay in the library. A video made in someone's private chat shows only to that person and to organization admins until the chat is shared.
 
 **Can I upload my own video?** Yes. Click **Upload video** and choose an MP4 or MOV up to 150 MB.
 

@@ -60,8 +60,6 @@ Uploaded and composed tracks are added to your library, so you can use them agai
 
 **What formats can I upload?** MP3, WAV, M4A, AAC, OGG and FLAC, up to 30 MB and five minutes.
 
-**Why did my track disappear?** Tracks are kept for 30 days. After that they expire. Videos that used the track keep their own copy.
-
 ## Next steps
 - [Make a video](/docs/video/make-a-video)
 - [Plan, storyboard and changes](/docs/video/plan-and-revise)
