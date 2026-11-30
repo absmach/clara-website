@@ -97,9 +97,9 @@ See [Autonomy](/docs/automate/autonomy) and [Agents](/docs/automate/agents).
 
 **Where do I see what Clara did on its own?** In **Settings** → **Autonomy**, the **Decision log** lists what Clara did automatically. For one agent, open it and use its **Activity** tab.
 
-**Where do I get help?** Ask your organization admin. Tell them the exact message you saw.
+**Where do I get help?** For questions about your organization's setup, such as access, roles or connected accounts, ask your organization admin. For anything else, [contact the Clara team](/contact/) and choose **Support** as the topic. Include the exact message you saw and the page you were on.
 
-**A page shows an error I don't see here. What now?** Reload the page. If it comes back, copy the message and send it to your admin.
+**A page shows an error I don't see here. What now?** Reload the page. If it comes back, copy the message and [contact the Clara team](/contact/) with it.
 
 ## Next steps
 - [Sign in, sign up and password reset](/docs/account/sign-in)

@@ -66,8 +66,6 @@ Publishing a video is a separate approval in the Calendar. Attaching or approvin
 
 **Who can approve?** Organization admins only.
 
-**How long are videos kept?** For 30 days. After that they show **Expired**.
-
 **Can I post the video straight away?** No. Approving only lets you download it or attach it to a post. Publishing is a separate approval in the Calendar.
 
 ## Next steps
