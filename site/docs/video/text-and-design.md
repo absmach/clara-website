@@ -7,7 +7,7 @@ order: 7
 
 Captions and on-screen text are two separate switches. Design settings change the colours, fonts and animation. You set all of these before you click **Render video**.
 
-**Where to find it:** the **The plan** and **Storyboard** cards in the video chat.
+**Where to find it:** the plan and **Storyboard** cards in the video chat.
 
 ## Captions and on-screen text
 
@@ -23,6 +23,8 @@ Set both under **More options** when you create the video. See [Make a video](/d
 1. On **The plan**, find the scene.
 2. Change **On screen** for the text shown, or **Spoken line** for the narration.
 3. Click **Save scene**.
+
+You can edit these boxes until you click **Looks good**. After that, ask in the chat ("change the text of scene 2 to ...").
 
 <!-- CLIP: video/edit-scene-text — plan card: edit On screen, click Save scene -->
 

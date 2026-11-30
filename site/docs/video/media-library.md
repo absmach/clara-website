@@ -7,6 +7,8 @@ order: 1
 
 The Video studio is Clara's media library. Every video your team made with Clara or uploaded is under **Videos**. Every music track is under **Music**. Start here to find what you have, add your own, and begin a new video.
 
+A video made in someone's private chat shows only to that person and to organization admins until the chat is shared.
+
 **Where to find it:** sidebar → **Plays** → **Video** (in the **Studios** group). The page is titled **Video studio**. The sidebar keeps **Plays** highlighted. There is no separate sidebar entry.
 
 <!-- CLIP: video/open-studio — Plays page, click the Video card, land on the Video studio with the Videos tab -->
@@ -18,13 +20,13 @@ The **Videos** tab shows each video as a card. A card has a player, a title, sta
 The badges tell you where a video stands:
 
 - **In progress**: Clara is still planning, recording or rendering it.
-- **Needs review**: the video is finished but nobody has approved it yet.
+- **Needs review**: the video is waiting for you. Either it is finished and not approved yet, or Clara is waiting at the plan, voice or storyboard step.
 - **Ready**: the video is approved and can be downloaded.
 - **Failed**, **Cancelled** or **Expired**.
 - **Uploaded**: you added this file yourself.
 - **Square**, **Portrait** or **Landscape**: the shape of the video.
 
-On a card you can click **Open chat** (the chat where the video was made), **Approve**, **Download**, or the trash icon (**Delete video**). Deleting a video removes its files. Other versions of it are kept.
+On a card you can click **Open chat** (the chat where the video was made; shown only on videos you started), **Approve**, **Download**, or the trash icon (**Delete video**). Deleting a video removes its files. Other versions of it are kept.
 
 ## Find a video
 
@@ -47,7 +49,7 @@ If nothing matches, you see **No videos match**. A workspace with no videos show
 
 <!-- CLIP: video/upload-video — Upload video dialog: pick a file, type a title, Add video, new card appears -->
 
-An MP4 (H.264) plays everywhere. Clara keeps a MOV as it is, so it may not play in every browser.
+An MP4 plays everywhere. Clara keeps a MOV as it is, so it may not play in every browser.
 
 **You should see:** a new card. If an organization admin uploaded it, it is approved at once and shows **Ready**. If someone else uploaded it, the card shows **Needs review** and the message "Video added. It needs approval before it can be used in a post." An organization admin must approve it before it can be downloaded or used in a post. See [Approve, download and use a video](/docs/video/approve-and-download).
 
@@ -71,7 +73,7 @@ Click **Music** to see your music tracks. You can upload a track or, where it is
 
 **Where is my media library?** Under **Plays** → **Video**. The **Videos** tab holds videos and the **Music** tab holds tracks.
 
-**Where do my videos go, and for how long?** They stay in the library for 30 days. After that they show **Expired**.
+**Where do my videos go, and for how long?** They stay in the library for 30 days. After that they show **Expired**. A video made in someone's private chat shows only to that person and to organization admins until the chat is shared.
 
 **Can I upload my own video?** Yes. Click **Upload video** and choose an MP4 or MOV up to 150 MB.
 

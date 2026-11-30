@@ -51,7 +51,7 @@ Click **Add step** to add one. If a name is close to one Clara found, you see "D
 
 ### Check a step on the real page
 
-Click **Run to here & inspect** on a step. Clara runs steps 1 to that step on the site and lists what it finds under **Labels found after step N**. Then:
+Click **Edit** on a step, then click **Run to here & inspect**. Clara runs steps 1 to that step on the site and lists what it finds under **Labels found after step N**. Then:
 
 1. Under **What should happen next?**, describe the next part.
 2. Click **Draft next steps**.
@@ -86,7 +86,7 @@ Click **New recording** at the top to start over.
 
 **Is my password safe?** Clara saves it encrypted and never shows it again. Teammates can use the saved site without seeing the password.
 
-**What if a button name is not found?** Clara shows "not seen yet" on that step. Fix the name, or use **Run to here & inspect** to see the names on the page. If it is still missing at recording time, Clara skips the step and tells you.
+**What if a button name is not found?** The step shows "Not found on the page. Pick a label from the list in the name field." Fix the name, or use **Run to here & inspect** to see the names on the page. If it is still missing at recording time, Clara skips the step and tells you.
 
 **Can I reuse a recording in several videos?** Yes. Open the recording and click **Use in a new video** each time you need it, until it expires after 30 days.
 

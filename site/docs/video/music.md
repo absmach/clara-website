@@ -62,7 +62,7 @@ Uploaded and composed tracks are added to your library, so you can use them agai
 
 **Why did my track disappear?** Tracks are kept for 30 days. After that they expire. Videos that used the track keep their own copy.
 
-**Is composed music royalty-free?** Clara doesn't state the license terms for composed tracks. Check the terms of your agreement before you use one in a paid campaign. <!-- VERIFY: the license terms of composed music are not stated in the app; confirm with the product team -->
+**Is composed music royalty-free?** Clara doesn't say. Ask your organization admin which licence terms apply before you use a composed track in a paid campaign. <!-- VERIFY: the license terms of composed music are not stated in the app; confirm with the product team -->
 
 ## Next steps
 - [Make a video](/docs/video/make-a-video)

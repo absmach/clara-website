@@ -5,7 +5,7 @@ order: 2
 ---
 # Make a video
 
-Tell Clara what the video is about and where it will run. Clara plans it, you check the plan, and Clara records the voice and renders the video. You can bring screenshots or footage, have Clara record your product, or ask for an animated explainer with nothing to start from.
+Tell Clara what the video is about and where it will run. Clara plans it, you check the plan, and Clara records the voice and renders the video. You can bring screenshots or footage, have Clara record your product, or ask for an animated explainer with nothing to start from. Clara's agents can also make videos for you. You check and approve the result.
 
 **Where to find it:** sidebar → **Plays** → **Video** → **Create video**
 

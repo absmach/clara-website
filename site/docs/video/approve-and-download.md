@@ -22,7 +22,7 @@ When a video is finished, you review it, approve it and download it. An organiza
 
 On the Video studio grid, the same two steps are the buttons **Approve** and **Download** on the card.
 
-A video must be approved before it can be downloaded or attached to a post. Only organization admins can approve. Others see a tooltip: "Only organization admins can do this." If an agent made the video and your settings ask first, a hold message says why, for example "Your autonomy setting asks before approving videos."
+A video must be approved before it can be downloaded or attached to a post. Only organization admins can approve. On the studio grid the button is greyed out with the tooltip "Only organization admins can do this." On the card in the chat, you get a permission message. If an agent made the video and your settings ask first, a hold message says why, for example "Your autonomy setting asks before approving videos."
 
 ## Make a version for another channel
 
@@ -32,16 +32,16 @@ A video must be approved before it can be downloaded or attached to a post. Only
 
 <!-- CLIP: video/make-version — result card: Make a version for YouTube -->
 
-Clara keeps your lines, design and framing choices, and fits the video to the new shape and length. The chat says "Made a version for ... Review its plan, then render it." The original stays as it is. The new version starts at the plan, so check it and render it like any other video. Rendering uses render time.
+Clara keeps your lines, design and framing choices, and fits the video to the new shape and length. The chat says "Made a version for ... Review its plan, then render it." The original stays as it is. The new version starts at the plan, so check it and render it like any other video.
 
 ## Use a video in a post
 
 Approved videos appear in the video post plays: **YouTube video post**, **TikTok video post**, **Instagram Reel**, **Threads video post**, **X video post**, **LinkedIn video post**, **Facebook video post** and **Facebook Reel**. In the play's dialog, the **Video (optional)** field lists them. If you leave it on the default, Clara uses the newest approved video that suits. If there is none, Clara starts one for you to approve.
 
-You can also add a video to a draft in **My work**:
+You can also add a video to a video post draft in **My work** (the video post plays listed above):
 
 1. Open the draft. The **Video** panel shows **Incomplete** or **Video attached**.
-2. Click **Add a video**. If one is already attached, the button reads **Change video**.
+2. Click **Add a video**. Only people who can edit the draft see it. If one is already attached, the button reads **Change video**.
 3. Under **Approved video**, pick one.
 4. Click **Use this video**.
 
@@ -52,7 +52,7 @@ The panel also has these buttons:
 - **Remove**: detaches the video.
 - **Make a video for this**: opens **Create video** with the draft's idea filled in.
 - **Open in Videos**: opens the attached video.
-- **Rewrite for this video**: writes the text again for the attached video. It replaces your edits, so Clara asks you to confirm first.
+- **Rewrite for this video**: shown only when a video is attached and nothing blocks the draft. It writes the text again for the attached video. It replaces your edits, so Clara asks you to confirm first.
 
 ## Publish
 

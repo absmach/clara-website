@@ -7,7 +7,7 @@ order: 3
 
 Every video has its own chat. While Clara works, the chat shows cards you can read and edit. You check the plan, choose a voice, check the storyboard and then render. You can ask for changes at any point by typing them.
 
-**Where to find it:** open the chat of a video. Click **Open chat** on its card in **Plays** → **Video**, or you land there after **Run now**.
+**Where to find it:** open the chat of a video. Click **Open chat** on its card in **Plays** → **Video** (shown only on videos you started), or you land there after **Run now**.
 
 ## While Clara works
 
@@ -47,20 +47,18 @@ There is no preview of the finished video before **Render video**. The storyboar
 
 ## Ask for a change
 
-Type in the chat what you want: "make scene 2 shorter", "swap the voice" or "rewrite the opening line". Clara makes the change.
-
-Some changes cost narration or render time, such as recording the voice, composing music or rendering. For these Clara shows a bar that reads "Waiting for your go-ahead:" followed by what it is about to do. Click **Go ahead** to continue, or **Cancel** to drop it. Only the person who asked can click **Go ahead**.
+Type in the chat what you want: "make scene 2 shorter", "swap the voice" or "rewrite the opening line". Clara makes the change. If Clara suggests something that costs narration or render time, it shows a bar that reads "Waiting for your go-ahead:" with what it is about to do. Click **Go ahead** to continue, or **Cancel** to drop it. Only the person who asked can click **Go ahead**. The bar disappears after 30 minutes.
 
 <!-- CLIP: video/chat-change — type "make scene 2 shorter" in the video chat; the plan updates -->
 
-After the video is rendered, the card says "To change it, tell me what to change." A change to a finished video becomes a new version. The old one stays.
-
-If Clara recorded your product and the video has exactly one such recording, you also see:
+While the video is under review, if Clara recorded your product and the video has exactly one such recording, **Your recording** also shows:
 
 - **Record again**: records the same page with the same steps again.
 - **Change the steps**: type **What it should show instead** and click **Change the steps**. Clara drafts new steps for you to check before it records.
 
-Both show a go-ahead bar first.
+Both show a go-ahead bar first. On a finished video, ask for these in the chat.
+
+After the video is rendered, the card says "To change it, tell me what to change." A change to a finished video becomes a new version. The old one stays.
 
 ## Notes you may see
 
@@ -82,7 +80,7 @@ A failed video shows **That did not work**. A stopped one shows **Cancelled**. C
 
 **Why did my video get longer?** The narration needs more time than planned. The storyboard says so. Ask Clara to tighten the script to keep the original length.
 
-**Can I edit a scene's picture?** Not directly. You can edit the spoken line and the on-screen text on **The plan**. Ask in the chat if you want a different picture.
+**Can I edit a scene's picture?** Not directly. You can edit the spoken line and the on-screen text on the plan. Ask in the chat if you want a different picture.
 
 ## Next steps
 - [Narration and voices](/docs/video/narration-and-voices)

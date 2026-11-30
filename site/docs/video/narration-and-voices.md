@@ -29,7 +29,7 @@ On the storyboard, listen to each scene's player. If a scene needs a different l
 
 <!-- CLIP: video/narration-players — storyboard card scrolled to a scene with its narration player -->
 
-You can swap the voice later by asking in the chat ("use a calmer voice"). Clara may ask for your go-ahead first, then records the narration again.
+You can swap the voice later by asking in the chat ("use a calmer voice"). Clara records the narration again for the new voice.
 
 ## Narration and length
 
@@ -37,11 +37,11 @@ The narration decides how long the video is. If it needs more time than planned,
 
 The language of the narration is set by **Language** under **More options** when you create the video. See [Make a video](/docs/video/make-a-video).
 
-> **Note:** You need the Editor role or higher. Narration uses your organization's allowance, so you may hit a usage limit. The chat tells you when that happens.
+> **Note:** You need the Editor role or higher. Narration may count toward a usage limit. The chat tells you when that happens.
 
 ## FAQ
 
-**Can I use my own voice?** Not in the voice list. You can upload your own video with your voice on it. See [Media library: videos and music](/docs/video/media-library).
+**Can I use my own voice?** Clara doesn't record your voice. Choose a voice from the list, or click **No narration**.
 
 **Can I have no voice?** Yes. Click **No narration** on the voice card, or switch **Narration** to **Off** under **More options** when you create the video. The video then has text and music only.
 
