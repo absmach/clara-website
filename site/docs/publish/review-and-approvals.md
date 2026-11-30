@@ -84,10 +84,10 @@ Posting is held until the claims are acknowledged.
 ## Who can approve
 
 - **Organization admins** can approve posts to company accounts, videos, carousels and spend.
-- **Editors** write and schedule drafts, and can approve a draft in **My work** (this only records the approval). They can also approve posts to their own personal accounts. Elsewhere the button is greyed out with "Only organization admins can do this." In Calendar they do not see approve buttons for company accounts.
+- **Editors** write and schedule drafts, and can approve a draft in **My work** (this only records the approval). They can also approve posts to their own personal accounts.
+- For anything else, the button is greyed out with "Only organization admins can do this." In Calendar, Editors do not see approve buttons for company accounts.
 - **Viewers** can read only.
 - A post to a personal account can only be approved by the person who connected it, or someone they delegated approval to, and only if they turned publishing on for it. Admins cannot approve it for them.
-- Approving spend is also admin-only.
 - A workflow's **Draft reviews** are open to people who can manage that workflow.
 
 > **Note:** Administrators can let agents act without asking. Under **Settings** → **Autonomy**, items an agent approved on its own say "Automation authorized for …" instead of "Approved by …". Items that still need a person show **Needs approval**. See [Choose your level of autonomy](/docs/automate/autonomy).

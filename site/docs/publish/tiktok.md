@@ -7,7 +7,7 @@ order: 6
 
 TikTok asks you to make the final choices yourself before a video is posted. Clara shows a review page with a preview, your caption and each choice TikTok needs. Nothing is sent until you agree on that page.
 
-**Where to find it:** the link Clara gives you in chat when you ask for a TikTok draft. You can also open *your organization's address*/tiktok directly.
+**Where to find it:** Clara gives you a link to it in chat when you ask for a TikTok draft. You can also open *your organization's address* followed by /tiktok directly.
 
 You need a connected TikTok account and a video that you approved in Clara. To connect the account, see **Connectors**.
 

@@ -5,7 +5,7 @@ order: 8
 ---
 # Advertising
 
-Clara can draft an advertising campaign for you. Clara drafts the campaign, then you prepare it paused, review it and approve the spend. Approving spend does not turn the campaign on. Turning it on is a separate step.
+Clara drafts an advertising campaign for you. You prepare it paused, review it and approve the spend. Approving spend does not turn the campaign on. Turning it on is a separate step.
 
 **Where to find it:** sidebar → **Advertising**
 
@@ -68,7 +68,7 @@ Results that could not be collected show as unavailable, not as zero.
 
 ## FAQ
 
-**Will Clara spend money on its own?** No. Clara prepares campaigns paused. An organization admin approves the spend, and then someone enables it.
+**Will Clara spend money on its own?** No. Campaigns are prepared paused. An organization admin approves the spend, and then someone enables it.
 
 **How do I stop a campaign?** Open it and click **Pause campaign**.
 
