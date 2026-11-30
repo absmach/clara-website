@@ -5,7 +5,7 @@ order: 7
 ---
 # Competitors
 
-The Competitors page keeps a list of the companies you compete with. Clara reads their public websites, blogs, feeds and GitHub repositories, and shows what is new or changed. It reads public pages only. Add the Competitor Analyst agent and it watches them for you, reacts to their moves and sends a weekly digest.
+The Competitors page keeps a list of the companies you compete with. Clara reads their public websites, blogs, feeds and GitHub repositories, and shows what is new or changed. It reads public pages only.
 
 **Where to find it:** sidebar → **Plays** → category **Research** → **Competitors**. The card says **Open studio**.
 
@@ -20,7 +20,7 @@ The page is titled **Competitors**: "Who you compete with, what they've changed 
 5. Optional: add a **Description**.
 6. Click **Save**.
 
-The competitor appears in the registry with the status "Waiting for the first read". Adding a website also adds one monitored source for it, and Clara starts reading it.
+The competitor appears in the registry with the status "Waiting for the first read". Adding a website also adds one monitored source for it. Clara doesn't read it until you click **Sync** on that source (see Add a source below).
 
 <!-- CLIP: grow/competitors-add — Add competitor dialog: fill Name, Website, Relationship, Save; the card shows Waiting for the first read -->
 
@@ -34,7 +34,7 @@ The competitor appears in the registry with the status "Waiting for the first re
 
 Nothing is watched until you approve it.
 
-<!-- CLIP: grow/competitors-find — Reading where Clara found a suggestion under Suggested competitors, then clicking Approve -->
+<!-- CLIP: grow/competitors-find — Reading where Clara found a suggestion under Suggested competitors, with Approve and Dismiss beside it -->
 
 > **Note:** **Find competitors** shows only for people who may manage competitors for the organization or a product.
 
@@ -42,7 +42,7 @@ Nothing is watched until you approve it.
 
 Each competitor card shows its name, website, product and relationship, and a status line:
 
-- "Waiting for the first read"
+- "Waiting for the first read" (stays until the first **Sync**)
 - "Reading their site now"
 - "No new activity"
 - "N new or changed pages"
@@ -66,7 +66,7 @@ A source is a page, feed or repository Clara watches. A competitor can have seve
 
 The **Sources** tab lists each source with its **Type**, **Status** and **Last synced**. The actions are **Sync** (read it now), **Enable**, **Disable** and **Delete**. Use **Find a source** to search the list.
 
-When does Clara read a source? Right after you add it, whenever you click **Sync**, and when an agent that watches competitors runs, such as the **Competitor Analyst** agent. See [Build your marketing team](/docs/automate/agents).
+When does Clara read a source? When you click **Sync**, when you approve a suggested competitor, and when an agent that watches competitors runs, such as the **Competitor Analyst** agent. The agent can also watch competitors for you, react to their moves and send a weekly digest. See [Build your marketing team](/docs/automate/agents).
 
 ## Read the activity
 
@@ -84,7 +84,7 @@ The **Sync history** tab lists each read, with its result and how many pages it 
 
 ## FAQ
 
-**How often are competitors checked?** Clara reads a source when you add it, when you click **Sync**, and when an agent that watches competitors runs. There is no separate schedule on this page.
+**How often are competitors checked?** Clara reads a source when you click **Sync**, when you approve a suggested competitor, and when an agent that watches competitors runs. There is no separate schedule on this page.
 
 **Does Clara read private pages?** No. It reads public pages, feeds and repositories only.
 

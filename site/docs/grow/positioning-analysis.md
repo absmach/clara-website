@@ -36,7 +36,7 @@ The run page is titled **Competitive positioning analysis**, with your site "aga
 
 When it is done, the banner says "Done. All five documents are saved in **My work**."
 
-<!-- CLIP: grow/positioning-progress — The run page: steps tick off and the five document names become links -->
+<!-- CLIP: grow/positioning-progress — The run page of a finished analysis: all seven steps done and the five documents listed as links -->
 
 You can leave the page. The documents appear in **My work** as Clara writes them. Earlier runs are listed under **Recent analyses** on the play page.
 
