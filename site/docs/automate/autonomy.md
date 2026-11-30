@@ -8,7 +8,7 @@ popular: 6
 
 Agents and workflows do the work. Autonomy decides how much of it Clara may do without asking you first. You pick a preset for the whole organization, then keep approval where it matters: for one action, one channel or one product.
 
-**Where to find it:** sidebar → **Settings** (bottom of the sidebar) → **Autonomy**
+**Where to find it:** sidebar (bottom) → **Settings** → **Autonomy**
 
 > **Note:** Only organization admins can open this page. Everyone else is sent back to Home with "Only organization admins can manage autonomy settings."
 

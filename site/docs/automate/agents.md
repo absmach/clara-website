@@ -13,7 +13,7 @@ An agent has a name, a role, a goal and standing instructions. It has one or mor
 
 Once active, an agent starts its jobs on a schedule or when something happens, and sends the results to you for approval.
 
-> **Note:** An agent you create yourself isn't switched on. It shows **Not activated** until you click **Activate agent**. The one exception is **Set up your marketing team**, which activates its four agents for you (they still wait for your approval). See [Set up and manage an agent](/docs/automate/agent-setup).
+> **Note:** An agent you create yourself isn't switched on. It shows **Not activated** until you click **Activate agent**. The one exception is **Set up your marketing team**, which activates its four agents for you (they still wait for your approval). An agent made from an **Existing workflow** that was already running also starts active. See [Set up and manage an agent](/docs/automate/agent-setup).
 
 ## Set up your marketing team in one click
 
@@ -98,7 +98,7 @@ Turn a workflow you already have into an agent. Search for it and click **Use th
 
 ## FAQ
 
-**Why is my new agent "Not activated"?** Agents you create one by one aren't switched on. Open the agent and click **Activate agent** when you are ready. Until then none of its jobs starts by itself. You can still run a job once to test it.
+**Why is my new agent "Not activated"?** Agents you create from the library, by description or from scratch aren't switched on. Open the agent and click **Activate agent** when you are ready. Until then none of its jobs starts by itself. You can still run a job once to test it.
 
 **What is the difference between an agent and a workflow?** A workflow is a list of steps. An agent is a role that owns one or more workflows, called jobs, and gives them shared instructions and memory. A workflow can also run on its own, without an agent.
 
