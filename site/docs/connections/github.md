@@ -46,7 +46,7 @@ This part is only for people creating their own GitHub App. The terms below come
 
 Clara then says "GitHub connected: Clara now acts as" followed by the bot's name. The panel says "Pull requests and comments come from" that bot.
 
-<!-- CLIP: connections/github-app-steps — Open More options, Connection settings, click Connect a GitHub App…, show the three steps and the Copy buttons (use fake values) -->
+<video src="/assets/docs/connections/github-app-steps.mp4" poster="/assets/docs/connections/github-app-steps.jpg" autoplay muted loop playsinline aria-label="On the GitHub page, More options is opened and Connection settings is clicked. In the Connect GitHub dialog, Connect a GitHub App… is clicked, showing step 1 with the Homepage URL, Webhook URL and Setup URL, each with a Copy button. The dialog scrolls to step 2, Paste its details, and the fake App ID 123456 is typed."></video>
 
 The App stays installed until you disconnect GitHub. To go from an App back to signing in, disconnect GitHub first, then connect again. If GitHub shows "Suspended on GitHub. Unsuspend it to continue; Clara reconnects by itself.", unsuspend the App in GitHub.
 

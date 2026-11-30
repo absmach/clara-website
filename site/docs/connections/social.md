@@ -87,7 +87,7 @@ Personal Facebook profiles are not supported, only Pages. Facebook, Instagram, T
 
 Clara shows "Mastodon connected as *name*. Posting still requires approval." To add a second account, click **Add account** on the card's page. The current default stays selected.
 
-<!-- CLIP: connections/mastodon-connect — Click Connect on the Mastodon card, type the server name, click Continue to Mastodon -->
+<video src="/assets/docs/connections/mastodon-connect.mp4" poster="/assets/docs/connections/mastodon-connect.jpg" autoplay muted loop playsinline aria-label="On the Mastodon page, Connect is clicked and mastodon.social is typed into Mastodon server. Continue to Mastodon is clicked and Mastodon's own Login to mastodon.social page appears."></video>
 
 ## Bluesky
 

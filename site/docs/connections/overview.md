@@ -19,7 +19,7 @@ The page is titled **Connectors**, with the line "Connect the tools Clara works 
 
 On **All connectors** the cards are grouped under the same headings. Connected tools come first in each group. A **Google** card sits at the top. It connects several Google services with one sign-in (see [Google](/docs/connections/google)).
 
-<!-- CLIP: connections/overview-search-and-tabs — On the Connectors page, type "linkedin" in Find a connector…, clear it, then click the Connected and Publishing tabs -->
+<video src="/assets/docs/connections/overview-search-and-tabs.mp4" poster="/assets/docs/connections/overview-search-and-tabs.jpg" autoplay muted loop playsinline aria-label="On the Connectors page, linkedin is typed into Find a connector, which narrows the cards to LinkedIn and LinkedIn Ads. The search is cleared, then the Connected tab shows Nothing is connected yet and the Publishing tab shows the publishing connectors."></video>
 
 If nothing matches your search, you see "No connectors match". Click **Clear search**.
 
@@ -48,7 +48,7 @@ A tool's page shows its name and a status: **Connected**, **Needs attention** or
 - **Who can use this connector?**: admins always keep access. Under **Who can use this connector by default?** choose **All members** or **Only people granted below**. To give one person access, choose a **Person** and a **Role** (**Viewer** or **Manager**), then click **Grant access**. **Revoke** removes it. **Manager** lets that person change the connector's tools and access. **Viewer** lets them see and use it.
 - **More options**: **Connection settings** (for some tools), **Verify connection**, **Disconnect**, and jumps to **Accounts** and **Tools and access**.
 
-<!-- CLIP: connections/tool-page-tools-and-access — Open a connected tool's page, switch one tool to Disabled, click Save tools, then show Who can use this connector? set to Only people granted below -->
+<video src="/assets/docs/connections/tool-page-tools-and-access.mp4" poster="/assets/docs/connections/tool-page-tools-and-access.jpg" autoplay muted loop playsinline aria-label="On a custom connector's page, the first tool in the Tools list is switched from Enabled to Disabled and Save tools is clicked. The page then scrolls to Who can use this connector? and Who can use this connector by default? is changed from All members to Only people granted below."></video>
 
 ## Check a connection
 
