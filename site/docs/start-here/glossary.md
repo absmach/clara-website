@@ -30,7 +30,7 @@ Short definitions, in alphabetical order. Where a term has its own page, the ter
 - [**Skill**](/docs/context/skills). A reusable set of instructions that you can attach to a chat or a play.
 - [**Studio**](/docs/create/plays). A play that opens its own workspace page instead of a short setup dialog, such as **Competitors**.
 - [**Sync**](/docs/context/knowledge-sources). Clara reading a knowledge source again to pick up changes.
-- **Workflow.** <!-- TODO link: /docs/automate/workflows --> A step-by-step automation. It runs behind an agent, or on its own.
+- [**Workflow**](/docs/automate/workflows). A step-by-step automation. It runs behind an agent, or on its own.
 
 ## Status words in My work
 
