@@ -174,6 +174,11 @@ export function faqAccordions(html) {
   });
 }
 
+// Raw HTML in a page is limited to clips and comments. Anything else that looks like a tag, such as a
+// placeholder in quoted UI text ("Delete <name>?"), is shown as text instead of vanishing as an unknown element.
+const RAW_HTML = /^\s*(?:<!--[\s\S]*?-->\s*|<\/?(?:video|source|track)\b[^>]*>\s*)+$/i;
+export const keepOrEscapeHtml = text => (RAW_HTML.test(text) ? text : escapeHtml(text));
+
 export function renderMarkdown(body, page = {}) {
   const used = new Map();
   const marked = new Marked({
@@ -185,6 +190,9 @@ export function renderMarkdown(body, page = {}) {
         used.set(base, n + 1);
         const id = n ? `${base}-${n + 1}` : base;
         return `<h${depth} id="${id}">${text}</h${depth}>\n`;
+      },
+      html({ text }) {
+        return keepOrEscapeHtml(text);
       },
       link({ href, title, tokens }) {
         const text = this.parser.parseInline(tokens);
