@@ -7,21 +7,21 @@ order: 1
 
 Find the message you see, or the thing that did not happen, and follow the fix. Messages are quoted exactly as Clara shows them.
 
-**Where to find it:** this page. In the app, **Contact support** is in the menu at the bottom of the sidebar when your installation has a support address.
+**Where to find it:** this page.
 
 ## Signing in
 
 **"Incorrect identifier or password."** The email, username or password is wrong. Check for a typo, then use **Forgot password?** if you are unsure. See [Sign in, sign up and password reset](/docs/account/sign-in).
 
-**"Too many failed login attempts. Wait <time> before trying again with your existing password."** Wait the time shown, then try again.
+**"Too many failed login attempts. Wait *the time shown* before trying again with your existing password."** Wait the time shown, then try again.
 
 **"Sign-in is temporarily unavailable. Please try again shortly."** Clara could not check your details just now. Wait a minute and try again.
 
 **"That link may have expired or already been used. Request a new one from your profile."** Your password reset link is old or was already used. Open **Forgot password?** on the **Log in** page and send a new link.
 
-**"That verification link is invalid or has already been used."** The link in the email was already used, or it is not the full link. Copy the whole link from the email and try again. If it still fails, contact support.
+**"That verification link is invalid or has already been used."** The link in the email was already used, or it is not the full link. Copy the whole link from the email and try again. If it still fails, ask your organization admin.
 
-**There is no Sign up button.** Sign-up is closed on your installation. Ask an administrator to create an account for you.
+**There is no Sign up button.** Sign-up is closed for your Clara setup. Ask an administrator to create an account for you.
 
 ## Invitations
 
@@ -29,19 +29,21 @@ Find the message you see, or the thing that did not happen, and follow the fix. 
 
 **"This invitation could not be accepted. It may no longer be available."** The invitation expired, was revoked or was already used. Ask an admin to send a new one. See [Accept an invitation](/docs/account/invitations).
 
-**"Your invitation was sent to <email>. Use that address to see it."** You are creating an account. Use the address the invitation went to so the invitation shows up.
+**"Your invitation was sent to *your email address*. Use that address to see it."** You are creating an account. Use the address the invitation went to so the invitation shows up.
 
 ## Connections that stopped working
 
 Connected accounts live under **Connectors** in the sidebar.
 
-**The card says "Needs reconnecting".** The account's access expired or was removed. Open the connector, click **Reconnect** and sign in again. Then open the menu and click **Verify connection**. The page says "<Tool> needs to be reconnected before Clara can use it." until you do.
+**A social account shows the badge "Needs reconnecting".** The account's access expired or was removed. Open the connector, find the account row and click **Reconnect**. Sign in again and approve.
 
-<!-- CLIP: help/reconnect-verify — opening a connector that Needs reconnecting, clicking Reconnect and then Verify connection (optional) -->
+**A connector shows "*The tool* needs to be reconnected before Clara can use it."** Open the connector and click **Reconnect**. Then open the more options menu and click **Verify connection**.
 
-**"<Tool> wasn't connected: the login was cancelled or declined."** You closed the sign-in window or clicked cancel. Start the connection again and approve it. LinkedIn, X and Mastodon show a similar message.
+<!-- CLIP: help/reconnect-verify — opening a non-social connector with the red reconnect notice, clicking Reconnect and then Verify connection from the more options menu (optional) -->
 
-**"<Tool> wasn't connected: the sign-in took longer than 10 minutes. Connect again."** The sign-in timed out. Start again and finish within 10 minutes.
+**"*The tool* wasn't connected: the login was cancelled or declined."** You closed the sign-in window or clicked cancel. Start the connection again and approve it. LinkedIn, X and Mastodon show a similar message.
+
+**"*The tool* wasn't connected: the sign-in took longer than 10 minutes. Connect again."** The sign-in timed out. Start again and finish within 10 minutes.
 
 **"Google didn't grant everything it needs. Connect again and allow every permission listed."** Tick every permission box on Google's screen when you reconnect.
 
@@ -49,15 +51,15 @@ Connected accounts live under **Connectors** in the sidebar.
 
 Open **Calendar** and look at the card. A status of **Failed** or **Blocked** has a reason line. Common reasons:
 
-**"A tool this post needs is turned off on the <channel> connection. Turn it on in Connectors."** Open that connector and turn the tool on.
+**"A tool this post needs is turned off on the *channel* connection. Turn it on in Connectors."** Open that connector and turn the tool on.
 
 **"Reconnect this account before trying again."** The account's access ended. Reconnect it under **Connectors**, as above.
 
-**A personal profile "needs its owner's explicit consent before any publication".** The owner of the connection must click **Authorize publishing** on it. Saving a profile does not turn publishing on.
+**"The profile owner has paused publishing. Ask them to authorize it in Connectors."** The owner of that personal profile opens it in **Connectors** and clicks **Authorize publishing**. Saving a profile does not turn publishing on.
 
 **The item says "Needs approval".** A person has to approve it first. See [Review and share your work](/docs/publish/review-and-approvals).
 
-**"This piece changed since it was approved. It's waiting for approval again."** Someone edited the draft after approval. Approve it again.
+**"The draft changed since it was approved. Open it to review."** Someone edited the draft after approval. Open it, review it and approve it again.
 
 **"An action may have completed. Review its execution before retrying."** Clara could not tell whether the post went out. Check the channel before you retry, so you don't post twice.
 
@@ -77,7 +79,7 @@ See [Autonomy](/docs/automate/autonomy) and [Agents](/docs/automate/agents).
 
 ## A workflow or agent can't be started
 
-**Errors above the workflow canvas.** Clara lists what to fix, such as steps connected in a circle, or a job with no start. A job without a trigger says "Add a Trigger step to this job first". Add a **Trigger** step, then activate again.
+**Errors above the workflow canvas.** Clara lists what to fix, such as steps connected in a circle, or a job with no start. A workflow with no start says "Add a Trigger step so Clara knows when to start this workflow." On an agent's job, **Run once** is greyed out with "Add a Trigger step to this job first". Add a **Trigger** step, then activate again.
 
 ## Buttons are greyed out
 
@@ -95,9 +97,9 @@ See [Autonomy](/docs/automate/autonomy) and [Agents](/docs/automate/agents).
 
 **Where do I see what Clara did on its own?** In **Settings** → **Autonomy**, the **Decision log** lists what Clara did automatically. For one agent, open it and use its **Activity** tab.
 
-**Where do I get help?** Click your name at the bottom of the sidebar and choose **Contact support**, if it is there. Tell them the exact message you saw.
+**Where do I get help?** Ask your organization admin. Tell them the exact message you saw.
 
-**A page shows an error I don't see here. What now?** Reload the page. If it comes back, copy the message and send it to your admin or support.
+**A page shows an error I don't see here. What now?** Reload the page. If it comes back, copy the message and send it to your admin.
 
 ## Next steps
 - [Sign in, sign up and password reset](/docs/account/sign-in)

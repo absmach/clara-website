@@ -5,7 +5,7 @@ order: 1
 ---
 # Sign in, sign up and password reset
 
-You need a Clara account to use Clara. You create it with an email and a password, or with Google where your installation offers it. This page also covers a forgotten password and email verification.
+You need a Clara account to use Clara. You create it with an email and a password, or with Google where your Clara setup offers it. This page also covers a forgotten password and email verification.
 
 **Where to find it:** the **Log in** and **Create your account** pages. To log out, use the profile row at the bottom of the sidebar.
 
@@ -22,7 +22,7 @@ You need a Clara account to use Clara. You create it with an email and a passwor
 
 **You should see:** "Welcome! Check your email to verify your account." Clara signs you in and opens your organization's home. If you have no organization yet, Clara's first chat helps you create one or join one you were invited to.
 
-> **Note:** Sign-up may be closed on some installations. The **Sign up** link and **Sign in with Google** are then hidden. If you open the sign-up page anyway, you see "Sign-up is closed. Ask an administrator to create an account for you."
+> **Note:** Sign-up may be closed on some Clara setups. The **Sign up** link and **Sign in with Google** are then hidden. If you open the sign-up page anyway, you see "Sign-up is closed. Ask an administrator to create an account for you."
 
 ## Verify your email
 
@@ -42,7 +42,7 @@ Clara does not block you while your email is unverified. You are only stopped at
 
 After you log in, Clara opens the last organization you used, or the first one you belong to.
 
-> **Note:** If you type a wrong email, username or password, you see "Incorrect identifier or password." After too many failed attempts you see "Too many failed login attempts. Wait <time> before trying again with your existing password."
+> **Note:** If you type a wrong email, username or password, you see "Incorrect identifier or password." After too many failed attempts you see "Too many failed login attempts. Wait *the time shown* before trying again with your existing password."
 
 ## Reset a forgotten password
 
@@ -55,6 +55,8 @@ After you log in, Clara opens the last organization you used, or the first one y
 
 <!-- CLIP: account/forgot-password — clicking Forgot password? on the Log in page, entering an email, clicking Send reset link and reading the confirmation message -->
 
+The clip shows steps 1 to 3.
+
 **You should see:** "Password updated. Log in with your new password."
 
 ## Sign in with Google
@@ -62,7 +64,7 @@ After you log in, Clara opens the last organization you used, or the first one y
 1. On the **Log in** page, click **Sign in with Google**. On the sign-up page the button says **Continue with Google**.
 2. Choose your Google account and allow access.
 
-> **Note:** The Google button only shows when sign-up is open and Google sign-in is set up on your installation. If you don't see it, use your email and password.
+> **Note:** The Google button only shows when sign-up is open and Google sign-in is set up on your Clara setup. If you don't see it, use your email and password.
 
 ## Log out
 
@@ -73,11 +75,11 @@ After you log in, Clara opens the last organization you used, or the first one y
 
 ## FAQ
 
-**What if I did not get the verification or reset email?** Wait a few minutes and check your spam folder. Make sure you typed the address you signed up with. For a reset, go back to **Forgot password?** and send a new link. <!-- VERIFY: the app has no "resend verification email" button; confirm how a user gets a new verification email. -->
+**What if I did not get the verification or reset email?** Check your spam folder and that you typed the address you signed up with. For a password reset, go back to **Forgot password?** and send a new link. Clara can't send the verification email again. You can use Clara without it, and you only need a verified address to accept an invitation from your **Invitations** page. Ask your organization admin if you need help.
 
 **Can I sign in with a username?** Yes. **Email or username** accepts either one.
 
-**Why is there no Sign up button?** Sign-up is closed on your installation. Ask an administrator to create an account for you, or open the invitation link you were sent. See [Accept an invitation](/docs/account/invitations).
+**Why is there no Sign up button?** Sign-up is closed for your Clara setup. Ask an administrator to create an account for you, or open the invitation link you were sent. See [Accept an invitation](/docs/account/invitations).
 
 **What if my reset link says it expired?** Reset links expire, and each one works once. Go to **Forgot password?** and send yourself a new link. The page tells you "That link may have expired or already been used."
 

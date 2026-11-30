@@ -24,9 +24,8 @@ There are three roles. They are fixed.
 | Read content, campaigns and products | Yes | Yes | Yes |
 | Create and edit content, campaigns and skills | Yes | Yes | No |
 | Change settings, manage people, connect accounts and knowledge sources | Yes | No | No |
-| Approve and publish | Yes | No | No |
-
-<!-- VERIFY: approving and publishing are Admin-only by the role rules (the approvals and publishing capabilities need the manage action); confirm in the UI that an Editor cannot approve. -->
+| Approve videos, carousels and workflow review steps, and publish to the organization's connected accounts | Yes | No | No |
+| Approve other drafts, and publish to your own connected personal profile | Yes | Yes | No |
 
 A button you may not use is greyed out. Its tooltip says "You have view-only access. Ask an organization admin for the Editor role to do this." or "Only organization admins can do this."
 
@@ -36,14 +35,14 @@ A button you may not use is greyed out. Its tooltip says "You have view-only acc
 2. Enter the **Email address**.
 3. Choose the **Role**. **Editor** is selected by default.
 4. Under **Products they can access**, tick the products this person may see. Admins see every product, so this only matters for Editors and Viewers.
-5. Under **Their access to these products**, choose **Viewer: can read** or **Manager: can read, edit and share**.
+5. Under **Their access to these products**, choose **Viewer: can read** or **Manager: can read, edit and share**. If your organization has no products yet, this section is not shown.
 6. Click **Send invite**.
 
 <!-- CLIP: account/people-invite — clicking Invite someone, entering an email, choosing Editor and one product, and clicking Send invite -->
 
-**You should see:** "Invitation created for <email>. If it doesn't reach them, copy the invite link or resend it from Pending invitations." The person appears under **Pending invitations**.
+**You should see:** "Invitation created for *the email address*. If it doesn't reach them, copy the invite link or resend it from Pending invitations." The person appears under **Pending invitations**.
 
-If Clara could not send the email, the dialog says "Invitation created for <email>, but the email could not be sent." Click **Copy invite link**, send the link yourself, then click **Done**.
+If Clara could not send the email, the dialog says "Invitation created for *the email address*, but the email could not be sent." Click **Copy invite link**, send the link yourself, then click **Done**.
 
 > **Note:** Organization role and product access are separate. A private product is visible only to its members. You can only give access to products you manage yourself.
 
@@ -71,7 +70,7 @@ You can't remove yourself or change your own role. Your row says **You**. Ask an
 Each row under **Pending invitations** has three actions:
 
 - **Copy invite link:** copy a link you can send yourself. The person opens it, then signs in or creates an account with the invited email address.
-- **Resend:** send the email again. You see "Invitation sent again to <email>."
+- **Resend:** send the email again. You see "Invitation sent again to *the email address*."
 - **Revoke:** cancel the invitation. You see "Invitation revoked."
 
 > **Note:** Only admins manage members. Others see "Only organization admins can manage members."
@@ -80,7 +79,7 @@ Each row under **Pending invitations** has three actions:
 
 **What if the person never got the email?** Ask them to check spam. Then click **Resend**, or **Copy invite link** and send it yourself. They must use the address you invited. See [Accept an invitation](/docs/account/invitations).
 
-**What can a Viewer do?** Read content, campaigns and products they have access to. They can't create, edit, approve or change settings.
+**What can a Viewer do?** Viewers can read content, campaigns and products they have access to. They can't create, edit, approve or change settings.
 
 **Can I have more than one admin?** Yes. Choose **Admin** as the role. Having a second admin also means someone can change your role or remove you if needed.
 

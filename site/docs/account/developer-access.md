@@ -9,7 +9,7 @@ A token lets another AI app or a script use Clara on your behalf. For example, y
 
 **Where to find it:** sidebar → **Settings** → **MCP & developer access**. Only admins can manage tokens.
 
-The page is headed **Clara MCP server**. It shows the server address to give your app, then the list of tokens. Your app uses a token as a bearer token with that address.
+The page is headed **Clara MCP server**. It shows the server address to give your app, then the list of tokens. Paste the address and the token into your app's settings.
 
 ## Create a token
 
@@ -40,7 +40,7 @@ Clara shows the token once, under "Copy your new token now". Clara does not stor
 - **read:** see products, content, calendar, brand, knowledge, competitors, workflows, videos and usage.
 - **analyze:** run website audits, Search Console syncs, search ranking checks and competitor scans. These call outside services at your organization's cost.
 - **draft:** create and edit drafts, images and carousels, and schedule, move and comment on calendar items.
-- **produce:** start longer jobs that spend tokens, such as positioning analysis, music and demo recordings.
+- **produce:** start longer jobs, such as positioning analysis, music and demo recordings.
 - **manage:** delete content and videos, change workspace settings and autonomy, and pause or resume workflows.
 - **publish:** approve and publish content, and move approved calendar items.
 
@@ -57,7 +57,7 @@ The list shows each token's **Name**, **Token** (its first characters), **Scopes
 
 **You should see:** "Token revoked." Anything using the token stops working immediately.
 
-> **Note:** If you are not an admin, the page says "You do not have permission to manage MCP access. Ask an organization admin." If developer access is not turned on for your installation, the page says "MCP is disabled: server secret not configured." and the person who runs Clara needs to set it up.
+> **Note:** If you are not an admin, the page says "You do not have permission to manage MCP access. Ask an organization admin." If developer access is not turned on for your Clara setup, the page says "MCP is disabled: server secret not configured." and the person who runs Clara needs to set it up.
 
 ## FAQ
 

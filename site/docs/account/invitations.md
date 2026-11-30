@@ -11,13 +11,15 @@ An admin invites you to an organization by email. The invitation says which role
 
 ## Accept from the email link
 
-1. Open the link in the invitation email. The page **Join <organization>** opens and shows who invited you and the role you get ("as Editor", for example).
-2. If you are not signed in, click **Sign in**, or click **Create account** if you are new. Use the same email address the invitation was sent to. The sign-up form reminds you: "Your invitation was sent to <email>. Use that address to see it."
+1. Open the link in the invitation email. The page **Join** *the organization name* opens and shows who invited you and the role you get ("as Editor", for example).
+2. If you are not signed in, click **Sign in**, or click **Create account** if you are new. Use the same email address the invitation was sent to. The sign-up form reminds you: "Your invitation was sent to *your email address*. Use that address to see it."
 3. After you sign in or sign up, the invitation is accepted for you. If you were already signed in, click **Accept invitation**.
 
 <!-- CLIP: account/invitation-accept — opening an invitation link signed out, clicking Create account, filling in the form and landing in the organization after the invitation is accepted -->
 
-**You should see:** "You joined the organization." and the organization opens.
+The clip shows a new person using the email link.
+
+**You should see:** "You joined the organization." and the organization opens. If you created a new account, you see "Welcome! Check your email to verify your account." instead.
 
 Click **Decline** to turn the invitation down. If you are signed in with a different email than the one invited, click **Use another account** to sign out and sign in with the right one.
 

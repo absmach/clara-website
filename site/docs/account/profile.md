@@ -24,7 +24,7 @@ Your profile holds your personal details. It is the same in every organization y
 1. Edit **Full name**, **Username** or **Email**.
 2. Click **Save profile**.
 
-**You should see:** "Profile updated." If you changed your email, you see "Profile updated. Check <new email> to confirm your new email." The page shows "Pending confirmation: <new email>" until you click the link Clara sent to the new address. Until then your old email stays in use. After you confirm, you see "Email updated."
+**You should see:** "Profile updated." If you changed your email, you see "Profile updated. Check *your new email address* to confirm your new email." The page shows "Pending confirmation: *your new email address*" until you click the link Clara sent to the new address. Until then your old email stays in use. After you confirm, you see "Email updated."
 
 ## Change your password
 
@@ -39,10 +39,6 @@ Your profile holds your personal details. It is the same in every organization y
 ## Switch between light and dark
 
 Click the sun or moon button beside your name at the bottom of the sidebar.
-
-## Get help
-
-If your installation has a support address, **Contact support** appears in the same menu as **Profile** and **Log out**. It opens an email to that address. <!-- VERIFY: whether Contact support shows on the demo installation (needs a support address set). -->
 
 > **Note:** If your company signs you in through its own single sign-on, the name, username and email fields are greyed out and the **Password** card is hidden. A note says: "Your name, username and email are managed by your SSO provider."
 
