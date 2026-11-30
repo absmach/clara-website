@@ -14,8 +14,7 @@ Only organization admins can connect these. Sending an article still follows you
 ## Connect Notion
 
 1. Open the **Notion** card and click **Connect**.
-2. In the dialog "Connect Notion", click **Continue to Notion**.
-3. Sign in to Notion and choose the pages and databases Clara may use.
+2. Sign in to Notion and choose the pages and databases Clara may use.
 
 Clara can then read the pages and databases you shared with it, as knowledge. In Notion, a page you didn't share stays invisible to Clara.
 
@@ -36,7 +35,7 @@ There are two kinds of WordPress site, each with its own card.
 ### A site on WordPress.com
 
 1. Open the **WordPress (hosted)** card and click **Connect**.
-2. Click **Continue to WordPress (hosted)** and sign in to WordPress.com.
+2. Sign in to WordPress.com and approve Clara.
 
 ### A site on your own server
 

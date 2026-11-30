@@ -9,14 +9,13 @@ Clara writes your newsletter issues. Your email platform sends them. Connect Mai
 
 **Where to find it:** sidebar → **Connectors** → **Publishing** → **Mailchimp** or **listmonk**
 
-Only organization admins can connect an email platform. Gmail is a different tool, for one-to-one outreach drafts. See [Google](/docs/connections/google).
+Only organization admins can connect an email platform. Handing over an issue needs the Editor role. Gmail is a different tool, for one-to-one outreach drafts. See [Google](/docs/connections/google).
 
 ## Connect Mailchimp
 
 1. Open the **Mailchimp** card and click **Connect**.
-2. In the dialog "Connect Mailchimp", click **Continue to Mailchimp**.
-3. Sign in to Mailchimp and approve Clara.
-4. Click **More options**, then **Verify connection**.
+2. Sign in to Mailchimp and approve Clara.
+3. Click **More options**, then **Verify connection**.
 
 <!-- CLIP: connections/mailchimp-connect-verify — Click Connect on the Mailchimp card, then (after sign-in) open More options and click Verify connection -->
 
@@ -42,18 +41,16 @@ On the connection's page, under **Tools**, you can switch each action on or off.
 
 ## Hand over a newsletter issue
 
-1. Open the newsletter issue from **My work**.
-2. In the email platform section, check **Email platform**. If nothing is connected yet, you see a link, "Connect listmonk or Mailchimp".
-3. Tick the lists to send to. Optionally set **Sender name**, **Reply-to address** and **Template**.
+1. Open the newsletter issue from **My work**. The hand-over appears once the issue has been generated.
+2. In the side panel, find **Send with your email platform**. If you connected both Mailchimp and listmonk, choose the **Email platform**. If nothing is connected, you see a link, "Connect listmonk or Mailchimp".
+3. Tick the lists to send to. For Mailchimp you can also set **Sender name** and **Reply-to address**. **Template** shows when the platform has templates.
 4. Click **Push as draft**. It shows as a draft in the email platform. Later it says **Update the draft**.
 5. To schedule it, set **Send at** and **Timezone**, then click **Schedule**. Mailchimp accepts :00, :15, :30 or :45 minutes.
 6. Click **Cancel schedule** to undo a schedule, or **Send test to me** to receive a test.
 
 The section shows the status, such as "Not handed over yet" or "Scheduled for" and the time, and an **Open in** link to the campaign.
 
-> **Note:** Scheduling and sending are external actions. For Mailchimp, scheduling needs approval first. listmonk has no approval step in Clara, so what it can do depends on what its API user may do. Sending always stays with the email platform.
-
-<!-- VERIFY: whether the newsletter hand-over section appears on every newsletter draft or only on issues of a certain type -->
+> **Note:** You start every hand-over yourself, and Clara adds no approval step of its own. What it may do is what your email platform allows (for listmonk, the API user's role). Scheduling is a button you click, so only people who should be able to schedule should have the Editor role. Sending always stays with the email platform.
 
 ## FAQ
 
@@ -65,5 +62,5 @@ The section shows the status, such as "Not handed over yet" or "Scheduled for" a
 
 ## Next steps
 - [Connections overview](/docs/connections/overview)
-- [Choose your level of autonomy](/docs/automate/autonomy)
+- [Knowledge sources](/docs/context/knowledge-sources)
 - [Review and share your work](/docs/publish/review-and-approvals)

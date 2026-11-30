@@ -18,7 +18,7 @@ Each channel or group has a **Product context**: **Organization only**, or one o
 ### Connect Slack
 
 1. Open the **Slack** card and click **Connect**.
-2. In the dialog "Connect Slack", click **Continue to Slack** and approve Clara.
+2. Approve Clara on Slack's sign-in page.
 
 ### Let Clara listen in Slack
 
@@ -32,8 +32,8 @@ Further down the page, **Let Clara listen in Slack** shows **On** or **Off**. Wh
 **Engagement** has three levels:
 
 - **Only when tagged**: Clara answers only when someone mentions her.
-- **React when relevant**: Clara may also react to relevant messages.
-- **Reply when relevant**: Clara may also reply to relevant messages nobody tagged her in.
+- **React when relevant**: Clara may also react to a message that looks like marketing talk.
+- **Reply when relevant**: Clara may also answer a relevant question nobody tagged her in.
 
 You can change a channel's level later in its row, or remove it with the trash icon. To change the signing secret, click **Update**. **Turn off** stops listening.
 
@@ -52,7 +52,9 @@ If Clara says "Add these bot scopes to your Slack app, then grant them", add the
 
 Members ask Clara by tagging her or typing `/clara` in the picked channels.
 
-**Link your Discord account.** Discord doesn't tell Clara who you are. Until you link, Clara gives only general advice and drafts nothing.
+### Link your Discord account
+
+Discord doesn't tell Clara who you are. Until you link, Clara gives only general advice and drafts nothing.
 
 1. Under **Your Discord account**, click **Get a link code**.
 2. Within ten minutes, type `/clara-link` followed by the code in a channel Clara is in.
@@ -64,14 +66,14 @@ Members ask Clara by tagging her or typing `/clara` in the picked channels.
 1. In Telegram, ask @BotFather for a new bot with `/newbot` and copy the token.
 2. Open the **Telegram** card, click **Connect**, paste the **Bot token** and click **Connect Telegram**.
 3. Follow **Set up Telegram**. Under **Your Telegram account**, click **Link your account** and press Start in the chat with the bot.
-4. Use the **Add @<bot name> to a group** link to add the bot to your group.
+4. Use the **Add @*bot name* to a group** link to add the bot to your group.
 5. In the group, an admin of your organization types `/clara_here`. Then pick the group's product on the page.
 
 Members ask Clara with `/clara` or by replying to her messages in the added groups.
 
 ## Microsoft Teams
 
-Teams needs a bot made in Microsoft's Azure portal. It has its own longer setup in Clara's documentation.
+Teams needs a bot made in Microsoft's Azure portal, so setup has more steps than the others.
 
 1. Open the **Microsoft Teams** card, click **Connect** and enter the **Microsoft App ID**, **Directory (tenant) ID** and **Client secret**. Click **Connect Microsoft Teams**.
 2. Follow **Set up Microsoft Teams**. Paste the messaging address Clara shows into the Azure bot, add the Teams channel to the bot, and make a Teams app that uses the bot.

@@ -9,19 +9,19 @@ One Google sign-in connects every Google service Clara can use. You tick the ser
 
 **Where to find it:** sidebar → **Connectors** → **Google** card (at the top of **All connectors**)
 
-Only organization admins can connect Google. Everyone else can see what is connected.
+Only organization admins can connect Google. Others can see what is connected unless an admin limited the connector to chosen people.
 
 ## Connect Google
 
 1. Open the **Google** card. The page lists **Google products**, each with its own card.
-2. Click **Connect** at the top right. The dialog "Connect Google" opens.
-3. Tick the services Clara may use. The main choices are **Search Console**, **Google Analytics** and **Google Ads**. Open **Other Google services** for **Gmail**, **Google Calendar** and **YouTube**. **Google Drive** is listed too when it is switched on for your Clara.
+2. Click **Connect** at the top right. The dialog "Connect Google" opens. If the button reads **Setup required**, the Google application isn't set up yet (see below).
+3. Tick the services Clara may use. The main choices are **Search Console**, **Google Analytics** and **Google Ads**. Open **Other Google services** for **Gmail**, **Google Calendar** and **YouTube**. **Google Drive** is listed among the main choices when it is switched on for your Clara.
 4. Click **Connect Google** and sign in on Google's page. Approve the permissions it shows.
 5. Back in Clara, each service you ticked has its own card on the page.
 
-Each service in the dialog shows its state: **Connected**, **Permission required**, **Reconnect required**, **Provider unavailable**, **Needs attention**, **Setup required** or **Not connected**. To add a service later, click **Connect** again (the dialog and its button now read **Reconnect Google**) and tick it. Click **Remove** next to a service to drop only that one.
+Each service in the dialog shows its state: **Connected**, **Permission required**, **Reconnect required**, **Provider unavailable**, **Needs attention**, **Setup required**, **Choose Ads customer** or **Not connected**. To add a service later, click **Connect** again and tick it. Once every Google service is on, the dialog reads **Reconnect Google**. Click **Remove** next to a service to drop only that one.
 
-<!-- CLIP: connections/google-connect-dialog — Click the Google card, click Connect, tick Search Console, click Connect Google; stop at Google's sign-in page -->
+<!-- CLIP: connections/google-connect-dialog — Click the Google card, click Connect, tick Search Console, stop before clicking Connect Google -->
 
 > **Note:** Google may show a screen saying the app isn't verified, or limit which accounts can sign in. That depends on Google's review of the app, and Clara can't change it. If Google asks to choose a YouTube channel, choose the one you want.
 
@@ -77,14 +77,12 @@ Drive is listed only when it is switched on for your Clara. Clara reads only the
 1. Connect Google with **Google Drive** ticked, then open the **Google Drive** card.
 2. Under **Selected files**, click **Choose files in Google Drive**.
 3. In Drive, select the files and choose **Open with Clara**.
-4. On the page "Add selected Drive files to Clara", choose the **Clara workspace** and click **Check selected files**.
-5. Check the list. Choose **Knowledge for**: **Organization** or one of your products. Click **Add these files**.
+4. On the page "Add selected Drive files to Clara", choose the **Clara workspace** and click **Check selected files**. Only workspaces where you are an admin, and where the connected Google account is the same one, are offered. You can add up to 20 files at a time.
+5. Check the list on "Confirm selected files". Choose **Knowledge for**: **Organization** or a product you manage. Click **Add these files**, or **Cancel**.
 
 To stop Clara reading a file, click **Remove selection** next to it. Clara saves its own output to My Drive only after approval.
 
 <!-- CLIP: connections/drive-add-selected-files — On the Add selected Drive files to Clara page, choose the workspace, click Check selected files, then Add these files -->
-
-<!-- VERIFY: how the file selection looks inside Google Drive (Open with Clara menu item), which happens on Google's side and needs a Drive-enabled demo workspace -->
 
 ## FAQ
 

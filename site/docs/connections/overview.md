@@ -25,7 +25,7 @@ If nothing matches your search, you see "No connectors match". Click **Clear sea
 
 ## Who can connect
 
-Everyone in your organization can see the Connectors page and what is connected. Only organization admins can connect, reconnect, disconnect or change a tool. For everyone else the buttons are greyed out, and hovering says "Only organization admins can do this."
+By default everyone in your organization can see the Connectors page and what is connected. An admin can limit a connector to chosen people (see below), and people who aren't chosen then don't see its card. Only organization admins can connect, reconnect, disconnect or verify a tool. For everyone else those buttons are greyed out, and hovering says "Only organization admins can do this." A person with the **Manager** role on a connector can also change its tools and access.
 
 Publishing accounts for LinkedIn and X work a little differently. Admins connect the company accounts, and Editors and Admins can connect their own profile. See [Social publishing accounts](/docs/connections/social).
 
@@ -34,7 +34,7 @@ Publishing accounts for LinkedIn and X work a little differently. Admins connect
 ## Connect a tool
 
 1. Open the tool's card.
-2. Click **Connect** at the top right. What happens next depends on the tool. Most open a dialog titled "Connect" followed by the tool's name. You then sign in with the tool, paste a token, or fill in a few details.
+2. Click **Connect** at the top right. Most tools take you straight to the tool's own sign-in page, where you approve Clara. Tools that need details from you (a token, a site address) or an application set up first open a dialog titled "Connect" followed by the tool's name.
 3. Follow the steps for that tool on its page in this section.
 
 When the connection is saved, the status next to the tool's name changes to **Connected**.
@@ -45,7 +45,7 @@ A tool's page shows its name and a status: **Connected**, **Needs attention** or
 
 - **Details**: **Authentication** (how it is connected), **Provider** and **Enabled tools** (for example "4 of 6"). When Clara has used the connection, a line says "Last worked" with the time. If the last attempt failed, you also see "Last failed" with the reason.
 - **Tools**: the actions Clara may use through this connection. Each has a button that reads **Enabled** or **Disabled**. Click it to switch, then click **Save tools**. A search box appears when there are more than 10.
-- **Who can use this connector?**: admins always keep access. Under **Who can use this connector by default?** choose **All members** or **Only people granted below**. To give one person access, choose a **Person** and a **Role** (**Viewer** or **Manager**), then click **Grant access**. **Revoke** removes it.
+- **Who can use this connector?**: admins always keep access. Under **Who can use this connector by default?** choose **All members** or **Only people granted below**. To give one person access, choose a **Person** and a **Role** (**Viewer** or **Manager**), then click **Grant access**. **Revoke** removes it. **Manager** lets that person change the connector's tools and access. **Viewer** lets them see and use it.
 - **More options**: **Connection settings** (for some tools), **Verify connection**, **Disconnect**, and jumps to **Accounts** and **Tools and access**.
 
 <!-- CLIP: connections/tool-page-tools-and-access — Open a connected tool's page, switch one tool to Disabled, click Save tools, then show Who can use this connector? set to Only people granted below -->
@@ -53,6 +53,8 @@ A tool's page shows its name and a status: **Connected**, **Needs attention** or
 ## Check a connection
 
 Click **More options**, then **Verify connection**. Clara checks right now that the tool still accepts the connection, and shows the result at the top of the page.
+
+LinkedIn and X don't have **Verify connection** or a page-level **Disconnect**. Each of their accounts shows its last successful request under **Account activity & recovery**, and has its own **Disconnect**.
 
 ## Disconnect a tool
 
@@ -66,7 +68,7 @@ You can connect the tool again at any time.
 
 ## Fix a connection that needs attention
 
-A tool shows **Needs attention** when the tool turned down Clara's access, for example because a password changed or the access expired. Its page says "<Tool> needs to be reconnected before Clara can use it." and gives the reason.
+A tool shows **Needs attention** when the tool turned down Clara's access, for example because a password changed or the access expired. Its page says "*Tool* needs to be reconnected before Clara can use it." (with the tool's name) and gives the reason.
 
 1. Open the tool's page.
 2. Click **Reconnect** at the top right and sign in again, or paste a fresh token.
@@ -76,7 +78,7 @@ If it still fails, the page shows the reason from the tool. Fix that first, for 
 
 ## Add your own tool
 
-On **All connectors** and **Team & tools**, an admin can click **Add custom OpenAPI or MCP connection**.
+For developers: you can connect a tool Clara doesn't list. On **All connectors** and **Team & tools**, an admin can click **Add custom OpenAPI or MCP connection**.
 
 1. Choose **OpenAPI spec** or **MCP server**.
 2. For an OpenAPI spec, enter a **Name**, a **Description** and a **Base URL**. Then upload a JSON or YAML file, link to one with **Or import spec by URL**, or paste it into **Or paste OpenAPI spec**. Click **Create connector**.

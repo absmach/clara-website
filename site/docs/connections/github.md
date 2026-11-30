@@ -13,20 +13,17 @@ Only organization admins can connect GitHub.
 
 There are two ways to connect:
 
-- **Sign in with GitHub.** The quickest way. Clara uses your GitHub account.
+- **Sign in with GitHub.** The quickest way. Clara uses the GitHub account that approves it, so draft pull requests show that person as the author.
 - **Your own GitHub App.** Pull requests and replies to review comments come from the App's bot instead of a person. Use it for a shared, named identity.
 
 ## Sign in with GitHub
 
 1. Open the **GitHub** card and click **Connect**.
-2. In the dialog "Connect GitHub", click **Continue to GitHub**.
-3. Approve Clara on GitHub.
+2. Approve Clara on GitHub's sign-in page.
 
-If the dialog says "Connection setup is required. Ask your Clara operator to configure the application.", the person who runs your Clara has to set it up first. An admin can also paste their own app's **Client ID** and **Client Secret** under the advanced setup in the dialog.
+If a dialog opens instead and says "Connection setup is required. Ask your Clara operator to configure the application.", the person who runs your Clara has to set it up first. An admin can also paste their own app's **Client ID** and **Client Secret** under the advanced setup in the dialog.
 
 GitHub's own rules still apply: Clara can only see repositories the account you signed in with can see.
-
-<!-- VERIFY: which identity opens pull requests when GitHub is connected with OAuth (the signed-in person versus another identity); the code confirms only the GitHub App case, where PRs come from the App's bot -->
 
 ## Choose repositories to read
 
@@ -40,14 +37,16 @@ See [Knowledge sources](/docs/context/knowledge-sources) for how it is read.
 
 ## Use your own GitHub App
 
-1. In the **GitHub** dialog, find the line "Connect your own GitHub App so pull requests come from Clara, and so it can answer review comments." Click **Connect a GitHub App…**. If GitHub is already connected, the button reads **Switch to a GitHub App…**.
+This part is only for people creating their own GitHub App. The terms below come from GitHub.
+
+1. Click **More options**, then **Connection settings**. In the dialog, find the line "Connect your own GitHub App so pull requests come from Clara, and so it can answer review comments." Click **Connect a GitHub App…**. If GitHub is already connected, the button reads **Switch to a GitHub App…**.
 2. Step 1, "Create the App on GitHub": in GitHub, go to Settings, then Developer settings, then GitHub Apps, then New GitHub App. Enter the **Homepage URL**, **Webhook URL** and **Setup URL** from Clara. Each has a **Copy** button. Leave Callback URL empty and tick "Redirect on update". Give it the permissions Clara lists: Contents, Pull requests and Issues (read and write), and Metadata (read), and the events it names. Set a webhook secret and generate a private key.
 3. Step 2, "Paste its details": enter the **App ID**, paste the **Private key** (the .pem text, or choose the file) and enter the **Webhook secret**. Click **Save**.
-4. Step 3, "Install it on your repositories": click **Install** followed by the App's name, choose the repositories of your websites, and GitHub sends you back to Clara. If it doesn't, click **I've installed it, check again**.
+4. Step 3, "Install it on your repositories": click **Install** followed by the App's short name (its slug), choose the repositories of your websites, and GitHub sends you back to Clara. If it doesn't, click **I've installed it, check again**.
 
 Clara then says "GitHub connected: Clara now acts as" followed by the bot's name. The panel says "Pull requests and comments come from" that bot.
 
-<!-- CLIP: connections/github-app-steps — Open the GitHub dialog, click Connect a GitHub App…, show the three steps and the Copy buttons (use fake values) -->
+<!-- CLIP: connections/github-app-steps — Open More options, Connection settings, click Connect a GitHub App…, show the three steps and the Copy buttons (use fake values) -->
 
 The App stays installed until you disconnect GitHub. To go from an App back to signing in, disconnect GitHub first, then connect again. If GitHub shows "Suspended on GitHub. Unsuspend it to continue; Clara reconnects by itself.", unsuspend the App in GitHub.
 
@@ -57,7 +56,7 @@ The App stays installed until you disconnect GitHub. To go from an App back to s
 
 **Sign in or GitHub App: which should I use?** Sign in is quicker and fine for reading repositories. Choose a GitHub App when pull requests should come from a named bot, or when Clara should answer review comments.
 
-**Who shows as the author of a pull request?** With a GitHub App, the App's bot. With sign in, see the note above; it is not confirmed here.
+**Who shows as the author of a pull request?** With sign in, the GitHub account that connected Clara. With a GitHub App, the App's bot. Choose a GitHub App when pull requests should come from a shared, named identity.
 
 **Which repositories can Clara read?** Only those you choose with **Select repos to ingest**, from the ones the connected account or App can access.
 

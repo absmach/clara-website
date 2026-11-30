@@ -37,7 +37,7 @@ For LinkedIn you can also open **Use a separate app for personal profiles**, add
 
 1. Open the LinkedIn card and click **Connect**.
 2. In the dialog "Connect LinkedIn", click **Connect LinkedIn account**.
-3. Sign in on LinkedIn in the tab that opens.
+3. Sign in on LinkedIn. You come back to Clara.
 4. Back in Clara, under **Company page**, choose **Choose a page**, pick your page, and click **Connect selected page**.
 
 The account now shows under **Company accounts**.
@@ -59,7 +59,7 @@ For LinkedIn you can ask for extra access first. Open **Optional LinkedIn access
 Each profile under **My accounts** shows "Your profile" and either "Publishing authorized · Each draft still needs approval" or "Publishing paused · Owner consent required". It has these buttons:
 
 - **Authorize publishing** lets Clara publish posts you approve. **Pause publishing** stops it. Turning it on again needs fresh approval of pending posts.
-- **Manage access** opens "Who can use your profile?". Choose the **Teammates who can schedule posts**. Tick **Also allow these teammates to approve and publish posts** only if they may approve for you. Changing access means earlier publication approvals no longer count.
+- **Manage access** opens "Who can use your profile?". Choose the **Teammates who can schedule posts**. Tick **Also allow these teammates to approve and publish posts** only if they may approve for you. Click **Save access**. Changing access means earlier publication approvals no longer count.
 - **My voice & expertise** saves your **Role**, **Expertise**, **Audience**, **Voice**, **Topics you want to discuss** and **Personal experiences Clara may use**, so drafts sound like you. Click **Save my profile**.
 - **Draft a post** starts a draft for your profile. Choose a **Product context**, say what you want to contribute, and click **Prepare draft**.
 - **Reconnect** appears when access expired. **Disconnect** removes the profile, and planned posts will need a new connection and approval.
@@ -85,7 +85,7 @@ Personal Facebook profiles are not supported, only Pages. Facebook, Instagram, T
 2. Enter the **Mastodon server**, for example mastodon.social, and click **Continue to Mastodon**.
 3. Approve Clara in Mastodon.
 
-Clara shows "Mastodon connected as <name>. Posting still requires approval." To add a second account, click **Add account** on the card's page. The current default stays selected.
+Clara shows "Mastodon connected as *name*. Posting still requires approval." To add a second account, click **Add account** on the card's page. The current default stays selected.
 
 <!-- CLIP: connections/mastodon-connect — Click Connect on the Mastodon card, type the server name, click Continue to Mastodon -->
 
@@ -94,14 +94,14 @@ Clara shows "Mastodon connected as <name>. Posting still requires approval." To 
 1. Click **Connect** on the Bluesky card.
 2. Enter your **Bluesky handle or DID** and click **Continue to Bluesky**. Approve Clara there.
 
-If that isn't offered, open **Advanced: app password**. In Bluesky, go to Settings, then Privacy and security, then App passwords, and add one called Clara. Enter your **Handle** and the **App password**, then click **Connect with app password**. Never use your account password.
+To use an app password instead, open **Advanced: app password**. In Bluesky, go to Settings, then Privacy and security, then App passwords, and add one called Clara. Enter your **Handle** and the **App password**, then click **Connect with app password**. Never use your account password.
 
 ## Pinterest and TikTok
 
-- **Pinterest**: click **Connect** and **Continue to Pinterest**. If the dialog asks for them, an admin enters a **Client ID** and **Client Secret** first.
-- **TikTok**: click **Connect** and sign in. TikTok videos are reviewed before they are sent. The review page shows "I reviewed this video and agree to send it to this TikTok account." and a **Publish to TikTok** button. On the card, **Options** lets you turn on **Read performance stats** and **Upload to TikTok drafts**. Each reconnects TikTok to ask for more permission.
+- **Pinterest**: click **Connect** and approve Clara on Pinterest's sign-in page. If a dialog asks for them first, an admin enters a **Client ID** and **Client Secret** first.
+- **TikTok**: click **Connect** and sign in with the TikTok account. On the card, **Options** has **Upload to TikTok drafts** and **Read performance stats**. Both are off until you click **Turn on**, which reconnects TikTok to ask for the extra permission. **Upload to TikTok drafts** lets Calendar send an approved video to the account's TikTok inbox as a draft. You finish and post it in TikTok. Until TikTok audits your organization's TikTok app, TikTok limits who can use it and keeps direct posts private.
 
-<!-- VERIFY: where a member opens the TikTok review page from (route /tiktok exists; no link found on the TikTok card) -->
+> **Note:** Connecting a channel never publishes anything. Every post still needs approval, and each personal profile also needs its owner's consent.
 
 ## FAQ
 
