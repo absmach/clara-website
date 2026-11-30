@@ -37,7 +37,7 @@ In a play's dialog, **Include images** has three choices:
 2. In "Regenerate this image", leave the box empty to make it again from the same plan, or describe the change, for example "warmer colours, a closer view".
 3. Click **Regenerate**.
 
-<!-- CLIP: create/images-regenerate — Post images: Regenerate, describe "warmer colours, a closer view", Regenerate, new image appears -->
+<video src="/assets/docs/create/images-regenerate.mp4" poster="/assets/docs/create/images-regenerate.jpg" autoplay muted loop playsinline aria-label="On a LinkedIn post draft, Regenerate under the image opens the Regenerate this image dialog. The text warmer colours, a closer view is typed and Regenerate is clicked, then the new, warmer image replaces the old one."></video>
 
 ## Use your own image
 
