@@ -30,8 +30,8 @@ On a card you can click **Open chat** (the chat where the video was made), **App
 
 1. Open the **Videos** tab.
 2. Type in **Find a video** to search titles.
-3. Narrow the list with **Status**, **Product** and **Source**. **Source** has **All videos**, **Made with Clara** and **Uploaded**.
-4. Click **Clear filters** when you want the full list again.
+3. Narrow the list with **Status** (**All**, **In progress**, **Needs review**, **Ready**, **Failed**), **Product** and **Source**. **Source** has **All videos**, **Made with Clara** and **Uploaded**.
+4. To see everything again, set the filters back to **All** and **All products** and **All videos**. When nothing matches, click **Clear filters**.
 
 <!-- CLIP: video/filter-videos — use the Status filter on the Videos tab, then clear it -->
 
