@@ -65,7 +65,9 @@ Community Manager also has a **Comments** tab, with the comments it has found. B
 3. Open the **Activity** tab. The run appears at the top and updates by itself while it works.
 4. When the run finishes, click **Open draft 1** (and **Open draft 2**, and so on) to read what it wrote. Click **Details & review** to open the run in the workflow.
 
-<!-- CLIP: automate/agent-run-once — Jobs tab, click Run once, switch to Activity, open the draft -->
+<video src="/assets/docs/automate/agent-run-once.mp4" poster="/assets/docs/automate/agent-run-once.jpg" autoplay muted loop playsinline aria-label="The Content Writer agent: the Jobs tab with Run once, then the Activity tab where a run waiting for review shows, and Open draft 1 opens its draft"></video>
+
+If the job already has a run waiting for your review, **Run once** shows "This trigger already has a run in progress. Open its activity to continue." Open the run from **Activity** and review it first.
 
 **Run once** works even if the agent is not activated. Clara then publishes the job with its start rules off and runs it once. The agent stays inactive, so nothing else runs. If a job has no **Trigger** step, **Run once** is disabled and says "Add a Trigger step to this job first".
 

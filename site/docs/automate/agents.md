@@ -74,10 +74,10 @@ Click **New agent**. The window has four tabs.
 
 1. In **Describe it to Clara**, type what you want taken off your plate. Say where the work happens and how often. For example: "Post a weekly roundup of our GitHub releases on LinkedIn every Friday".
 2. Or click one of the examples: **Share weekly releases**, **Write helpful articles** or **Follow competitors**.
-3. Clara answers with a proposal: a name, a role, a goal, instructions, the product, and each job with when it starts. If a job needs an account that isn't connected, a **Connect account** link appears next to it.
+3. Clara may ask a question first, for example which GitHub repository to use for **Share weekly releases**. Answer it in the same chat. Then Clara answers with a proposal: a name, a role, a goal, instructions, the product, and each job with when it starts. If a job needs an account that isn't connected, a **Connect account** link appears next to it.
 4. Click **Create agent**. Or click **Change something** and tell Clara what to change.
 
-<!-- CLIP: automate/describe-agent — click an example prompt in the New agent window, the proposal appears, then Create agent -->
+<video src="/assets/docs/automate/describe-agent.mp4" poster="/assets/docs/automate/describe-agent.jpg" autoplay muted loop playsinline aria-label="The New agent window on Describe it to Clara: the example Write helpful articles is clicked, Clara prepares the agent, and the proposal scrolls down to Create agent and Change something"></video>
 
 The proposal ends with "Not activated · Approval required". The new agent is yours to edit, and it asks for approval before every action.
 

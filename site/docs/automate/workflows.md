@@ -57,7 +57,7 @@ The quickest way to start is to describe what you want.
 4. Check every block. Click one to see its settings.
 5. Click **Save**, then **Activate** (or **Publish job** for an agent's job).
 
-<!-- CLIP: automate/workflow-build-with-clara — Build with Clara, type a request, the blocks appear, Save, Activate -->
+<video src="/assets/docs/automate/workflow-build-with-clara.mp4" poster="/assets/docs/automate/workflow-build-with-clara.jpg" autoplay muted loop playsinline aria-label="A new workflow: Build with Clara is opened, the request is typed, Clara designs a Trigger, Generate content and Human review, then Save and Activate are clicked and the header reads Active"></video>
 
 Clara may ask you a question first. Answer it in the same panel. The canvas changes only when Clara has a design for you, and nothing is saved until you click **Save**.
 
@@ -142,7 +142,7 @@ Add a **Human review** block after the step that writes the draft. The run stops
 3. Click **Approve draft** to let the run go on. Click **Revise with feedback** to ask Clara to rewrite it. It is reviewed again afterwards, up to five times.
 4. Click **Reject draft** to leave this draft out while the run goes on. Click **Reject and stop the run** to end the run and close its other waiting drafts.
 
-<!-- CLIP: automate/workflow-draft-reviews — Draft reviews, click Approve draft -->
+<video src="/assets/docs/automate/workflow-draft-reviews.mp4" poster="/assets/docs/automate/workflow-draft-reviews.jpg" autoplay muted loop playsinline aria-label="The workflow Activity tab with a draft under Draft reviews: Approve draft is clicked and the draft shows as approved"></video>
 
 > **Note:** Approving a draft does not publish it. Add a **Plan publication** step after the review to put it on the Calendar.
 
