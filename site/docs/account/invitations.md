@@ -15,7 +15,7 @@ An admin invites you to an organization by email. The invitation says which role
 2. If you are not signed in, click **Sign in**, or click **Create account** if you are new. Use the same email address the invitation was sent to. The sign-up form reminds you: "Your invitation was sent to *your email address*. Use that address to see it."
 3. After you sign in or sign up, the invitation is accepted for you. If you were already signed in, click **Accept invitation**.
 
-<video src="/assets/docs/account/invitation-accept.mp4" poster="/assets/docs/account/invitation-accept.jpg" autoplay muted loop playsinline aria-label="Opening an invitation link while signed out, clicking Create account, filling in the form with the invited email already shown, and landing in Acme Corp with the welcome message"></video>
+<video src="/assets/docs/account/invitation-accept.mp4" poster="/assets/docs/account/invitation-accept.jpg" autoplay muted loop playsinline aria-label="Opening an invitation link while signed out, clicking Create account, filling in the form with the invited email already shown, and landing on the Acme Corp home"></video>
 
 The clip shows a new person using the email link.
 
@@ -29,7 +29,7 @@ Click **Decline** to turn the invitation down. If you are signed in with a diffe
 2. Each pending invitation shows the organization, who invited you ("Invited by ...") and the role.
 3. Click **Accept**, or **Decline**.
 
-<video src="/assets/docs/account/invitations-page-accept.mp4" poster="/assets/docs/account/invitations-page-accept.jpg" autoplay muted loop playsinline aria-label="Clicking Accept on a pending invitation on the Invitations page; &quot;Invitation accepted. Welcome to the organization.&quot; shows"></video>
+<video src="/assets/docs/account/invitations-page-accept.mp4" poster="/assets/docs/account/invitations-page-accept.jpg" autoplay muted loop playsinline aria-label="Clicking Accept on a pending invitation on the Invitations page and landing on the organization home"></video>
 
 **You should see:** "Invitation accepted. Welcome to the organization." If there is nothing waiting, the page says "No pending invitations".
 

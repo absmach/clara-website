@@ -18,7 +18,7 @@ An organization is a workspace. It has its own products, people, connected accou
 5. Optional: add a **Description**.
 6. Click **Create**.
 
-<video src="/assets/docs/account/org-create.mp4" poster="/assets/docs/account/org-create.jpg" autoplay muted loop playsinline aria-label="Opening the organization switcher, clicking Create organization, typing a name and identifier, clicking Create and landing in the new organization's first chat with &quot;Organization created.&quot;"></video>
+<video src="/assets/docs/account/org-create.mp4" poster="/assets/docs/account/org-create.jpg" autoplay muted loop playsinline aria-label="Opening the organization switcher, clicking Create organization, typing a name and identifier, clicking Create and landing in the new organization's first chat"></video>
 
 **You should see:** "Organization created." You open the new organization. As its first admin, you start in Clara's first chat, which asks about your company.
 

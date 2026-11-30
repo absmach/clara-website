@@ -53,7 +53,7 @@ The list shows each token's **Name**, **Token** (its first characters), **Scopes
 1. Find the token and click **Revoke**.
 2. In "Revoke this token?", click **Revoke token**.
 
-<video src="/assets/docs/account/mcp-revoke-token.mp4" poster="/assets/docs/account/mcp-revoke-token.jpg" autoplay muted loop playsinline aria-label="Clicking Revoke on the Claude Desktop token and confirming with Revoke token; &quot;Token revoked.&quot; shows and the list is empty"></video>
+<video src="/assets/docs/account/mcp-revoke-token.mp4" poster="/assets/docs/account/mcp-revoke-token.jpg" autoplay muted loop playsinline aria-label="Clicking Revoke on the Claude Desktop token and confirming with Revoke token; the token leaves the Active list"></video>
 
 **You should see:** "Token revoked." Anything using the token stops working immediately.
 

@@ -15,7 +15,7 @@ Your profile holds your personal details. It is the same in every organization y
 2. Use a PNG, JPEG or WebP image up to 5 MB.
 3. Check the preview, then click **Upload**. Click **Cancel** to pick another image.
 
-<video src="/assets/docs/account/profile-avatar.mp4" poster="/assets/docs/account/profile-avatar.jpg" autoplay muted loop playsinline aria-label="Choosing a PNG image in the Profile picture box, clicking Upload, and seeing &quot;Profile picture updated.&quot; with the new picture in the sidebar"></video>
+<video src="/assets/docs/account/profile-avatar.mp4" poster="/assets/docs/account/profile-avatar.jpg" autoplay muted loop playsinline aria-label="Choosing a PNG image in the Profile picture box and clicking Upload, ending with the new picture in the sidebar"></video>
 
 **You should see:** "Profile picture updated."
 
@@ -32,7 +32,7 @@ Your profile holds your personal details. It is the same in every organization y
 2. Enter a **New password** and **Confirm new password**. Use at least 12 characters.
 3. Click **Update password**.
 
-<video src="/assets/docs/account/profile-password.mp4" poster="/assets/docs/account/profile-password.jpg" autoplay muted loop playsinline aria-label="Filling in Current password, New password and Confirm new password (shown as dots) and clicking Update password; &quot;Password updated.&quot; shows"></video>
+<video src="/assets/docs/account/profile-password.mp4" poster="/assets/docs/account/profile-password.jpg" autoplay muted loop playsinline aria-label="Filling in Current password, New password and Confirm new password (shown as dots) and clicking Update password; the fields clear"></video>
 
 **You should see:** "Password updated."
 

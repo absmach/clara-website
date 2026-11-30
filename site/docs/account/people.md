@@ -52,7 +52,7 @@ If Clara could not send the email, the dialog says "Invitation created for *the 
 2. Pick a new role in **Member role**.
 3. Click **Save role**.
 
-<video src="/assets/docs/account/people-change-role.mp4" poster="/assets/docs/account/people-change-role.jpg" autoplay muted loop playsinline aria-label="Opening a member's three-dot menu, choosing Viewer, clicking Save role; &quot;Member role updated.&quot; shows and the badge reads Viewer"></video>
+<video src="/assets/docs/account/people-change-role.mp4" poster="/assets/docs/account/people-change-role.jpg" autoplay muted loop playsinline aria-label="Opening a member's three-dot menu, choosing Viewer, clicking Save role and seeing the badge change to Viewer"></video>
 
 **You should see:** "Member role updated."
 
