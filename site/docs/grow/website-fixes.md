@@ -5,9 +5,9 @@ order: 5
 ---
 # Fixes and pull requests
 
-For some findings Clara can prepare the change itself. You see exactly what would change, check the result, and then Clara opens a draft pull request on GitHub. Nothing is merged or deployed until you do it.
+A pull request is GitHub's way of proposing a change for review. For some findings Clara can prepare the change itself. You see exactly what would change, check the result, and then Clara opens a draft pull request on GitHub. Nothing is merged or deployed until you do it.
 
-**Where to find it:** sidebar → **Plays** → **Improve website visibility** → your website → **Recommendations** → **Prepare change**
+**Where to find it:** global search → **Website visibility** → your website (or **My work** → the website)
 
 ## Before you start
 
@@ -39,7 +39,7 @@ If the recommendation can't be changed automatically, the status is **Manual cha
 The page title is the pull request title, or "Source change". It shows:
 
 - **Changes**: the exact lines that would change in your repository.
-- **Site build**: whether Clara built your site before and after the change. A table headed "On the built page" compares the title, meta description, canonical address, main heading and similar values before and after. It also lists **Pages the change reaches**. A page that changes without being meant to is marked "also changed".
+- **Site build**: whether Clara built your site before and after the change. A table headed "On the built page" compares values such as the page title, the short description search engines show (meta description), the preferred address of the page (canonical) and the main heading, before and after. It also lists **Pages the change reaches**. A page that changes without being meant to is marked "also changed".
 - **Expected effect** and **Checks**, each showing Ran, Failed or Not run.
 - **Uncertainties**: what Clara couldn't check. High-impact ones are in red. Read these first.
 - **Pull request**: the title and text that Clara will use on GitHub.
@@ -58,7 +58,7 @@ If there is more than one **Versions** number, you can open each and compare.
 
 Your approval is for the version shown. If Clara prepares a newer version, that one needs its own review.
 
-> **Note:** Opening a pull request needs permission to use the organization's GitHub connection. Without it the button is disabled.
+> **Note:** Opening a pull request needs the Editor role and permission to use the organization's GitHub connection. Without them the button is disabled.
 
 > **Note:** Clara changes only page content and templates inside the folders you allow, never build, dependency, CI or secret files. Every change goes through a draft pull request that you review.
 
@@ -80,7 +80,7 @@ A merge isn't a deployment. Clara rechecks the live page 10 minutes, 1, 6, 24 an
 1. In **Talk to Clara about this change**, type a question, for example "Why this title?"
 2. Or ask for something different, for example "Do the same for every project page."
 3. A change you ask for becomes a new version to review. Once a pull request is open, Clara adds your change to it as a new commit.
-4. To start over, click **Prepare again** under **Prepare again**. It reads the repository and the latest check again and drafts a new version.
+4. To start over, go to the **Prepare again** panel and click **Prepare again**. It reads the repository and the latest check again and drafts a new version.
 
 <!-- CLIP: grow/fix-chat — Typing a question in Talk to Clara about this change and reading the answer -->
 

@@ -7,7 +7,7 @@ order: 2
 
 The overview is the first page of a website. It shows how the website did in its latest check and what to do next. The page title is the website address, and it has three tabs: **Overview**, **Recommendations** and **History & trends**.
 
-**Where to find it:** sidebar → **Plays** → **Improve website visibility** → click your website. See [Improve website visibility](/docs/grow/website-visibility).
+**Where to find it:** global search → **Website visibility** → your website (or **My work** → the website)
 
 ## Start or stop a check
 
@@ -22,11 +22,11 @@ If a check stops, the page says "The last check stopped." with the reason and a 
 ## Read the overview
 
 1. **Google search performance** shows **Clicks**, **Times shown**, **Click rate** and **Average position** for the last 28 days, compared with the 28 days before. Hover the info icon on a tile for what it means. For average position, lower is better. Without Search Console you see "See how people find you on Google" and **Connect Search Console**. Checks work without it.
-2. **Page speed** has a **Mobile** and **Desktop** switch. It shows the scores **Performance**, **Accessibility**, **Best practices** and **SEO**, and three measures from real visitors: **Loading** (good is 2.5 seconds or less), **Responding to taps** (200 ms or less) and **Layout stability** (0.1 or less). Small sites often have no real-visitor data yet. That is common and is not a bad score.
+2. **Page speed** has a **Mobile** and **Desktop** switch. It shows four scores from one test load that Clara runs itself: **Performance**, **Accessibility**, **Best practices** and **SEO**. It also shows three measures from real visitors, when Google has them: **Loading** (good is 2.5 seconds or less), **Responding to taps** (200 ms or less) and **Layout stability** (0.1 or less). Small sites often have no real-visitor data yet. That is common and is not a bad score.
 3. **Site health** shows the number of open issues and a bar by priority: **Fix first**, **Important** and **Worth doing**. **Fix first** can stop search engines reaching or showing pages. Below it, "Since the previous check" counts what was fixed, what is new and what came back. "Came back" means it was fixed before and the check found it again.
 4. **What to do next** lists the top actions, each with a priority badge. Click **All recommendations** to see the rest.
 
-<!-- CLIP: grow/overview-tour — The Overview tab scrolling from the Google search tiles down through Page speed and Site health to What to do next -->
+<!-- CLIP: grow/overview-tour — The Overview tab scrolling from the Google search performance area down through Page speed and Site health to What to do next -->
 
 <!-- CLIP: grow/overview-speed-toggle — Clicking Mobile then Desktop in the Page speed panel -->
 

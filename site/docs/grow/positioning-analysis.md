@@ -9,7 +9,7 @@ Clara reads your website and your competitors' websites, then writes five docume
 
 **Where to find it:** sidebar → **Plays** → category **Research** → **Competitive positioning analysis**
 
-The card has an **Analyze** badge. It means the play analyses information and sends nothing anywhere.
+The play page shows an **Analyze** badge next to the title. It means the play analyses information and changes or sends nothing.
 
 > **Note:** Clara writes these from public web pages. They aren't checked against your product knowledge, so read them before you rely on them.
 
@@ -21,7 +21,7 @@ The card has an **Analyze** badge. It means the play analyses information and se
 4. In **Your website**, leave the default (your organization's website) or enter another address.
 5. Click **Run now**.
 
-<!-- CLIP: grow/positioning-run — Play page: type three competitor sites, Run now -->
+<!-- CLIP: grow/positioning-run — Play page with three competitor sites typed in, the cursor resting on Run now -->
 
 > **Note:** Running the play needs the Editor role. You may hit a usage limit. If you start it from a private chat, the documents are private to you.
 

@@ -5,7 +5,7 @@ order: 1
 ---
 # Improve website visibility
 
-Clara reads your website, checks what search engines and AI answer engines can understand, and turns what it finds into a short list of things to fix, with the evidence for each. Every check writes a report, and Clara keeps the history so you can see what changed.
+Clara reads your website, checks what search engines and AI answer engines can understand, and turns what it finds into a short list of things to fix, with the evidence for each. Every check writes a report, and Clara keeps the history so you can see what changed. Set it to run weekly and Clara checks and reports on its own.
 
 **Where to find it:** sidebar → **Plays** → category **Research** → **Improve website visibility**
 
@@ -15,7 +15,7 @@ The checks cover three goals:
 - **AEO** (answer engine optimisation): being quoted as the answer when someone asks an assistant a question.
 - **GEO** (generative engine optimisation): being understood and cited by AI assistants that write their own answers.
 
-You don't pick one. Clara groups its findings under five topics that cover all three: **Technical setup**, **Content**, **Answering questions**, **Clarity about who you are** and **Speed**. See [Recommendations](/docs/grow/recommendations).
+You don't pick one. Clara groups its findings under five topics. **Technical setup**, **Content** and **Speed** mostly help SEO. **Answering questions** helps AEO. **Clarity about who you are** helps AI assistants describe you correctly (GEO). See [Recommendations](/docs/grow/recommendations).
 
 Clara only reads your site. It never changes it. The one way a change can reach your site is a draft pull request that you review and merge yourself. See [Fixes and pull requests](/docs/grow/website-fixes).
 
@@ -29,17 +29,17 @@ Clara only reads your site. It never changes it. The one way a change can reach 
 6. In the **GitHub** step, connect GitHub and choose the **Repository behind the website** and the **Base branch** if you want Clara to propose fixes as draft pull requests. Otherwise click **Skip and start**. If you connected something, the button reads **Finish and start**.
 7. You land on the website's page with the message "The first check has started." The check takes a few minutes. See [Your website overview](/docs/grow/visibility-report).
 
-<!-- CLIP: grow/visibility-start — Plays > Improve website visibility: type example.com, Next, Skip for now, Skip and start, then the website page with the first check running -->
+<!-- CLIP: grow/visibility-start — Plays > Improve website visibility: type a website that is already set up, see already has its page, click Open it, and land on its overview -->
 
 If the website is already set up, the dialog shows "already has its page" with an **Open it** button. Existing websites also appear under "Or open one you already check".
 
-> **Note:** Running the play needs the Editor role. Connecting Google or GitHub is for organization admins. If you aren't one, the step says the service "isn't connected. An organization admin connects it on the Connections page; you can skip this for now."
+> **Note:** Running the play needs the Editor role. Connecting Google or GitHub is for organization admins. If you aren't one, the step says the service "isn't connected. An organization admin connects it on the Connectors page; you can skip this for now."
 
 > **Note:** A website belongs to a product. People without access to that product can't see it. See [Product page and product access](/docs/context/product-page).
 
 ## See all your websites
 
-Search for **Website visibility** in the global search, or open it from the **Plays** card. The page is called **Websites**: "How search engines and AI assistants see your websites, and what to do about it."
+Search for **Website visibility** in the global search to open the **Websites** page. You can also open one website from **My work**, or from the **Improve website visibility** card (the setup dialog lists your websites under "Or open one you already check"). The page is called **Websites**: "How search engines and AI assistants see your websites, and what to do about it."
 
 1. Open the **Websites** page.
 2. Each website shows its latest check status: **Not checked yet**, **Running**, **Done**, **Stopped** or **Cancelled**.
@@ -50,7 +50,7 @@ With no websites, the page reads **No websites yet**: "Check a website to see ho
 
 <!-- CLIP: grow/visibility-websites-list — The Websites page with two sites, one Done and one Running, then clicking one -->
 
-> **Note:** There is no sidebar entry for this page. Reach it from the **Improve website visibility** card, from global search, or from a link in a chat.
+> **Note:** There is no sidebar entry for this page. Reach it with global search or from **My work**.
 
 ## FAQ
 

@@ -7,7 +7,7 @@ order: 3
 
 The **Recommendations** tab lists everything the latest check found, with why it matters and how to fix it. You decide what to do with each item.
 
-**Where to find it:** sidebar → **Plays** → **Improve website visibility** → your website → **Recommendations**
+**Where to find it:** global search → **Website visibility** → your website (or **My work** → the website)
 
 ## Filter the list
 
@@ -25,7 +25,7 @@ Each card shows:
 - A line such as "Measured" or "Suggested by a content review", where it applies on the site, how much effort it takes (**Quick**, **Some work** or **Bigger job**) and who can fix it: "Change it yourself", "A writing task", "Clara can prepare the change" or "A change to the site's code".
 - The title and why it matters.
 
-Click **How to fix it, and the details** to see more. It can include **How to fix it**, **Why this priority**, **Now** and **Suggested** examples, **Needs your input**, **Pages**, **Where it was seen** (found by the check, Search Console or a page review) and **Not known yet**.
+Click **How to fix it, and the details** (or **Details** on items from a content review) to see more. It can include **How to fix it**, **Why this priority**, **Now** and **Suggested** examples, **Needs your input**, **Pages**, **Where it was seen** (found by the check, Search Console or a page review) and **Not known yet**.
 
 The same problem on several pages is one item. Its **Pages** list shows where.
 

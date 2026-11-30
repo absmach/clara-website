@@ -26,7 +26,7 @@ The badge can also read **Not connected** or **Needs reconnecting**. If Google n
 A property is how Search Console groups your site, for example `https://example.com/`. Clara never picks one for you.
 
 1. In **Property**, read the list. Each row shows your permission (**Owner**, **Full user** and so on) and whether it covers this website: "Covers this website", "Broader property: totals are whole-property" or "Does not include this website".
-2. Click **Use this property** on the right one.
+2. Click **Use this property** on the right one. Rows that say "Does not include this website" have no button.
 3. To change later, click **Use this instead**. Clara asks you to confirm, because it drops the history fetched for the old property.
 
 A broader property includes pages outside this website. Its totals cover the whole property, while page data is limited to this website. The overview shows "A broader property".
@@ -43,7 +43,7 @@ If the account has no properties, add and verify the website in Search Console, 
 
 Google finishes each day's data during the next day, so the newest numbers are about a day old. Changes show once both 28-day periods have data. See [Your website overview](/docs/grow/visibility-report).
 
-<!-- CLIP: grow/gsc-overview-tiles — The website overview with the Google search performance tiles filled in -->
+<!-- CLIP: grow/gsc-overview-tiles — The overview of a website with Search Console data: the Google search performance tiles with Clicks, Times shown, Click rate and Average position -->
 
 ## Import Google AI numbers
 

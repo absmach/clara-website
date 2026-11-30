@@ -5,7 +5,7 @@ order: 7
 ---
 # Competitors
 
-The Competitors page keeps a list of the companies you compete with. Clara reads their public websites, blogs, feeds and GitHub repositories, and shows what is new or changed. It reads public pages only.
+The Competitors page keeps a list of the companies you compete with. Clara reads their public websites, blogs, feeds and GitHub repositories, and shows what is new or changed. It reads public pages only. Add the Competitor Analyst agent and it watches them for you, reacts to their moves and sends a weekly digest.
 
 **Where to find it:** sidebar → **Plays** → category **Research** → **Competitors**. The card says **Open studio**.
 
@@ -34,7 +34,7 @@ The competitor appears in the registry with the status "Waiting for the first re
 
 Nothing is watched until you approve it.
 
-<!-- CLIP: grow/competitors-find — Find competitors > Start search > Approve one suggestion -->
+<!-- CLIP: grow/competitors-find — Reading where Clara found a suggestion under Suggested competitors, then clicking Approve -->
 
 > **Note:** **Find competitors** shows only for people who may manage competitors for the organization or a product.
 

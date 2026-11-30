@@ -31,9 +31,9 @@ The most confident suggestions come first.
 
 Clara writes the draft with your brand guidelines and product knowledge. A draft is never published by itself. Publishing needs approval.
 
-<!-- CLIP: grow/competitor-draft-response — On a What to act on card: choose a content type, click Draft response, then Open draft -->
+<!-- CLIP: grow/competitor-draft-response — On a What to act on card that already has a draft: Draft started. and clicking Open draft -->
 
-> **Note:** Drafting needs the Editor role and access to the product. You may hit a usage limit.
+> **Note:** Drafting needs the Editor role and access to the product.
 
 ## Dismiss a suggestion
 
@@ -50,7 +50,7 @@ A card with a started draft stays, with "Draft started." and **Open draft**.
 
 **Can an agent do this for me?** Yes. The **Competitor Analyst** agent can react to competitor moves and write one post for your review, and send a weekly digest. See [Build your marketing team](/docs/automate/agents).
 
-**Why did a suggestion disappear?** You dismissed it, or a draft was already started from it. Click **Show dismissed** to bring dismissed ones back into view.
+**Why did a suggestion disappear?** You dismissed it. Click **Show dismissed** to bring dismissed ones back into view. A card you started a draft from stays on the list with **Open draft**.
 
 ## Next steps
 - [Competitors](/docs/grow/competitors)

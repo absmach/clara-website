@@ -7,7 +7,7 @@ order: 4
 
 Every check writes a report, and Clara keeps them. The **History & trends** tab shows what changed since the last check, how search and speed are moving, and what happened to changes Clara proposed.
 
-**Where to find it:** sidebar → **Plays** → **Improve website visibility** → your website → **History & trends**
+**Where to find it:** global search → **Website visibility** → your website (or **My work** → the website)
 
 With no checks yet, the tab reads **No reports yet**: "Each check writes a report. What changed between them shows here."
 
@@ -38,7 +38,7 @@ Some reports aren't compared:
 
 ## Follow changes made through Clara
 
-When Clara prepares a change and opens a pull request, **Changes made through Clara** lists what happened:
+When Clara prepares a change and opens a pull request, **Changes made through Clara** lists the five most recent things that happened:
 
 - "Change proposed for review"
 - "Change accepted on the website's code"
@@ -47,13 +47,13 @@ When Clara prepares a change and opens a pull request, **Changes made through Cl
 - "Change confirmed on the live page"
 - "Change not yet seen on the live page"
 
-Each line links to the pull request on GitHub. See [Fixes and pull requests](/docs/grow/website-fixes).
+A line links to the pull request on GitHub when there is one. See [Fixes and pull requests](/docs/grow/website-fixes).
 
 <!-- CLIP: grow/history-changes-via-clara — Scrolling the History & trends tab down to Changes made through Clara -->
 
 ## FAQ
 
-**How long is history kept?** Clara keeps every report and its list of findings. The raw page data behind a report is removed after about 90 days.
+**How long is history kept?** Clara keeps your reports and their findings. The picker shows the 30 most recent. The raw page data behind a report is removed after about 90 days.
 
 **Why is a check labelled partial?** It stopped before it read every page, for example because it reached its page limit or ran out of time. Pages it didn't reach weren't judged.
 
