@@ -21,7 +21,7 @@ The page is headed **Clara MCP server**. It shows the server address to give you
 6. Choose when it **Expires**. The default is 90 days. You can also pick 7, 30, 60, 180 or 365 days, 2 years, **No expiry**, or **Custom date and time…**. A custom expiry asks for a date, a time and a **Timezone**.
 7. Click **Create token**.
 
-<!-- CLIP: account/mcp-create-token — creating a read-only token named Claude Desktop and reaching the one-time token screen, with the token value hidden -->
+<video src="/assets/docs/account/mcp-create-token.mp4" poster="/assets/docs/account/mcp-create-token.jpg" autoplay muted loop playsinline aria-label="Clicking Create token, naming it Claude Desktop with the read scope, clicking Create token and reaching the one-time &quot;Copy your new token now&quot; dialog with the token blurred"></video>
 
 If you ticked a scope that can act without asking, a second step opens: **Confirm token access**. It says "This token can do the following without a prompt for each one. Only grant it to a client you trust." Click **Grant access and create token**, or **Back** to change the scopes.
 
@@ -53,7 +53,7 @@ The list shows each token's **Name**, **Token** (its first characters), **Scopes
 1. Find the token and click **Revoke**.
 2. In "Revoke this token?", click **Revoke token**.
 
-<!-- CLIP: account/mcp-revoke-token — clicking Revoke on a demo token and confirming with Revoke token -->
+<video src="/assets/docs/account/mcp-revoke-token.mp4" poster="/assets/docs/account/mcp-revoke-token.jpg" autoplay muted loop playsinline aria-label="Clicking Revoke on the Claude Desktop token and confirming with Revoke token; &quot;Token revoked.&quot; shows and the list is empty"></video>
 
 **You should see:** "Token revoked." Anything using the token stops working immediately.
 

@@ -18,7 +18,7 @@ An organization is a workspace. It has its own products, people, connected accou
 5. Optional: add a **Description**.
 6. Click **Create**.
 
-<!-- CLIP: account/org-create — opening the organization switcher, clicking Create organization, filling in the form and landing in the new organization -->
+<video src="/assets/docs/account/org-create.mp4" poster="/assets/docs/account/org-create.jpg" autoplay muted loop playsinline aria-label="Opening the organization switcher, clicking Create organization, typing a name and identifier, clicking Create and landing in the new organization's first chat with &quot;Organization created.&quot;"></video>
 
 **You should see:** "Organization created." You open the new organization. As its first admin, you start in Clara's first chat, which asks about your company.
 
@@ -29,7 +29,7 @@ An organization is a workspace. It has its own products, people, connected accou
 1. Click the organization name at the top of the sidebar.
 2. In the **Organizations** dialog, click the organization you want. A check mark shows the current one.
 
-<!-- CLIP: account/org-switch — opening the organization switcher and choosing another organization -->
+<video src="/assets/docs/account/org-switch.mp4" poster="/assets/docs/account/org-switch.jpg" autoplay muted loop playsinline aria-label="Opening the organization switcher and choosing Acme Insights Inc; the page reloads in that organization"></video>
 
 Clara reloads the page you were on inside the other organization. Your profile does not change.
 

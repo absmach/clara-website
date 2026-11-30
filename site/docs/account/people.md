@@ -38,7 +38,7 @@ A button you may not use is greyed out. Its tooltip says "You have view-only acc
 5. Under **Their access to these products**, choose **Viewer: can read** or **Manager: can read, edit and share**. If your organization has no products yet, this section is not shown.
 6. Click **Send invite**.
 
-<!-- CLIP: account/people-invite — clicking Invite someone, entering an email, choosing Editor and one product, and clicking Send invite -->
+<video src="/assets/docs/account/people-invite.mp4" poster="/assets/docs/account/people-invite.jpg" autoplay muted loop playsinline aria-label="Clicking Invite someone, typing an email, keeping the Editor role, ticking one product, clicking Send invite and seeing the new pending invitation"></video>
 
 **You should see:** "Invitation created for *the email address*. If it doesn't reach them, copy the invite link or resend it from Pending invitations." The person appears under **Pending invitations**.
 
@@ -52,7 +52,7 @@ If Clara could not send the email, the dialog says "Invitation created for *the 
 2. Pick a new role in **Member role**.
 3. Click **Save role**.
 
-<!-- CLIP: account/people-change-role — opening a member's menu, choosing another role and clicking Save role -->
+<video src="/assets/docs/account/people-change-role.mp4" poster="/assets/docs/account/people-change-role.jpg" autoplay muted loop playsinline aria-label="Opening a member's three-dot menu, choosing Viewer, clicking Save role; &quot;Member role updated.&quot; shows and the badge reads Viewer"></video>
 
 **You should see:** "Member role updated."
 

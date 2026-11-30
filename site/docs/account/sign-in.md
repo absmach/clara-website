@@ -18,7 +18,7 @@ You need a Clara account to use Clara. You create it with an email and a passwor
 5. Fill in **Password** and **Confirm Password**. Use at least 12 characters.
 6. Click **Sign up**.
 
-<!-- CLIP: account/sign-up — filling in the Create your account form with demo values and clicking Sign up, ending on the welcome message -->
+<video src="/assets/docs/account/sign-up.mp4" poster="/assets/docs/account/sign-up.jpg" autoplay muted loop playsinline aria-label="Filling in the Create your account form with demo values (full name, username, email, password) and clicking Sign up; the welcome message &quot;Welcome! Check your email to verify your account.&quot; shows"></video>
 
 **You should see:** "Welcome! Check your email to verify your account." Clara signs you in and opens your organization's home. If you have no organization yet, Clara's first chat helps you create one or join one you were invited to.
 
@@ -53,7 +53,7 @@ After you log in, Clara opens the last organization you used, or the first one y
 5. Enter **New password** and **Confirm new password**. Use at least 12 characters.
 6. Click **Update password**.
 
-<!-- CLIP: account/forgot-password — clicking Forgot password? on the Log in page, entering an email, clicking Send reset link and reading the confirmation message -->
+<video src="/assets/docs/account/forgot-password.mp4" poster="/assets/docs/account/forgot-password.jpg" autoplay muted loop playsinline aria-label="Clicking Forgot password? on the Log in page, typing an email, clicking Send reset link and reading &quot;If that account exists, a password reset link is on its way.&quot;"></video>
 
 The clip shows steps 1 to 3.
 
