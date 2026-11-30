@@ -64,7 +64,7 @@ The clip shows steps 1 to 3.
 1. On the **Log in** page, click **Sign in with Google**. On the sign-up page the button says **Continue with Google**.
 2. Choose your Google account and allow access.
 
-> **Note:** The Google button only shows when sign-up is open and Google sign-in is set up on your Clara setup. If you don't see it, use your email and password.
+> **Note:** The Google button only shows when sign-up is open and Google sign-in is turned on for your Clara setup. If you don't see it, use your email and password.
 
 ## Log out
 
