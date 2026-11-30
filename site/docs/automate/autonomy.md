@@ -1,52 +1,119 @@
 ---
 title: Choose your level of autonomy
-description: From suggestions to automatic publishing, decide what Clara can do on its own.
-order: 2
+description: Decide what Clara may do on its own, from suggestions only to publishing automatically, and where a person must approve.
+order: 5
 popular: 6
 ---
 # Choose your level of autonomy
 
-Autonomy sets how much Clara may do without asking you first. You choose a preset for the workspace and then keep approval where it matters.
+Agents and workflows do the work. Autonomy decides how much of it Clara may do without asking you first. You pick a preset for the whole organization, then keep approval where it matters: for one action, one channel or one product.
 
-**Where to find it:** **Settings → Autonomy**
+**Where to find it:** **Settings** → **Autonomy**
+
+> **Note:** Only organization admins can open this page. Everyone else is sent back to Home with "Only organization admins can manage autonomy settings."
 
 ## Choose a preset
 
-Open **Settings → Autonomy** to choose a starting point for your workspace.
+Click one of three cards.
 
-- **Assistant:** suggests work. Nothing runs on its own.
-- **Co-pilot:** does internal work automatically and asks before external or irreversible actions, such as publishing.
-- **Autopilot:** makes actions automatic, including publishing, subject to your settings, guardrails, connected services and the creator's permissions.
+- **Assistant**: "Suggest work. Nothing runs on its own." External and irreversible actions need your approval. Other actions are suggested.
+- **Co-pilot**: "Do internal work on its own. Ask before anything external." Drafting and research run by themselves. External and irreversible actions need your approval.
+- **Autopilot**: "Do everything on its own, including publishing." Every action runs automatically, unless you set an action, channel or product to **Needs approval**.
 
-Autopilot can keep configured marketing workflows moving without a new prompt or approval at every step. It still needs active workflows and the connections their jobs require.
+External actions are the ones that leave Clara or change something outside it: publishing to a channel, sending a newsletter, posting on an employee's own profile, replying to a comment, posting in Slack, opening a website fix pull request, preparing or enabling an ad campaign, and starting a workflow. Writing drafts, designing carousel slides, making a video, scanning competitors, syncing knowledge and running a website audit are internal.
 
-## Keep approval where it matters
+If you already have custom settings, the preset opens **Apply <preset>?**. It says how many custom settings it replaces. Click **Replace settings** to confirm or **Cancel**. Guardrails, pause and agent restrictions stay in place. For Autopilot, the window adds that Clara will publish posts, reply to comments, send newsletters, open pull requests and post in Slack without asking anyone first.
 
-Set an action, channel or product to **Needs approval** to keep a human decision. For example, allow routine social posts to go out automatically while keeping one product's posts in review.
+<!-- CLIP: automate/autonomy-presets — click each preset card and confirm Replace settings -->
 
-> **Note:** Agent restrictions can be stricter than workspace settings. New agents, including the team created by **Set up your marketing team**, can keep approval requirements under Autopilot. Check each agent's effective settings before you expect it to publish on its own.
+> **Note:** Creating an agent never turns Autopilot on. Agents made with **Describe it to Clara**, **Make a copy** or **Set up your marketing team** start with approval required for every action, whatever the preset. Their page says "<preset>, with stricter rules for this agent." An agent can only be stricter than the organization, never looser.
 
-## Set the boundaries
+## Set a mode for one action
 
-Use guardrails for posting frequency, spacing, quiet hours, and topics or competitors to avoid. Guardrails can hold automatic work for approval. The creator's permissions and connected account access still apply, and claim checks can also block automatic publishing.
+The **Actions** table lists every action with its **Risk** and its **Mode**. Actions are grouped: Drafting, Publishing, Advertising, Email, Website, Research & knowledge, Comments and Other.
 
-These controls let you delegate a regular marketing rhythm while keeping decisions that need your judgment in review.
+Risk is **Read**, **Analyze**, **Reversible** or **External**. Actions that cost money are marked **Spends money**, for example **Render video**.
 
-## Pause when plans change
+Each action has a **Mode**:
 
-1. Choose **Pause autopilot** to hold automatic actions for approval.
-2. To stop future automatic job starts, also pause the agent or the job.
+- **Inherit**: use the preset.
+- **Off**: Clara doesn't do it.
+- **Suggest**: Clara suggests it, and nothing is done.
+- **Needs approval**: Clara prepares it and waits for a person to approve.
+- **Automatic**: Clara does it without asking.
 
-Automatic calendar items wait until you resume and they pass the required checks. Pausing doesn't undo work that has already happened, and existing workflow runs may continue.
+1. Click **Search actions…** and type `publish`. Or use the filters for group, risk or mode.
+2. Change the **Mode** of an action, for example **Publish to LinkedIn** to **Needs approval**.
+3. Click **Save settings** at the bottom of the form.
 
-## Check overrides after changing presets
+<!-- CLIP: automate/autonomy-action-mode — search for publish, set one action to Needs approval, Save settings -->
 
-Applying a preset resets action, channel and product overrides. Guardrails, pause and agent restrictions stay. Review the confirmation and restore any exceptions you want to keep before you rely on the new preset.
+## Set a mode for a channel
+
+The **Channels** table works the same way, grouped as Publishing channels, Advertising, Email and Other. A channel mode applies to every action on that channel. When an action and its channel both have a mode, the stricter one wins.
+
+## Use a different rule for one product
+
+Under **Product overrides**, set a different mode for one product. It replaces the organization setting for that product. It can be looser or stricter.
+
+1. In the empty row, choose a **Product**, an **Action or channel** and a **Mode**.
+2. Click **Add**.
+3. To change a row, edit it and click **Save**. To remove it, click the bin icon.
+
+Each override saves with its own button. You don't need **Save settings**.
+
+## Set guardrails
+
+Guardrails apply even on Autopilot. When an automatic action breaks one, it waits for approval instead.
+
+- **Posts per day** and **Posts per week**: limits for each channel, across all products. Leave blank for no limit. Zero blocks posts.
+- **Minimum spacing (minutes)**: the least time between two posts on a channel.
+- **Skip automatic items more than this many minutes late**: a delayed item that is later than this isn't sent. You can reschedule it.
+- **Timezone for days and quiet hours**, **Quiet days** and **Quiet hours start** and **end**: no external actions then. Set both hours or neither.
+- **Topics and phrases to avoid (one per line)** and **Competitors to avoid mentioning (one per line)**: a draft that contains one is held for approval.
+
+Click **Save settings**.
+
+## Plan ahead
+
+The **Planning** part of the form sets how much Clara plans on its own. Clara plans every Monday at 07:00 in your organization's timezone.
+
+- **Plan ahead**: 1 to 4 weeks.
+- **Hours to draft before each slot**.
+- **Monthly autonomous run budget**: how many planning and agent runs Clara may start by itself each month.
+- **Retire patterns after this many weeks below baseline** and **Minimum scored posts per pattern**: when an agent stops using a topic, format or time that does worse than usual.
+- **Weekly agent reports**: reports arrive on Monday at 08:00.
+- **Weekly plan and report Slack channel**: where Clara posts the plan and the reports.
+
+## Pause autopilot
+
+1. Click **Pause autopilot** at the top.
+2. A banner says "Autopilot is paused. Automatic items stay on the calendar and wait for you to resume."
+3. When you are ready, click **Resume autopilot**.
+
+<!-- CLIP: automate/autonomy-pause — click Pause autopilot, see the banner, click Resume autopilot -->
+
+Pausing holds automatic actions for approval. It doesn't stop jobs from starting, and it doesn't undo work already done. To stop jobs from starting, also pause the agent. See [Set up and manage an agent](/docs/automate/agent-setup).
+
+## See why Clara decided
+
+The **Decision log** shows the latest 100 decisions. Each has the action, the time, the reason and, if it was an agent, which agent. Filter by **Action**, **Channel** or **Decision**. **View calendar item** opens the post. Clara never stores draft text in the log.
 
 ## FAQ
 
-**Does Clara publish by itself?** Only when your effective autonomy settings allow it. Assistant and Co-pilot ask before anything external.
+**Why is my post waiting for approval?** One of these held it: the preset asks for approval on external actions, a mode is set to **Needs approval**, a guardrail applies (a quiet hour, a post limit or an avoided phrase), Autopilot is paused, or the agent has its own stricter rules. Open the **Decision log** to read the reason.
+
+**What is the difference between Suggest and Needs approval?** **Suggest** means Clara only proposes the work and nothing is done. **Needs approval** means Clara prepares the work and a person approves it before it goes ahead.
+
+**Why was an automatic post skipped?** It was later than **Skip automatic items more than this many minutes late**. It stays on the Calendar and you can reschedule it.
+
+**Can one product have different rules?** Yes. Use **Product overrides**.
+
+**Does Clara publish by itself?** Only when the effective setting for that action, channel and product is **Automatic**, and no guardrail holds it. Assistant and Co-pilot ask first for anything external.
+
+**What happens to my overrides when I click a preset?** Applying a preset replaces the action, channel and product overrides. Guardrails, pause and agent restrictions stay. The confirmation window tells you how many settings it replaces.
 
 ## Next steps
 - [Build your marketing team](/docs/automate/agents)
+- [Set up and manage an agent](/docs/automate/agent-setup)
 - [Review and share your work](/docs/publish/review-and-approvals)
