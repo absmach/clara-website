@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { activeIndex, tocHtml } from '../src/docs-toc.js';
 import { search, stem } from '../src/docs-search.js';
-import { faqAccordions, faqProblems, pageHeadings, parseFrontMatter, pageProblems, referenceProblems, prepareVideos, renderMarkdown, absoluteLinks, redirectPage, REDIRECT_TARGET, prettyHref, llmsTxt, llmsFullTxt, popularTasks, searchIndex, excerpt, docsIndex, docPage, retiredName, LIMITED, LIMITED_NOTE } from './docs.mjs';
+import { faqAccordions, faqProblems, pageHeadings, parseFrontMatter, pageProblems, referenceProblems, prepareVideos, renderMarkdown, keepOrEscapeHtml, absoluteLinks, redirectPage, REDIRECT_TARGET, prettyHref, llmsTxt, llmsFullTxt, popularTasks, searchIndex, excerpt, docsIndex, docPage, retiredName, LIMITED, LIMITED_NOTE } from './docs.mjs';
 
 const body = '# Plays\n\nText.\n\n## Next steps\n- [Other](/docs/create/campaigns)\n';
 const page = (extra = {}) => ({ section: 'create', slug: 'plays', route: 'docs/create/plays', title: 'Plays', description: 'Pick a play.', order: 1, tag: '', body, ...extra });
@@ -345,4 +345,13 @@ test('the contents highlight follows the same offset as a clicked heading, and t
   assert.equal(activeIndex([-50, 100.5, 700]), 1);
   assert.equal(activeIndex([-900, 300, 900], 104, true), 2);
   assert.equal(activeIndex([], 104, true), -1);
+});
+
+test('placeholders in angle brackets stay visible; clips and comments stay raw HTML', () => {
+  const html = renderMarkdown('# A\n\nIt asks "Delete <name>?" and waits <time>.\n\n<!-- CLIP: a/b — x -->\n\n<video src="/assets/docs/a/b.mp4" poster="/assets/docs/a/b.jpg" autoplay muted loop playsinline aria-label="x"></video>\n');
+  assert.match(html, /Delete &lt;name&gt;\?/);
+  assert.match(html, /waits &lt;time&gt;\./);
+  assert.match(html, /<!-- CLIP: a\/b/);
+  assert.match(html, /<video\b/);
+  assert.equal(keepOrEscapeHtml('<b>x</b>'), '&lt;b&gt;x&lt;/b&gt;');
 });
