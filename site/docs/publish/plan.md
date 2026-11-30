@@ -13,7 +13,7 @@ Your agents work to a plan. The **Plan** view in Calendar shows what Clara has b
 
 1. Open **Calendar** and click **Plan**.
 2. At the top, read the one-sentence summary. Next to it you may see "N need approval" and "next run" with a time. Click **Why this plan** for the longer reasoning.
-3. Below, each day lists the work booked for it. Each line has the time, the agent's name, a title and a status: **Needs approval**, **Drafting** or **Drafted**. Click a line to open it, as in [Calendar](/docs/publish/calendar).
+3. Below, each day lists the work booked for it. Each line has the time, the agent's name, a title and a status: **Needs approval**, **Drafting**, **Drafted**, **Published** or **Needs attention**. Click a line to open it, as in [Calendar](/docs/publish/calendar).
 
 Some lines say "Runs on its own schedule". That is a workflow with its own schedule.
 
@@ -44,8 +44,10 @@ Calendar has no separate gap finder. Gaps show up in these two lists.
 ## Pause and resume autopilot
 
 1. At the top of Calendar, click **Pause autopilot**.
-2. The button changes to **Resume autopilot**. Items from paused agents show **On hold: agent paused**. Anything whose time passes meanwhile shows **Missed while paused**.
+2. The button changes to **Resume autopilot**. Agents' automatic actions now wait for your approval instead of running on their own.
 3. Click **Resume autopilot** when you are ready.
+
+Items whose agent you paused show **On hold: agent paused**. If their time passes meanwhile they show **Missed while paused**.
 
 <!-- CLIP: publish/autopilot-pause — Calendar header: click Pause autopilot, the button becomes Resume autopilot, then click it again -->
 
@@ -61,7 +63,7 @@ Open a planned item. For work an agent planned, the buttons are **Approve** and 
 
 **What does re-plan do?** It asks Clara to rebuild the plan from your agents' work and your guidance. Existing approvals stay.
 
-**Can I stop agents posting for a week?** Yes. Click **Pause autopilot**, then **Resume autopilot** when the week is over. Or give Clara guidance with **Until…**, such as "no posts this week".
+**Can I stop agents posting for a week?** Yes. Click **Pause autopilot** and nothing automatic goes out without your approval. Click **Resume autopilot** when the week is over. Or give Clara guidance with **Until…**, such as "no posts this week".
 
 **How do I clear guidance?** In the chat panel, find it under **Active** and click **Clear**.
 

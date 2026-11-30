@@ -33,4 +33,4 @@ Carousels turn an idea into a sequence of slides. Video studio works from a brie
 
 ## Next steps
 - [Brand guidelines](/docs/context/brand)
-- [Review and share your work](/docs/publish/review-and-approvals)
+- [Review and approvals](/docs/publish/review-and-approvals)

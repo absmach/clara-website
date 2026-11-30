@@ -2,7 +2,6 @@
 title: Comments
 description: Read comments and mentions on what Clara posts, and approve or write the replies.
 order: 7
-tag: Limited availability
 ---
 # Comments
 
@@ -12,7 +11,7 @@ Comments collects what people say about your posts and your accounts. Clara sort
 
 The page title is **Comments**, with the subtitle "Comments on what Clara publishes, and mentions of your accounts."
 
-> **Note:** **Comments** only appears in the sidebar when your organization already has a comment or mention, or has at least one connected, working account on LinkedIn or X. After you connect an account, the item can take about a minute to appear. Comments are read from LinkedIn and X only.
+> **Note:** **Comments** only appears in the sidebar when your organization already has a comment or mention, or has at least one connected, working account on LinkedIn or X. After you connect an account, the item can take about a minute to appear. Comments are read from LinkedIn and X only. If Clara cannot read comments from an account, a notice at the top of the page says why.
 
 New comments on posts Clara publishes show up within about 15 minutes. If no LinkedIn or X account is connected, a banner says so and links to **Open Connectors**.
 

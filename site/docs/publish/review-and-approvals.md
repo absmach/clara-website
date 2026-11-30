@@ -26,7 +26,7 @@ Approving does not always publish. Each place below says what it triggers.
 | **Workflows** → a workflow's **Draft reviews** | **Approve draft**, **Revise with feedback**, **Reject draft**, **Reject and stop the run**. | **Approve draft** lets the run continue with that draft. See "Ask for changes" below. |
 | A draft in **My work** | **Approve**, or **Acknowledge and approve** when claims need a look. Shown for drafts that Calendar cannot publish, such as an article. | Records that your team approved the draft. It does not publish or schedule anything. Sending an article to a connected site or to Notion needs this approval first. |
 | **Calendar** | An item marked **Needs approval**, with **Approve & schedule**. For planned work from an agent the button is **Approve**. | **Approve & schedule** lets Clara post at the scheduled time. **Approve & publish now**, in the **Publish now** panel, posts straight away. |
-| **Video studio** | **Approve** on a video. | Lets you download the video or attach it to a post. |
+| **Video studio** | **Approve** on a video (**Approve & download** in the chat result). | Lets you download the video or attach it to a post. |
 | **Carousel** editor | **Approve current revision**. | Marks the slides ready to share. You then schedule the carousel in Calendar or download it. |
 | **Comments** | **Approve and post** on a reply. | Posts the reply to LinkedIn or X. |
 | **Advertising** | **Approve spend**, then **Enable approved spend**. | Approving spend does not turn the campaign on. See [Advertising](/docs/publish/advertising). |
@@ -83,18 +83,18 @@ Posting is held until the claims are acknowledged.
 
 ## Who can approve
 
-- **Organization admins** can approve and publish posts, videos and spend.
-- **Editors** write and schedule drafts. In Calendar they do not see approve buttons. Elsewhere the button is greyed out with the hint "Only organization admins can do this."
+- **Organization admins** can approve posts to company accounts, videos, carousels and spend.
+- **Editors** write and schedule drafts, and can approve a draft in **My work** (this only records the approval). They can also approve posts to their own personal accounts. Elsewhere the button is greyed out with "Only organization admins can do this." In Calendar they do not see approve buttons for company accounts.
 - **Viewers** can read only.
-- Spend is stricter: "Only a workspace settings administrator can authorize spending."
-- A post to a personal account is the exception. The person who connected that account can approve posts to it, if they turned publishing on for it.
+- A post to a personal account can only be approved by the person who connected it, or someone they delegated approval to, and only if they turned publishing on for it. Admins cannot approve it for them.
+- Approving spend is also admin-only.
 - A workflow's **Draft reviews** are open to people who can manage that workflow.
 
 > **Note:** Administrators can let agents act without asking. Under **Settings** → **Autonomy**, items an agent approved on its own say "Automation authorized for …" instead of "Approved by …". Items that still need a person show **Needs approval**. See [Choose your level of autonomy](/docs/automate/autonomy).
 
 ## FAQ
 
-**Who can approve?** Organization admins can approve almost everything. Editors can write and schedule but not approve. Spend needs a workspace settings administrator.
+**Who can approve?** Organization admins approve posts to company accounts, videos, carousels and spend. Editors can approve drafts in **My work** and posts to their own personal accounts.
 
 **Why did my approval disappear?** The text, the files or the account changed after you approved. Clara asks again so that what goes out is exactly what you saw. Moving a post to another day or time does not remove its approval.
 
@@ -102,7 +102,7 @@ Posting is held until the claims are acknowledged.
 
 **Can Clara post without asking?** Only if an administrator allows it under **Settings** → **Autonomy**. Even then you can keep **Needs approval** on any action, channel or product.
 
-**Why is Approve greyed out or missing?** You may not be an organization admin. Or the post has a problem to fix first, such as no account chosen. The problem and its fix are listed in the panel.
+**Why is Approve greyed out or missing?** You may not be an organization admin. Or the post is to someone else's personal account. Or the post has a problem to fix first, such as no account chosen. The problem and its fix are listed in the panel.
 
 ## Next steps
 - [Calendar](/docs/publish/calendar)

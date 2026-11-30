@@ -39,7 +39,7 @@ Each card shows the channel, the time, the title, the account it posts from and 
 | **Failed** | The post did not go out. |
 | **Cancelled** and **Dismissed** | Taken off the plan. Nothing was deleted. |
 | **On hold: agent paused** | The agent that planned it is paused. |
-| **Missed while paused** | Its time passed while autopilot was paused. |
+| **Missed while paused** | Its time passed while its agent was paused. |
 
 Other labels on a card:
 
@@ -54,11 +54,11 @@ If you connected Google Calendar and picked calendars as key dates, their events
 
 1. Click a chip at the top: **scheduled**, **need approval** or **need attention**. The chip shows how many there are. **need attention** only appears when something needs it.
 2. Calendar switches to **Agenda** and shows only those items, on every date. Click the chip again to go back to your earlier view.
-3. To narrow further, use **Channel** (**All actions**, **LinkedIn**, **X / Twitter**, **Workflow starts**), **Status**, **Added or approved by** and **Campaign**.
+3. To narrow further, use **Channel** (**All actions**, **LinkedIn**, **X / Twitter**, **Workflow starts**), **Status**, **Added or approved by** and **Campaign**. **Status** is disabled while a chip is active.
 
 <!-- CLIP: publish/calendar-filter — Calendar: click the "need approval" chip, the Agenda lists only those items, then click Approve on one row -->
 
-In the filtered **Agenda**, each row has the buttons you need, such as **Approve**, **Retry**, **Choose a new time** or **Dismiss**, so you can act without opening it.
+In the filtered **Agenda**, each row has the buttons you need, such as **Approve** (**Review and approve** when claims need a look), **Retry**, **Choose a new time** or **Dismiss**, so you can act without opening it.
 
 ## Open an item and leave a note
 
@@ -72,7 +72,7 @@ In the filtered **Agenda**, each row has the buttons you need, such as **Approve
 
 Cards for workflows open a panel called **Workflow run** or **Planned workflow run**. It has **Open workflow** and, for people who may run it, **Run now**.
 
-> **Note:** Editors and admins can create and change items. Approving needs an organization admin. **Re-plan now** and **Pause autopilot** show for admins only.
+> **Note:** Editors and admins can create and change items. Approving needs an organization admin. Posts to a personal account are approved by its owner. **Re-plan now** and **Pause autopilot** show for admins only.
 
 ## FAQ
 
@@ -80,7 +80,7 @@ Cards for workflows open a panel called **Workflow run** or **Planned workflow r
 
 **Why do I only see LinkedIn and X in the Channel filter?** The filter lists **LinkedIn**, **X / Twitter** and **Workflow starts**. Posts to other channels still show on the calendar. Choose **All actions** to see them.
 
-**What does "Missed while paused" mean?** An item's time passed while autopilot was paused, so it did not go out. Open it and reschedule it.
+**What does "Missed while paused" mean?** An item's time passed while its agent was paused, so it did not go out. Open it and reschedule it.
 
 **Are times in my time zone?** Times show in the zone chosen in **Calendar timezone**. Change it there. The footer always says which zone is in use.
 

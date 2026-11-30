@@ -13,13 +13,13 @@ Clara can post to several channels. Every post is approved first. If something g
 
 Calendar can publish to **LinkedIn**, **X**, **Facebook Page**, **Threads**, **Bluesky**, **Mastodon**, **Instagram**, **YouTube** and **TikTok**.
 
-An organization admin connects the accounts in **Connectors**. When you schedule a post, **Publish as** lists the connected accounts, grouped as **Company accounts** and **My accounts**.
+An Editor or organization admin connects the accounts in **Connectors**. When you schedule a post, **Publish as** lists the connected accounts, grouped as **Company accounts** and **My accounts**.
 
 What to expect on each channel:
 
 - **Carousels** go to LinkedIn as a PDF document. On other channels they go as images.
 - **Instagram** posts need an image. A Reel has the option **Also show it in the feed**.
-- **Facebook** videos and Reels, **Threads** videos and Instagram Reels are fetched by the channel from Clara, using the exact video you attached.
+- **Facebook** videos and Reels, **Threads** videos and Instagram Reels work from a link Clara gives the channel to the exact video you attached.
 - **X** and **LinkedIn** videos are uploaded by Clara.
 - **YouTube** shows **Who can see it on YouTube**: **Unlisted**, **Private** or **Public**. It is **Unlisted** unless you choose otherwise. A tick box says whether the video shows realistic people, places or events made or changed with AI.
 - **TikTok** posts from Calendar go to the account's TikTok inbox as a draft. See [Review a TikTok video](/docs/publish/tiktok).

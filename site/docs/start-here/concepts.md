@@ -25,7 +25,7 @@ These are the building blocks you meet in Clara. Each one has the same name in t
   - **Autopilot**: Clara does everything, including publishing.
 
   See [Choose your level of autonomy](/docs/automate/autonomy).
-- [**Approval**](/docs/publish/review-and-approvals). The step where a person says yes before something is scheduled or published. See [Review and share your work](/docs/publish/review-and-approvals).
+- [**Approval**](/docs/publish/review-and-approvals). The step where a person says yes before something is scheduled or published. See [Review and approvals](/docs/publish/review-and-approvals).
 
 <!-- TODO link: /docs/publish/calendar, /docs/publish/advertising, /docs/publish/comments -->
 > **Note:** **Calendar**, **Advertising** and **Comments** also appear in the sidebar. They are covered in the Publish and engage section of this guide. **Comments** only appears in workspaces that have connected inbox or comment sources.

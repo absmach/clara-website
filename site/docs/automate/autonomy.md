@@ -49,4 +49,4 @@ Applying a preset resets action, channel and product overrides. Guardrails, paus
 
 ## Next steps
 - [Build your marketing team](/docs/automate/agents)
-- [Review and share your work](/docs/publish/review-and-approvals)
+- [Review and approvals](/docs/publish/review-and-approvals)

@@ -31,7 +31,7 @@ For example, Acme Corp publishes a post about Acme Analytics. That can start a j
 
 1. **Set up your team.** Open **Agents** and choose roles from the **Agent library**, or use **Set up your marketing team**. Tailor the instructions to your product and choose how each job starts.
 2. **Hand off one-off work.** Describe it in **New chat**, or pick a format in **Plays**. See [Home and New chat](/docs/chat/new-chat) and [From a brief to a first draft](/docs/create/plays).
-3. **Review.** Drafts and their statuses are in **My work**. Anything waiting for a decision appears under **Needs your attention** on Home. See [Review and share your work](/docs/publish/review-and-approvals).
+3. **Review.** Drafts and their statuses are in **My work**. Anything waiting for a decision appears under **Needs your attention** on Home. See [Review and approvals](/docs/publish/review-and-approvals).
 4. **Stay informed.** Notifications and each agent's **Activity** tab show what Clara finished, what failed and what needs you. See [Notifications](/docs/chat/notifications).
 
 ## What you can make

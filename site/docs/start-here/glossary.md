@@ -12,7 +12,7 @@ Short definitions, in alphabetical order. Where a term has its own page, the ter
 ## Terms
 
 - [**Agent**](/docs/automate/agents). A role you give Clara, with one or more jobs that run on their own. See [Build your marketing team](/docs/automate/agents).
-- [**Approval**](/docs/publish/review-and-approvals). The step where a person says yes before a draft is scheduled or published. See [Review and share your work](/docs/publish/review-and-approvals).
+- [**Approval**](/docs/publish/review-and-approvals). The step where a person says yes before a draft is scheduled or published. See [Review and approvals](/docs/publish/review-and-approvals).
 - [**Authority tier**](/docs/context/knowledge-sources). How much Clara trusts a knowledge source: **1 · Authoritative**, **2 · Strong evidence**, **3 · Contextual** or **4 · External**. You set it when you add a source, or leave it on **Automatic**.
 - [**Autonomy**](/docs/automate/autonomy). How much Clara may do without asking. The presets are **Assistant**, **Co-pilot** and **Autopilot**. See [Choose your level of autonomy](/docs/automate/autonomy).
 - [**Brand guidelines**](/docs/context/brand). Your voice, audience, writing rules, logo and colours. Clara applies them to every draft.

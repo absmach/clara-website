@@ -5,7 +5,7 @@ order: 8
 ---
 # Advertising
 
-Clara can draft an advertising campaign for you. It prepares the campaign paused, you review it, and you approve the spend. Approving spend does not turn the campaign on. Turning it on is a separate step.
+Clara can draft an advertising campaign for you. Clara drafts the campaign, then you prepare it paused, review it and approve the spend. Approving spend does not turn the campaign on. Turning it on is a separate step.
 
 **Where to find it:** sidebar → **Advertising**
 
@@ -50,11 +50,11 @@ These are separate steps, in this order.
 
 <!-- CLIP: publish/ads-approve — Advertising: open a prepared proposal, tick the authorization box, click Approve spend, then click Enable approved spend; the status goes to Enabled -->
 
-> **Note:** Only a workspace settings administrator can authorize spending. Approving spend does not enable the campaign.
+> **Note:** Only an organization admin can authorize spending. Approving spend does not enable the campaign.
 
-If you change your mind before enabling, click **Withdraw approval**. The proposal goes back to **Prepared · spending disabled**.
+If you change your mind before enabling, an administrator can click **Withdraw approval**. The proposal goes back to **Prepared · spending disabled**.
 
-If the proposal is edited after you approved it, the approval does not carry over. Clara asks you to "Reload and review the current advertising proposal."
+If the proposal is edited after you approved it, the approval is cleared and the proposal goes back to draft. Prepare it again, review it and approve the spend again.
 
 ## Follow the results and stop a campaign
 
@@ -68,7 +68,7 @@ Results that could not be collected show as unavailable, not as zero.
 
 ## FAQ
 
-**Will Clara spend money on its own?** No. Clara prepares campaigns paused. A workspace settings administrator approves the spend, and then someone enables it.
+**Will Clara spend money on its own?** No. Clara prepares campaigns paused. An organization admin approves the spend, and then someone enables it.
 
 **How do I stop a campaign?** Open it and click **Pause campaign**.
 

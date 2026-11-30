@@ -7,7 +7,7 @@ order: 6
 
 TikTok asks you to make the final choices yourself before a video is posted. Clara shows a review page with a preview, your caption and each choice TikTok needs. Nothing is sent until you agree on that page.
 
-**Where to find it:** the page **Review your TikTok video**, at `/<your organization>/tiktok`, or the link Clara gives you when you ask for a TikTok draft. <!-- VERIFY: the app has this page at /:org/tiktok but no sidebar item or Connectors button links to it on main. The issue said Settings > Connections > TikTok > Review TikTok videos; no such button exists in the code. Confirm how users should reach it. -->
+**Where to find it:** the link Clara gives you in chat when you ask for a TikTok draft. You can also open *your organization's address*/tiktok directly.
 
 You need a connected TikTok account and a video that you approved in Clara. To connect the account, see **Connectors**.
 
@@ -52,7 +52,7 @@ The panel shows a state:
 - **uncertain**: TikTok may have received it. Clara will not send it again. Click **Refresh status**. If that does not settle it, check the account in TikTok before you start another draft.
 - **failed** or **cancelled**: it stopped and will not retry. Create a new draft if you want to try again.
 
-Click **Refresh status** at any time to ask TikTok. **Recent drafts** lists earlier drafts. Click one to open it. **Manage accounts** opens the TikTok connection.
+Click **Refresh status** to ask TikTok. It shows while a video is processing, published, uncertain or failed. **Recent drafts** lists earlier drafts. Click one to open it. **Manage accounts** opens the TikTok connection.
 
 ## Send a video to your TikTok inbox from Calendar
 
