@@ -2,7 +2,6 @@
 title: Images on a draft
 description: Check, regenerate, replace or remove the images that go with a draft.
 order: 4
-tag: Limited availability
 ---
 # Images on a draft
 
@@ -10,7 +9,7 @@ Some drafts come with images, such as a cover image for a blog post or a picture
 
 **Where to find it:** sidebar → **My work** → a draft → **Post images**
 
-> **Note:** The panel appears where image generation is turned on, or when the draft already has images. Brand guidelines supply your logo and colours. See [Brand guidelines](/docs/context/brand).
+> **Note:** Brand guidelines supply your logo and colours for generated images. See [Brand guidelines](/docs/context/brand).
 
 ## What the panel shows
 
