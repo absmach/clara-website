@@ -29,7 +29,7 @@ By default everyone in your organization can see the Connectors page and what is
 
 Publishing accounts for LinkedIn and X work a little differently. Admins connect the company accounts, and Editors and Admins can connect their own profile. See [Social publishing accounts](/docs/connections/social).
 
-> **Note:** Connecting never publishes anything. Posts, newsletters and emails still go through approval and the settings in [Choose your level of autonomy](/docs/automate/autonomy). The advertising tools (Google Ads, Meta Ads, LinkedIn Ads, TikTok Ads and X Ads) can only prepare campaigns that start paused or disabled. Spending needs a separate approval in **Advertising**.
+> **Note:** Connecting never publishes anything. Posts and emails still go through approval and the settings in [Choose your level of autonomy](/docs/automate/autonomy). A newsletter is handed over by a person clicking a button on the issue; see [Email platforms](/docs/connections/email-platforms). The advertising tools (Google Ads, Meta Ads, LinkedIn Ads, TikTok Ads and X Ads) can only prepare campaigns that start paused or disabled. Spending needs a separate approval in **Advertising**.
 
 ## Connect a tool
 

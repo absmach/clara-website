@@ -62,5 +62,5 @@ The section shows the status, such as "Not handed over yet" or "Scheduled for" a
 
 ## Next steps
 - [Connections overview](/docs/connections/overview)
-- [Knowledge sources](/docs/context/knowledge-sources)
+- [Notion and WordPress](/docs/connections/notion-wordpress)
 - [Review and share your work](/docs/publish/review-and-approvals)
