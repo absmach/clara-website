@@ -8,25 +8,25 @@ popular: 6
 
 Agents and workflows do the work. Autonomy decides how much of it Clara may do without asking you first. You pick a preset for the whole organization, then keep approval where it matters: for one action, one channel or one product.
 
-**Where to find it:** **Settings** → **Autonomy**
+**Where to find it:** sidebar → **Settings** (bottom of the sidebar) → **Autonomy**
 
 > **Note:** Only organization admins can open this page. Everyone else is sent back to Home with "Only organization admins can manage autonomy settings."
 
 ## Choose a preset
 
-Click one of three cards.
+Click one of three cards. A new organization starts on **Co-pilot**.
 
 - **Assistant**: "Suggest work. Nothing runs on its own." External and irreversible actions need your approval. Other actions are suggested.
 - **Co-pilot**: "Do internal work on its own. Ask before anything external." Drafting and research run by themselves. External and irreversible actions need your approval.
-- **Autopilot**: "Do everything on its own, including publishing." Every action runs automatically, unless you set an action, channel or product to **Needs approval**.
+- **Autopilot**: "Do everything on its own, including publishing." Every action runs automatically, unless you set an action, channel or product to **Needs approval**. Autopilot also makes actions marked **Spends money**, such as **Render video**, Automatic. To keep control, set them to **Needs approval** in the **Actions** table. Enabling ad spend also needs a separate approval from an admin.
 
-External actions are the ones that leave Clara or change something outside it: publishing to a channel, sending a newsletter, posting on an employee's own profile, replying to a comment, posting in Slack, opening a website fix pull request, preparing or enabling an ad campaign, and starting a workflow. Writing drafts, designing carousel slides, making a video, scanning competitors, syncing knowledge and running a website audit are internal.
+External actions are the ones that leave Clara or change something outside it: publishing to a channel, sending a newsletter, posting on an employee's own profile, replying to a comment, posting in Slack, opening a website fix pull request, preparing or enabling an ad campaign, and starting a workflow. Writing drafts, designing carousel slides, planning a video, scanning competitors, syncing knowledge and running a website audit are internal. Rendering a video spends money, so Assistant and Co-pilot ask for approval first.
 
-If you already have custom settings, the preset opens **Apply <preset>?**. It says how many custom settings it replaces. Click **Replace settings** to confirm or **Cancel**. Guardrails, pause and agent restrictions stay in place. For Autopilot, the window adds that Clara will publish posts, reply to comments, send newsletters, open pull requests and post in Slack without asking anyone first.
+If you already have custom settings, the preset opens **Apply** *the preset name*?. It says how many custom settings it replaces. Click **Replace settings** to confirm or **Cancel**. Guardrails, pause and agent restrictions stay in place. For Autopilot, the window adds that Clara will publish posts, reply to comments, send newsletters, open pull requests and post in Slack without asking anyone first.
 
 <!-- CLIP: automate/autonomy-presets — click each preset card and confirm Replace settings -->
 
-> **Note:** Creating an agent never turns Autopilot on. Agents made with **Describe it to Clara**, **Make a copy** or **Set up your marketing team** start with approval required for every action, whatever the preset. Their page says "<preset>, with stricter rules for this agent." An agent can only be stricter than the organization, never looser.
+> **Note:** Creating an agent never turns Autopilot on. Agents made with **Describe it to Clara**, **Make a copy** or **Set up your marketing team** start with approval required for every action, whatever the preset. Their page says the preset name followed by "with stricter rules for this agent." An agent can only be stricter than the organization, never looser. Agents you set up with **Set up agent**, **Build your own** or **Existing workflow** follow the organization's preset, so on Autopilot they can publish without asking.
 
 ## Set a mode for one action
 
@@ -106,6 +106,8 @@ The **Decision log** shows the latest 100 decisions. Each has the action, the ti
 **What is the difference between Suggest and Needs approval?** **Suggest** means Clara only proposes the work and nothing is done. **Needs approval** means Clara prepares the work and a person approves it before it goes ahead.
 
 **Why was an automatic post skipped?** It was later than **Skip automatic items more than this many minutes late**. It stays on the Calendar and you can reschedule it.
+
+**Can Clara spend money on its own?** On Autopilot, yes, for actions marked **Spends money**, such as **Render video**. Set them to **Needs approval** to keep a person in control. Enabling ad spend also needs a separate approval from an admin.
 
 **Can one product have different rules?** Yes. Use **Product overrides**.
 

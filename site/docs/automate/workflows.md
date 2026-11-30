@@ -35,7 +35,7 @@ The line under the workflow's name tells you where you are:
 
 The **Workflows** page lists every workflow, as cards or as a table. Use **Search workflows…** to find one. The status filter offers **All statuses**, **Active**, **Published**, **Paused** and **Drafts**. **Published** includes both active and paused workflows. A second filter shows the workflows of one agent.
 
-The table has the columns **Name**, **Agent**, **Status**, **How it starts**, **Last run**, **Updated** and **Actions**. A workflow that belongs to an agent shows "Part of <agent name>" with a link. With no workflows yet, the page says "Create your first workflow".
+The table has the columns **Name**, **Agent**, **Status**, **How it starts**, **Last run**, **Updated** and **Actions**. A workflow that belongs to an agent shows "Part of" and *the agent name* with a link. With no workflows yet, the page says "Create your first workflow".
 
 ## Create a workflow
 
@@ -80,7 +80,7 @@ If something is wrong, a message appears above the canvas in plain words, for ex
 
 **AI & content**
 - **Research & angle**: research current sources and select a shared angle.
-- **Generate content**: create governed, product-grounded content.
+- **Generate content**: write a draft grounded in your product knowledge and brand.
 - **Decide**: choose a branch or fill declared parameters.
 - **Review and revise**: check a draft and revise within a fixed limit.
 - **Plan publication**: put a draft on the Calendar under your autonomy settings.
@@ -105,9 +105,9 @@ If something is wrong, a message appears above the canvas in plain words, for ex
 - **SEO report**: build the report for an SEO audit.
 
 **Control flow**
-- **Condition**: route work using deterministic rules.
+- **Condition**: send the work down one path or another based on a rule you set.
 - **Wait**: resume after a delay.
-- **For each**: process a bounded list of items.
+- **For each**: do the same action for every item in a list (up to 100).
 
 The Community Manager's job also uses a **Reply to a comment** block, which isn't in the list.
 
@@ -128,7 +128,7 @@ The workflow pauses at this step and carries on later. A wait can last up to 30 
 A **For each** block does one action for every item in a list, for example one post per product.
 
 1. Add a **For each** block.
-2. In **Items (JSON array)**, enter the list, for example `["Acme Analytics", "Acme Insights"]`. Click **Use example** to fill in a sample.
+2. In **Items (JSON array)**, enter the list, for example `["acme-analytics", "acme-insights"]`. Click **Use example** to fill in a sample.
 3. Set **Maximum items** (1 to 100) and **Concurrency** (1 to 10, how many run at once).
 4. Under **Action for each item**, choose **Generate content**, **Sync knowledge** or **Connector**. Other blocks can't go inside a loop.
 5. In **Action configuration (JSON object)**, fill in the action. Write `{{item}}` where the current item goes. `{{item.field}}` picks a field of an item, and `{{index}}` is its position. Example: `{"type": "linkedin", "product_slug": "{{item}}", "description": "A post about {{item}}"}`.

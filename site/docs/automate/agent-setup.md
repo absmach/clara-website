@@ -12,7 +12,7 @@ Setting up an agent means giving it standing instructions, choosing its jobs and
 ## Set up an agent from the library
 
 1. Open **Agents**, then **Agent library**. Click **Set up agent** on a card. You can also click **Preview** first and then **Set up agent**.
-2. Under **Set up <agent name>**, check **Agent name** and choose a **Product context**. The agent then works from that product's knowledge and brand.
+2. Under **Set up** *the agent name*, check **Agent name** and choose a **Product context**. The agent then works from that product's knowledge and brand.
 3. Optional: write a **Role (optional)**, for example "Writes and reviews our weekly LinkedIn posts".
 4. In **Standing instructions**, describe the audience, the focus, the sources to use and what a good result looks like. You have up to 8000 characters. Every job of the agent follows these instructions, together with your brand guidelines and product knowledge.
 5. Under **Jobs**, untick any job you don't want. Each job shows how it **Starts** and, if something is missing, **Waits for:** what it needs. You can add jobs later.
@@ -29,7 +29,7 @@ Click **Preview jobs** at any time to see what each job does before you create t
 
 Clara opens the new agent's page. It shows **Not activated**. A job marked to run once right away, such as **Find competitors**, starts a test run straight after you create the agent.
 
-> **Note:** Posts the agent plans go on the Calendar and follow your autonomy settings. See [Choose your level of autonomy](/docs/automate/autonomy).
+> **Note:** Posts the agent plans go on the Calendar and follow your autonomy settings. Unlike the one-click team, an agent from **Set up agent** follows your organization's preset. See [Choose your level of autonomy](/docs/automate/autonomy).
 
 ## Activate and pause an agent
 
@@ -106,10 +106,10 @@ You can promote a workflow that already works. Its steps, versions and run histo
 
 1. Click **New agent**, then the **Existing workflow** tab.
 2. Search for the workflow and click **Use this workflow**.
-3. Under **Create agent from <workflow name>**, check the **Agent name**, **Product context**, **Role (optional)** and **Standing instructions**.
+3. Under **Create agent from** *the workflow name*, check the **Agent name**, **Product context**, **Role (optional)** and **Standing instructions**.
 4. Choose the **First start rule**, then click **Create agent**.
 
-If the workflow was running, the agent starts active and keeps running.
+If the workflow was running, the agent starts active and keeps running. Otherwise it shows **Not activated**.
 
 ## Delete an agent
 

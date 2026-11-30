@@ -84,11 +84,13 @@ A webhook lets any tool that can send a web request start the workflow. You need
 
 <!-- CLIP: automate/trigger-webhook — Configure webhook, the credentials appear, copy the example -->
 
+This part is for whoever sets up the other tool. Send it to a developer.
+
 A request is a signed JSON POST up to 1 MB. It needs these headers:
 
 - `Content-Type: application/json`
 - `X-Clara-Webhook-Timestamp`: the current time in Unix seconds. It must be within 5 minutes of Clara's clock.
-- `X-Clara-Webhook-Idempotency-Key`: a unique value for each event, up to 247 characters. Sending the same key again is ignored, so retries are safe.
+- `X-Clara-Webhook-Idempotency-Key`: a unique event ID for each event (an idempotency key), up to 247 characters. Sending the same key again is ignored, so retries are safe.
 - `X-Clara-Webhook-Signature`: `sha256=` followed by the lowercase hex HMAC-SHA256 of `timestamp.idempotency_key.raw_body`, using your secret. Sign the exact bytes you send.
 
 The complete example from the page, as a shell script. Use your own endpoint and secret.
@@ -110,9 +112,9 @@ curl -X POST "$URL" \
   --data-binary "$BODY"
 ```
 
-The JSON body reaches the next step as the trigger's `payload`.
+Later steps can use what you send. In a step's brief, write `{{trigger_1.payload.hello}}` to read the `hello` field of the example above. `trigger_1` is the Trigger block's **Step reference**. Click the block and find it in **Step details**, because it can differ in other workflows.
 
-**Rotate credentials** creates a new secret and shows it once. **Disable** switches the webhook off.
+A secret works for one year. Rotate it before then. **Rotate credentials** creates a new secret and shows it once. **Disable** switches the webhook off.
 
 ## Start it yourself
 

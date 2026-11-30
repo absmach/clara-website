@@ -11,7 +11,23 @@ An agent has a name, a role, a goal and standing instructions. It has one or mor
 
 **Where to find it:** sidebar → **Agents**
 
-> **Note:** Creating an agent doesn't switch it on. A new agent shows **Not activated** until you activate it. See [Set up and manage an agent](/docs/automate/agent-setup).
+Once active, an agent starts its jobs on a schedule or when something happens, and sends the results to you for approval.
+
+> **Note:** An agent you create yourself isn't switched on. It shows **Not activated** until you click **Activate agent**. The one exception is **Set up your marketing team**, which activates its four agents for you (they still wait for your approval). See [Set up and manage an agent](/docs/automate/agent-setup).
+
+## Set up your marketing team in one click
+
+If you are an organization admin, the **My agents** tab can show a box called **Your marketing team**. It offers four agents together: Content Writer, Social Manager, Search Visibility and Competitor Analyst.
+
+1. Open **Agents**. In **Your marketing team**, read the checklist. It asks you to add your website or product knowledge, and to connect a publishing channel. Click an item to go and do it.
+2. When the checklist is done, the box lists the agents it will create. Click **Set up your marketing team**.
+3. Clara creates and activates the agents, then opens the **Calendar** with a first plan.
+
+<!-- CLIP: automate/team-setup — click Set up your marketing team and watch the four agents appear -->
+
+Everything waits for your approval until you change it. Clara skips Search Visibility if you haven't added a website, and says so. Agents you already have are not created twice. Click the **x** in the corner to dismiss the box.
+
+The agents start working right away: they plan, watch competitors and draft, but nothing is published without your approval.
 
 ## See your agents
 
@@ -50,18 +66,6 @@ Each library card also has **Make a copy**. It creates your own editable copy of
 
 > **Note:** Only people who can edit content (Editor or Admin) see **New agent**, **Set up agent** and **Make a copy**. Viewers see "An editor can set up this agent."
 
-## Set up your marketing team in one click
-
-If you are an organization admin, the **My agents** tab can show a box called **Your marketing team**. It offers four agents together: Content Writer, Social Manager, Search Visibility and Competitor Analyst.
-
-1. Open **Agents**. In **Your marketing team**, read the checklist. It asks you to add your website or product knowledge, and to connect a publishing channel. Click an item to go and do it.
-2. When the checklist is done, the box lists the agents it will create. Click **Set up your marketing team**.
-3. Clara creates and activates the agents, then opens the **Calendar** with a first plan.
-
-<!-- CLIP: automate/team-setup — click Set up your marketing team and watch the four agents appear -->
-
-Everything waits for your approval until you change it. Clara skips Search Visibility if you haven't added a website, and says so. Agents you already have are not created twice. Click the **x** in the corner to dismiss the box.
-
 ## Create an agent in the New agent window
 
 Click **New agent**. The window has four tabs.
@@ -75,7 +79,7 @@ Click **New agent**. The window has four tabs.
 
 <!-- CLIP: automate/describe-agent — click an example prompt in the New agent window, the proposal appears, then Create agent -->
 
-The proposal ends with "Not activated · Approval required". The new agent is a copy you can edit, and it asks for approval before every action.
+The proposal ends with "Not activated · Approval required". The new agent is yours to edit, and it asks for approval before every action.
 
 ### Library
 
@@ -94,13 +98,13 @@ Turn a workflow you already have into an agent. Search for it and click **Use th
 
 ## FAQ
 
-**Why is my new agent "Not activated"?** Creating an agent never switches it on. Open the agent and click **Activate agent** when you are ready. Until then none of its jobs starts by itself. You can still run a job once to test it.
+**Why is my new agent "Not activated"?** Agents you create one by one aren't switched on. Open the agent and click **Activate agent** when you are ready. Until then none of its jobs starts by itself. You can still run a job once to test it.
 
 **What is the difference between an agent and a workflow?** A workflow is a list of steps. An agent is a role that owns one or more workflows, called jobs, and gives them shared instructions and memory. A workflow can also run on its own, without an agent.
 
 **Why does a job say "Waits for…"?** The job needs something that isn't connected yet, for example a publishing channel, your website, or competitors. Connect it and the job can run. The agent itself was created normally.
 
-**Will an agent publish without asking me?** Only if your autonomy settings allow it. Agents made with **Describe it to Clara**, **Make a copy** or **Set up your marketing team** start with approval required for every action. See [Choose your level of autonomy](/docs/automate/autonomy).
+**Will an agent publish without asking me?** Only if your autonomy settings allow it. Agents made with **Describe it to Clara**, **Make a copy** or **Set up your marketing team** start with approval required for every action. Agents you set up with **Set up agent**, **Build your own** or **Existing workflow** follow your organization's autonomy preset. On Autopilot they can publish without asking. See [Choose your level of autonomy](/docs/automate/autonomy).
 
 **Can I have more than one agent from the same library template?** Yes. Use **Set up agent** again and give it a different name, for example one per product. The one-click team setup only creates agents you don't already have.
 

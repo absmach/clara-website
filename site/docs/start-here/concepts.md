@@ -19,7 +19,7 @@ These are the building blocks you meet in Clara. Each one has the same name in t
 - **Campaigns.** <!-- TODO link: /docs/create/campaigns --> One brief turned into a set of related drafts. Sidebar → **Campaigns**.
 - [**Agents**](/docs/automate/agents). A role you give Clara, with one or more jobs that run on their own. Sidebar → **Agents**. See [Build your marketing team](/docs/automate/agents).
 - [**Workflows**](/docs/automate/workflows). The step-by-step automations behind agents, or on their own. Sidebar → **Workflows**.
-- [**Autonomy**](/docs/automate/autonomy). How much Clara may do without asking. **Settings** → **Autonomy** offers three presets:
+- [**Autonomy**](/docs/automate/autonomy). How much Clara may do without asking. sidebar → **Settings** → **Autonomy** offers three presets:
   - **Assistant**: Clara suggests, and nothing runs on its own.
   - **Co-pilot**: Clara does internal work on its own and asks before anything external.
   - **Autopilot**: Clara does everything, including publishing.
