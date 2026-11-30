@@ -21,7 +21,7 @@ Organization sources are available across products. Product sources keep their p
 6. Optional: set the **Authority tier** (see below).
 7. Click **Add Source**.
 
-<video src="/assets/docs/context/sources-add-website.mp4" poster="/assets/docs/context/sources-add-website.jpg" autoplay muted loop playsinline aria-label="Clicking Add source, leaving Attach to on Organization and Source type on Website / Docs, typing https://example.com and clicking Add Source; the new row shows syncing and then Ready"></video>
+<video src="/assets/docs/context/sources-add-website.mp4" poster="/assets/docs/context/sources-add-website.jpg" autoplay muted loop playsinline aria-label="Clicking Add source, leaving Attach to on Organization and Source type on Website / Docs, typing https://example.org and clicking Add Source; the new row appears in the Sources table and shows Ready"></video>
 
 **You should see:** a new row in the table. It moves through the syncing states and ends at **Ready**. The first sync of a large site can take several minutes.
 
