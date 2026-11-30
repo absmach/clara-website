@@ -21,12 +21,12 @@ Only organization admins can add products.
 
 1. Open **Products**.
 2. Click **Add product**.
-3. Fill in **Name**, for example "Acme Insights".
+3. Fill in **Name**, for example "Acme Pulse".
 4. Leave **Slug** empty to create it from the name, or type your own. The slug is the product's short address.
 5. Add the **Website** and a **Description** that says what the product does, who uses it and what problem it solves.
 6. Click **Add product**.
 
-<video src="/assets/docs/context/products-add.mp4" poster="/assets/docs/context/products-add.jpg" autoplay muted loop playsinline aria-label="Clicking Add product on the Products page, typing the name Acme Insights, the website https://example.com and a short description, leaving Slug empty and clicking Add product; Clara opens the new product's page"></video>
+<video src="/assets/docs/context/products-add.mp4" poster="/assets/docs/context/products-add.jpg" autoplay muted loop playsinline aria-label="Clicking Add product on the Products page, typing the name Acme Pulse, the website https://example.com and a short description, leaving Slug empty and clicking Add product; Clara opens the new product's page"></video>
 
 **You should see:** the new product's page. Back on **Products**, it has its own card with the badge **Organization voice**.
 
