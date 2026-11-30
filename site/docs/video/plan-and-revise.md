@@ -70,7 +70,7 @@ After the video is rendered, the card says "To change it, tell me what to change
 
 A failed video shows **That did not work**. A stopped one shows **Cancelled**. Click **Try again** to start over from the same brief.
 
-> **Note:** Every editing button needs the Editor role or higher. Videos expire after 30 days. Recording the voice and rendering use narration and render time, so a usage limit can pause them.
+> **Note:** Every editing button needs the Editor role or higher. Videos expire after 30 days. A usage limit can pause recording the voice or rendering.
 
 ## FAQ
 

@@ -75,7 +75,7 @@ You can also ask for a video in a normal chat. Clara reads your message and any 
 
 An agent can start a video too. Whether it renders on its own depends on your autonomy settings. If you want to review first, the card says "Your autonomy setting asks before rendering videos." See [Choose your level of autonomy](/docs/automate/autonomy).
 
-> **Note:** You need the Editor role or higher to make a video. Making a video uses narration and render time, so you may hit a usage limit. The chat tells you when that happens.
+> **Note:** You need the Editor role or higher to make a video. You may hit a usage limit when making videos. The chat tells you when that happens.
 
 ## FAQ
 
