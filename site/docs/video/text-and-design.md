@@ -16,7 +16,7 @@ Captions and on-screen text are two separate switches. Design settings change th
 
 Set both under **More options** when you create the video. See [Make a video](/docs/video/make-a-video). You can also change them on the **Storyboard** card: tick or untick **Captions** and **On-screen text**.
 
-<!-- CLIP: video/toggle-captions — storyboard card: untick Captions, untick On-screen text -->
+<video src="/assets/docs/video/toggle-captions.mp4" poster="/assets/docs/video/toggle-captions.jpg" autoplay muted loop playsinline aria-label="Storyboard card: Captions unticked, then On-screen text unticked."></video>
 
 ## Edit a scene's text
 
@@ -26,7 +26,7 @@ Set both under **More options** when you create the video. See [Make a video](/d
 
 You can edit these boxes until you click **Looks good**. After that, ask in the chat ("change the text of scene 2 to ...").
 
-<!-- CLIP: video/edit-scene-text — plan card: edit On screen, click Save scene -->
+<video src="/assets/docs/video/edit-scene-text.mp4" poster="/assets/docs/video/edit-scene-text.jpg" autoplay muted loop playsinline aria-label="The plan card: the On screen text of scene 2 replaced with Know where your traffic comes from and saved with Save scene."></video>
 
 ## Change the design
 
@@ -37,7 +37,7 @@ The **Storyboard** card has **Design for the whole video**. Each scene has its o
 3. Optional: write **Notes for Clara**, for example "a calm look, with a green button".
 4. Click **Save design**.
 
-<!-- CLIP: video/change-design — open a scene's Design, change a colour, Save design -->
+<video src="/assets/docs/video/change-design.mp4" poster="/assets/docs/video/change-design.jpg" autoplay muted loop playsinline aria-label="A scene's Design block: Background colour set to #7a2b3c, Entrance animation set to Zoom, Save design clicked."></video>
 
 For the whole video you can set:
 

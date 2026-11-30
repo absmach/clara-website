@@ -19,7 +19,7 @@ Tell Clara what the video is about and where it will run. Clara plans it, you ch
 6. Choose **Music** (see [Add and compose music](/docs/video/music)).
 7. Click **Run now**.
 
-<!-- CLIP: video/create-video — Create video dialog: type a brief, choose Nothing make an animated explainer, pick LinkedIn, Run now, land in the video chat -->
+<video src="/assets/docs/video/create-video.mp4" poster="/assets/docs/video/create-video.jpg" autoplay muted loop playsinline aria-label="Create video dialog: a brief typed, Nothing make an animated explainer and LinkedIn picked, Run now clicked, and the video chat opens showing Planning your video."></video>
 
 **You should see:** a new chat for this video opens. It starts with **Planning your video...**.
 
@@ -31,7 +31,7 @@ You can combine these chips:
 - **Record my product**: Clara records a web page for you. Fill in **Page to record** and **What should we show?**. Clara looks at the page, drafts the steps for you to check, then records. This works for public pages only. For a page behind a login, click **Record a walkthrough** in the dialog instead. See [Record a walkthrough](/docs/video/record-a-walkthrough). After recording, click **Use in a new video** to come back here with the recording attached ("Your recording is attached.").
 - **Nothing, make an animated explainer**: Clara builds the video from your brief alone.
 
-<!-- CLIP: video/upload-footage — Create video dialog with Upload footage or screenshots ticked and a file added -->
+<video src="/assets/docs/video/upload-footage.mp4" poster="/assets/docs/video/upload-footage.jpg" autoplay muted loop playsinline aria-label="Create video dialog with Upload footage or screenshots ticked, a drop area appears and acme-dashboard-demo.mp4 is listed at 100%."></video>
 
 ## Where will it go?
 
@@ -55,7 +55,7 @@ Click **More options** to open the extra settings:
 - **Length (seconds)**: from 5 to 180. Leave it empty to use the destination's length.
 - **Custom animation (freeform, slower and less predictable)**: tick this only when the standard scenes don't fit what you want.
 
-<!-- CLIP: video/more-options — Create video dialog with More options expanded -->
+<video src="/assets/docs/video/more-options.mp4" poster="/assets/docs/video/more-options.jpg" autoplay muted loop playsinline aria-label="Create video dialog with More options opened, showing Narration, Captions, On-screen text, Language, Length (seconds) and Custom animation."></video>
 
 ## What happens after Run now
 

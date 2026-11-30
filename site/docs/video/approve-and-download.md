@@ -16,7 +16,7 @@ When a video is finished, you review it, approve it and download it. An organiza
 3. Click **Approve & download**. The hint changes to **Approved**.
 4. Click **Download**.
 
-<!-- CLIP: video/approve-video — result card: play the video, click Approve & download, the button changes to Download -->
+<video src="/assets/docs/video/approve-video.mp4" poster="/assets/docs/video/approve-video.jpg" autoplay muted loop playsinline aria-label="Result card: the video plays, Approve & download is clicked, the card reads Approved and the button becomes Download."></video>
 
 > **Note:** **Approve & download** approves the video. It doesn't start the download by itself. Click **Download** afterwards.
 
@@ -30,7 +30,7 @@ A video must be approved before it can be downloaded or attached to a post. Only
 2. Choose a destination: **LinkedIn**, **Reels, Shorts, TikTok**, **YouTube** or **Website**. The one the video is already for isn't listed.
 3. Click **Make a version**.
 
-<!-- CLIP: video/make-version — result card: Make a version for YouTube -->
+<video src="/assets/docs/video/make-version.mp4" poster="/assets/docs/video/make-version.jpg" autoplay muted loop playsinline aria-label="Result card: YouTube chosen under Make a version, Make a version clicked, and the chat says Made a version for youtube while the new plan opens."></video>
 
 Clara keeps your lines, design and framing choices, and fits the video to the new shape and length. The chat says "Made a version for ... Review its plan, then render it." The original stays as it is. The new version starts at the plan, so check it and render it like any other video.
 
@@ -45,7 +45,7 @@ You can also add a video to a video post draft in **My work** (the video post pl
 3. Under **Approved video**, pick one.
 4. Click **Use this video**.
 
-<!-- CLIP: video/attach-video — a draft in My work: Add a video, pick an approved video, Use this video -->
+<video src="/assets/docs/video/attach-video.mp4" poster="/assets/docs/video/attach-video.jpg" autoplay muted loop playsinline aria-label="A YouTube video post draft in My work: Add a video clicked, an approved video chosen, Use this video clicked, and the panel shows Video attached with Open in Videos."></video>
 
 The panel also has these buttons:
 

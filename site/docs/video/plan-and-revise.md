@@ -21,7 +21,7 @@ The chat shows **Planning your video...**, **Recording your product...** or **Ma
 4. If Clara recorded your product, open **Your recording** to watch the footage.
 5. Click **Looks good** ("Next: choose a voice").
 
-<!-- CLIP: video/edit-plan — plan card: edit a Spoken line, Save scene, click Looks good, the voice card appears -->
+<video src="/assets/docs/video/edit-plan.mp4" poster="/assets/docs/video/edit-plan.jpg" autoplay muted loop playsinline aria-label="The plan card: a sentence added to a Spoken line, Save scene clicked, Looks good clicked, and the Choose a voice card appears."></video>
 
 ## Choose a voice
 
@@ -43,13 +43,13 @@ When you are happy, click **Render video**. Clara shows **Making your video...**
 
 There is no preview of the finished video before **Render video**. The storyboard, the recording and the narration players are your preview.
 
-<!-- CLIP: video/render-video — storyboard card, click Render video, progress bar, finished video appears -->
+<video src="/assets/docs/video/render-video.mp4" poster="/assets/docs/video/render-video.jpg" autoplay muted loop playsinline aria-label="Storyboard card: Render video clicked, a Making your video progress card, then the finished video with Approve & download."></video>
 
 ## Ask for a change
 
 Type in the chat what you want: "make scene 2 shorter", "swap the voice" or "rewrite the opening line". Clara makes the change. If Clara suggests something that costs narration or render time, it shows a bar that reads "Waiting for your go-ahead:" with what it is about to do. Click **Go ahead** to continue, or **Cancel** to drop it. Only the person who asked can click **Go ahead**. The bar disappears after 30 minutes.
 
-<!-- CLIP: video/chat-change — type "make scene 2 shorter" in the video chat; the plan updates -->
+<video src="/assets/docs/video/chat-change.mp4" poster="/assets/docs/video/chat-change.jpg" autoplay muted loop playsinline aria-label="Typing make scene 2 shorter in the video chat: Clara replies that it shortened scene 2 and the plan card shows the updated scene."></video>
 
 While the video is under review, if Clara recorded your product and the video has exactly one such recording, **Your recording** also shows:
 

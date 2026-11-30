@@ -21,7 +21,7 @@ The page title is **Record a walkthrough** ("Show the real product. Clara rememb
 4. Optional: tick **Inspect the starting page before drafting**. Clara opens the page and reads the names of its buttons and fields. It does not click or type while inspecting.
 5. Click **Draft steps**. To write the steps yourself, click **Write the steps myself**.
 
-<!-- CLIP: video/walkthrough-brief — brief stage: starting page, what to show, Draft steps, the steps stage opens -->
+<video src="/assets/docs/video/walkthrough-brief.mp4" poster="/assets/docs/video/walkthrough-brief.jpg" autoplay muted loop playsinline aria-label="Record a walkthrough, Brief stage: the starting page and what to show typed, Draft steps clicked, and the Steps stage opens with Review recording steps."></video>
 
 ## A site behind a login
 
@@ -51,13 +51,15 @@ Click **Add step** to add one. If a name is close to one Clara found, you see "D
 
 ### Check a step on the real page
 
-Click **Edit** on a step, then click **Run to here & inspect**. Clara runs steps 1 to that step on the site and lists what it finds under **Labels found after step N**. Then:
+Click **Edit** on a step, then click **Run to here & inspect**. Clara runs steps 1 to that step on the site and lists what it finds under **Labels found after step N**. On a public page, a step that clicks a link to another site can't be run. You then see "Inspection stopped. Some selected actions may have run. Check the demo state and steps before trying again." Check the steps and try again.
+
+After a successful run:
 
 1. Under **What should happen next?**, describe the next part.
 2. Click **Draft next steps**.
 3. Click **Use these steps** when the draft looks right.
 
-<!-- CLIP: video/walkthrough-steps — steps stage: edit one step and click Run to here & inspect -->
+<video src="/assets/docs/video/walkthrough-steps.mp4" poster="/assets/docs/video/walkthrough-steps.jpg" autoplay muted loop playsinline aria-label="Steps stage of a saved walkthrough: Edit clicked on step 2 and its Name on the page field retyped, leaving the Edit panel open above Run to here & inspect."></video>
 
 ## Record
 
@@ -65,9 +67,9 @@ Click **Start recording**. You can also click **Save draft** to come back later.
 
 The **Recording** stage shows a progress bar and **Cancel recording**. Clara records in the background, so you can leave the page and come back later.
 
-When it is done, a player appears with the length and the number of recorded moments. Click **Use in a new video** to open the **Create video** dialog with this recording attached. If Clara could not find a step's button, it lists that step as skipped. Click **Reuse steps as a draft** to fix the steps and record again.
+When it is done, a player appears with the length and the number of recorded moments. Click **Use in a new video** to open the **Create video** dialog with this recording attached. If Clara could not find a step's button, or the step led away to another site, it lists that step as skipped, for example "Step 2 was skipped: it led away to another site." Click **Reuse steps as a draft** to fix the steps and record again.
 
-<!-- CLIP: video/walkthrough-recording — recording stage: progress bar, then the player, then Use in a new video -->
+<video src="/assets/docs/video/walkthrough-recording.mp4" poster="/assets/docs/video/walkthrough-recording.jpg" autoplay muted loop playsinline aria-label="Recording stage: the recording runs, then the player shows the length and recorded moments, and Use in a new video opens the Video dialog saying Your recording is attached."></video>
 
 ## Saved sites and recent recordings
 

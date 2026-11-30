@@ -19,7 +19,7 @@ The tab says: "Music for your videos: tracks you upload or have Clara compose. T
 4. Optional: add **Source / license notes (optional)**, such as the creator, a link or the license.
 5. Click **Add track**.
 
-<!-- CLIP: video/upload-music — Music tab: Upload music, choose a file, Add track, the card shows Preparing then a player -->
+<video src="/assets/docs/video/upload-music.mp4" poster="/assets/docs/video/upload-music.jpg" autoplay muted loop playsinline aria-label="Music tab: the Upload music dialog with a title typed and a file chosen, Add track clicked, and the new card showing Preparing."></video>
 
 **You should see:** a new card with the badge **Preparing**. When it is ready, an audio player appears.
 
@@ -33,7 +33,7 @@ The tab says: "Music for your videos: tracks you upload or have Clara compose. T
 4. Set **Length (seconds)**, from 5 to 180.
 5. Click **Compose music**.
 
-<!-- CLIP: video/compose-music — Compose music dialog: title, mood, length, Compose music, a new card appears -->
+<video src="/assets/docs/video/compose-music.mp4" poster="/assets/docs/video/compose-music.jpg" autoplay muted loop playsinline aria-label="Compose music dialog: title Product launch, Mood Calm & spacious, Length 10, Compose music clicked, and a new card showing Preparing."></video>
 
 Clara composes an instrumental track and adds it to the library.
 
@@ -50,7 +50,7 @@ To find a track, use **Find a track**, **Source** (**All music**, **Uploaded**, 
 - **When you create a video:** under **Music** in the **Create video** dialog, choose **No music**, **Upload**, **My library**, **From this chat** (only when audio is attached in the chat) or **Compose one** (only where composing is set up). For **Compose one**, pick **Bright**, **Calm** or **Driving**.
 - **On the storyboard:** in the **Music** block, pick a track under **Library track** and click **Use**. You can also upload a file and click **Use this track**, click **Compose one** after choosing a **Mood**, or click **No music**.
 
-<!-- CLIP: video/pick-music — storyboard Music block: choose a library track and click Use -->
+<video src="/assets/docs/video/pick-music.mp4" poster="/assets/docs/video/pick-music.jpg" autoplay muted loop playsinline aria-label="Storyboard Music block: a library track chosen in Library track, Use clicked, and the block shows the new title with its player."></video>
 
 Uploaded and composed tracks are added to your library, so you can use them again.
 

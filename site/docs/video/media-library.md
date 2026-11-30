@@ -11,7 +11,7 @@ A video made in someone's private chat shows only to that person and to organiza
 
 **Where to find it:** sidebar → **Plays** → **Video** (in the **Studios** group). The page is titled **Video studio**. The sidebar keeps **Plays** highlighted. There is no separate sidebar entry.
 
-<!-- CLIP: video/open-studio — Plays page, click the Video card, land on the Video studio with the Videos tab -->
+<video src="/assets/docs/video/open-studio.mp4" poster="/assets/docs/video/open-studio.jpg" autoplay muted loop playsinline aria-label="Plays page: clicking the Video card opens the Video studio on the Videos tab, with the grid of video cards."></video>
 
 ## Look through your videos
 
@@ -35,7 +35,7 @@ On a card you can click **Open chat** (the chat where the video was made; shown 
 3. Narrow the list with **Status** (**All**, **In progress**, **Needs review**, **Ready**, **Failed**), **Product** and **Source**. **Source** has **All videos**, **Made with Clara** and **Uploaded**.
 4. To see everything again, set the filters back to **All** and **All products** and **All videos**. When nothing matches, click **Clear filters**.
 
-<!-- CLIP: video/filter-videos — use the Status filter on the Videos tab, then clear it -->
+<video src="/assets/docs/video/filter-videos.mp4" poster="/assets/docs/video/filter-videos.jpg" autoplay muted loop playsinline aria-label="Videos tab: the Status filter set to Needs review, then Source set to Uploaded so nothing matches, then Clear filters brings back the full grid."></video>
 
 If nothing matches, you see **No videos match**. A workspace with no videos shows **No videos yet** ("Create your first video, or upload one you already have.").
 
@@ -43,11 +43,11 @@ If nothing matches, you see **No videos match**. A workspace with no videos show
 
 1. On the **Videos** tab, click **Upload video**.
 2. In the **Upload a video** dialog, type a **Title**.
-3. Optional: choose a **Product (optional)**.
+3. Optional: choose a **Product (optional)**. You can only choose a product you can manage. If you can't, you see "Choose a product you can manage." Leave it on **No product** to upload anyway.
 4. Choose the file. It can be an MP4 or MOV, up to 150 MB.
 5. Click **Add video**.
 
-<!-- CLIP: video/upload-video — Upload video dialog: pick a file, type a title, Add video, new card appears -->
+<video src="/assets/docs/video/upload-video.mp4" poster="/assets/docs/video/upload-video.jpg" autoplay muted loop playsinline aria-label="Signed in as an Editor: the Upload a video dialog with a title typed and a file chosen, Add video clicked, and the new card at the top of the grid showing Needs review."></video>
 
 An MP4 plays everywhere. Clara keeps a MOV as it is, so it may not play in every browser.
 
