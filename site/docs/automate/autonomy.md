@@ -18,7 +18,7 @@ Click one of three cards. A new organization starts on **Co-pilot**.
 
 - **Assistant**: "Suggest work. Nothing runs on its own." External and irreversible actions need your approval. Other actions are suggested.
 - **Co-pilot**: "Do internal work on its own. Ask before anything external." Drafting and research run by themselves. External and irreversible actions need your approval.
-- **Autopilot**: "Do everything on its own, including publishing." Every action runs automatically, unless you set an action, channel or product to **Needs approval**. Autopilot also makes actions marked **Spends money**, such as **Render video**, Automatic. To keep control, set them to **Needs approval** in the **Actions** table. Enabling ad spend also needs a separate approval from an admin.
+- **Autopilot**: "Do everything on its own. This includes spending money and publishing." Every action runs automatically, including publishing and actions that spend money, unless you set an action, channel or product to **Needs approval**. Actions marked **Spends money**, such as **Render video**, run on their own too. To keep control, set them to **Needs approval** in the **Actions** table. Ad spend still needs its own approval of the exact plan.
 
 External actions are the ones that leave Clara or change something outside it: publishing to a channel, sending a newsletter, posting on an employee's own profile, replying to a comment, posting in Slack, opening a website fix pull request, preparing or enabling an ad campaign, and starting a workflow. Writing drafts, designing carousel slides, planning a video, scanning competitors, syncing knowledge and running a website audit are internal. Rendering a video spends money, so Assistant and Co-pilot ask for approval first.
 
@@ -107,7 +107,7 @@ The **Decision log** shows the latest 100 decisions. Each has the action, the ti
 
 **Why was an automatic post skipped?** It was later than **Skip automatic items more than this many minutes late**. It stays on the Calendar and you can reschedule it.
 
-**Can Clara spend money on its own?** On Autopilot, yes, for actions marked **Spends money**, such as **Render video**. Set them to **Needs approval** to keep a person in control. Enabling ad spend also needs a separate approval from an admin.
+**Can Clara spend money on its own?** On Autopilot, yes, for actions marked **Spends money**, such as **Render video**. Set them to **Needs approval** to keep a person in control. Ad spend still needs its own approval of the exact plan.
 
 **Can one product have different rules?** Yes. Use **Product overrides**.
 

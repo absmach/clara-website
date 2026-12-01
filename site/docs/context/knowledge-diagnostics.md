@@ -35,13 +35,13 @@ Below them, each source that needs attention explains the problem in words. When
 The **Actions** column shows what applies to the source:
 
 - **Cancel** stops a sync that is running.
-- **Resync** reads the source again. The page doesn't always refresh by itself, so open **Diagnostics** again to see the new **Synced** time. A source that keeps failing stays in **Needs attention** with its reason.
+- **Resync** reads the source again. The row shows **Syncing…** while it works, then the new **Synced** time appears by itself. A source that keeps failing stays in **Needs attention** with its reason.
 - **Embed** prepares passages that are missing their embeddings, so meaning search works. You see "Embedding queued."
 - **Rebuild graph** builds the knowledge graph again after a failure. You see "Knowledge graph build queued."
 
 A failing source card also has **Sync again**.
 
-<video src="/assets/docs/context/diagnostics-resync.mp4" poster="/assets/docs/context/diagnostics-resync.jpg" autoplay muted loop playsinline aria-label="On Diagnostics with 3 of 4 sources ready and 1 needing attention, clicking Resync on the failing docs.example.com source in Source health; then opening Diagnostics again shows its Synced time and Last refresh as Just now, and it stays in Needs attention with the reason Sync failed"></video>
+<video src="/assets/docs/context/diagnostics-resync.mp4" poster="/assets/docs/context/diagnostics-resync.jpg" autoplay muted loop playsinline aria-label="On Diagnostics with 3 of 4 sources ready and 1 needing attention, clicking Resync on the failing docs.example.com source in Source health; the row shows Syncing… and then its Synced time appears by itself, and Last refresh reads Just now, and it stays in Needs attention with the reason Sync failed"></video>
 
 For many stuck items at once, click **Repair stuck work** at the top of the page. You see "Nothing needed repair." when there was nothing to fix, or a line saying what was queued again.
 
