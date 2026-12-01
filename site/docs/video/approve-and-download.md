@@ -58,7 +58,7 @@ The panel also has these buttons:
 
 Publishing a video is a separate approval in the Calendar. Attaching or approving a video doesn't publish it. See [Review and share your work](/docs/publish/review-and-approvals).
 
-> **Note:** Videos expire after 30 days, so download what you want to keep. Editors can do everything on this page except approve.
+> **Note:** A video you don't approve is removed after 30 days. Editors can do everything on this page except approve.
 
 ## FAQ
 

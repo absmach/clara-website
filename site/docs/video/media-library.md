@@ -65,7 +65,7 @@ The header has three buttons:
 
 Click **Music** to see your music tracks. You can upload a track or, where it is set up, have Clara compose one. See [Add and compose music](/docs/video/music).
 
-> **Note:** Videos, recordings and music tracks are kept for 30 days, then they show **Expired**. Download or reuse what you want to keep before then.
+> **Note:** Videos nobody approved, and site recordings, are removed after 30 days and then show **Expired**.
 
 > **Note:** You need the Editor role or higher to create, upload, record and delete. Viewers see these buttons greyed out, with a tooltip that explains why. **Approve** needs an organization admin. You may hit a usage limit when you make videos. The card or the chat tells you.
 
