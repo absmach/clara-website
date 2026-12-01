@@ -80,7 +80,7 @@ The right column also lists:
 
 Click **New recording** at the top to start over.
 
-> **Note:** You need the Editor role or higher. Only an organization admin or the person who saved a site's login can change it. Others see "Its login was saved by a teammate. An admin can change it." Recordings are private to your organization and kept for 30 days.
+> **Note:** You need the Editor role or higher. Only an organization admin or the person who saved a site's login can change it. Others see "Its login was saved by a teammate. An admin can change it." Recordings are private to your organization and removed after 30 days.
 
 ## FAQ
 

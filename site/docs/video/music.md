@@ -9,7 +9,7 @@ The **Music** tab is your library of tracks. Upload music you own or have licens
 
 **Where to find it:** sidebar → **Plays** → **Video** → **Music** tab
 
-The tab says: "Music for your videos: tracks you upload or have Clara compose. Tracks are kept for 30 days; videos keep their own copies."
+The tab says: "Music for your videos: tracks you upload or have Clara compose."
 
 ## Upload a track
 
@@ -41,7 +41,7 @@ Clara composes an instrumental track and adds it to the library.
 
 ## Your tracks
 
-Each card shows where the track came from (**Uploaded** or **Composed by Clara**), its mood, a **Preparing** or **Failed** badge when it applies, an audio player, its length, the date added and when it expires. To remove a track, click the trash icon (**Remove track**). Videos you already made keep their own copy.
+Each card shows where the track came from (**Uploaded** or **Composed by Clara**), its mood, a **Preparing** or **Failed** badge when it applies, an audio player, its length and the date added. To remove a track, click the trash icon (**Remove track**). Videos you already made keep their own copy.
 
 To find a track, use **Find a track**, **Source** (**All music**, **Uploaded**, **Composed by Clara**), **Status** (**Ready**, **Preparing**, **Failed**) and **Sort**.
 
