@@ -42,7 +42,7 @@ This part is only for people creating their own GitHub App. The terms below come
 1. Click **More options**, then **Connection settings**. In the dialog, find the line "Connect your own GitHub App so pull requests come from Clara, and so it can answer review comments." Click **Connect a GitHub App…**. If GitHub is already connected, the button reads **Switch to a GitHub App…**.
 2. Step 1, "Create the App on GitHub": in GitHub, go to Settings, then Developer settings, then GitHub Apps, then New GitHub App. Enter the **Homepage URL**, **Webhook URL** and **Setup URL** from Clara. Each has a **Copy** button. Leave Callback URL empty and tick "Redirect on update". Give it the permissions Clara lists: Contents, Pull requests and Issues (read and write), and Metadata (read), and the events it names. Set a webhook secret and generate a private key.
 3. Step 2, "Paste its details": enter the **App ID**, paste the **Private key** (the .pem text, or choose the file) and enter the **Webhook secret**. Click **Save**.
-4. Step 3, "Install it on your repositories": click **Install** followed by the App's name as GitHub shows it (its short name, for example **Install acme-clara**), choose the repositories of your websites, and GitHub sends you back to Clara. If it doesn't, click **I've installed it, check again**.
+4. Step 3, "Install it on your repositories": click the button labelled **Install** followed by the App's short name (for example **Install acme-clara**), choose the repositories of your websites, and GitHub sends you back to Clara. If it doesn't, click **I've installed it, check again**.
 
 Clara then says "GitHub connected: Clara now acts as" followed by the bot's name. The panel says "Pull requests and comments come from" that bot.
 
