@@ -20,7 +20,7 @@ Clara never emails anyone by itself. An email goes out only after a person with 
 3. Click **Discover**. Clara says "Searching for media. New contacts appear here as they are found."
 4. Contacts appear as cards while Clara finds them. Each card shows the name, the platform, a relevance label such as **High relevance**, topics, the reason it fits, and **How to reach them** (an email, an X handle or a LinkedIn address, where Clara found one). **Source** links to where Clara found them.
 
-<!-- CLIP: grow/media-discover — Filtering the contact list by Product and Status, then Clear filters -->
+<video src="/assets/docs/grow/media-discover.mp4" poster="/assets/docs/grow/media-discover.jpg" autoplay muted loop playsinline aria-label="Filtering the contact list by Product and Status, then clicking Clear filters to show every contact with its relevance label and how to reach them."></video>
 
 > **Note:** Contacts belong to products. You need access to the product to see its contacts, and you need to manage it to change them. Otherwise the buttons are disabled with "You can't change contacts of this product." Discover needs the Editor role and a product you can manage.
 
@@ -48,7 +48,7 @@ To add or fix an address, click **Edit contact details** on the card. You can en
 6. Edit the **Subject** (email only) and the **Message**. Click **Write it again** for another version.
 7. Click **Save draft** to keep it. The card shows **Draft saved**.
 
-<!-- CLIP: grow/media-pitch — Draft pitch dialog on a contact with a saved draft: reading the Subject and Message, then clicking Copy -->
+<video src="/assets/docs/grow/media-pitch.mp4" poster="/assets/docs/grow/media-pitch.jpg" autoplay muted loop playsinline aria-label="The Draft pitch dialog on a contact with no draft yet: clicking Write a draft, reading the Subject and Message Clara writes, then clicking Copy."></video>
 
 ## Send it
 

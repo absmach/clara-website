@@ -29,7 +29,7 @@ Click **How to fix it, and the details** (or **Details** on items from a content
 
 The same problem on several pages is one item. Its **Pages** list shows where.
 
-<!-- CLIP: grow/recs-topic-details — Setting Topic to Speed and expanding How to fix it, and the details on one item -->
+<video src="/assets/docs/grow/recs-topic-details.mp4" poster="/assets/docs/grow/recs-topic-details.jpg" autoplay muted loop playsinline aria-label="Setting Topic to Speed on the Recommendations tab and expanding How to fix it, and the details to show the fix, why it matters, the before and after, and the pages."></video>
 
 ## Decide what to do
 
@@ -39,9 +39,9 @@ The same problem on several pages is one item. Its **Pages** list shows where.
 4. Click **Reopen** on an accepted, snoozed or dismissed item to put it back to **Open**.
 5. If the card says "Clara can prepare the change", click **Prepare change**. See [Fixes and pull requests](/docs/grow/website-fixes).
 
-<!-- CLIP: grow/recs-snooze — Clicking Snooze a week on one item and showing it leaves the Open list -->
+<video src="/assets/docs/grow/recs-snooze.mp4" poster="/assets/docs/grow/recs-snooze.jpg" autoplay muted loop playsinline aria-label="Clicking Snooze a week on the second recommendation; it leaves the Open list."></video>
 
-<!-- CLIP: grow/recs-dismissed-reopen — Changing Status to Dismissed and clicking Reopen on an item -->
+<video src="/assets/docs/grow/recs-dismissed-reopen.mp4" poster="/assets/docs/grow/recs-dismissed-reopen.jpg" autoplay muted loop playsinline aria-label="Dismissing a recommendation, switching Status to Dismissed, and clicking Reopen on it so it leaves the Dismissed list."></video>
 
 > **Note:** Accept, Dismiss, Snooze, Reopen and Prepare change need the Editor role.
 

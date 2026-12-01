@@ -31,7 +31,7 @@ The most confident suggestions come first.
 
 Clara writes the draft with your brand guidelines and product knowledge. A draft is never published by itself. Publishing needs approval.
 
-<!-- CLIP: grow/competitor-draft-response — On a What to act on card that already has a draft: Draft started. and clicking Open draft -->
+<video src="/assets/docs/grow/competitor-draft-response.mp4" poster="/assets/docs/grow/competitor-draft-response.jpg" autoplay muted loop playsinline aria-label="Choosing LinkedIn post on a What to act on card and clicking Draft response; the card says Draft started., and Open draft then shows the finished draft in My work."></video>
 
 > **Note:** Drafting needs the Editor role and access to the product.
 
@@ -40,7 +40,7 @@ Clara writes the draft with your brand guidelines and product knowledge. A draft
 1. Click **Dismiss** on the card. It shows "Dismissed" and leaves the list.
 2. Click **Show dismissed** at the top of the section to see dismissed cards. Click **Hide dismissed** to hide them again.
 
-<!-- CLIP: grow/competitor-dismiss — Dismiss a card, then Show dismissed -->
+<video src="/assets/docs/grow/competitor-dismiss.mp4" poster="/assets/docs/grow/competitor-dismiss.jpg" autoplay muted loop playsinline aria-label="Clicking Dismiss on a What to act on card, which leaves the list, then Show dismissed brings it back marked Dismissed."></video>
 
 A card with a started draft stays, with "Draft started." and **Open draft**.
 

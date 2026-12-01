@@ -22,7 +22,7 @@ With no checks yet, the tab reads **No reports yet**: "Each check writes a repor
 4. Click an item to open it in **Recommendations**. Long lists show the first eight and a link for the rest.
 5. Read **Open issues in this report** (a bar by priority) and **Its top actions**.
 
-<!-- CLIP: grow/history-what-changed — Picking a report from the list and reading What changed (Fixed, New, Came back) -->
+<video src="/assets/docs/grow/history-what-changed.mp4" poster="/assets/docs/grow/history-what-changed.jpg" autoplay muted loop playsinline aria-label="On History and trends, choosing the older check from the Report list and then the latest check, with the What changed lists Fixed, New and Came back."></video>
 
 Some reports aren't compared:
 
@@ -49,7 +49,7 @@ When Clara prepares a change and opens a pull request, **Changes made through Cl
 
 A line links to the pull request on GitHub when there is one. See [Fixes and pull requests](/docs/grow/website-fixes).
 
-<!-- CLIP: grow/history-changes-via-clara — Scrolling the History & trends tab down to Changes made through Clara -->
+<video src="/assets/docs/grow/history-changes-via-clara.mp4" poster="/assets/docs/grow/history-changes-via-clara.jpg" autoplay muted loop playsinline aria-label="Scrolling the History and trends tab down to Changes made through Clara, which lists a change proposed for review and a change accepted on the website code."></video>
 
 ## FAQ
 

@@ -43,7 +43,7 @@ If the account has no properties, add and verify the website in Search Console, 
 
 Google finishes each day's data during the next day, so the newest numbers are about a day old. Changes show once both 28-day periods have data. See [Your website overview](/docs/grow/visibility-report).
 
-<!-- CLIP: grow/gsc-overview-tiles — The overview of a website with Search Console data: the Google search performance tiles with Clicks, Times shown, Click rate and Average position -->
+<video src="/assets/docs/grow/gsc-overview-tiles.mp4" poster="/assets/docs/grow/gsc-overview-tiles.jpg" autoplay muted loop playsinline aria-label="The Overview of a website with Search Console data: the Google search performance tiles Clicks, Times shown, Click rate and Average position, each with a small trend line."></video>
 
 ## Import Google AI numbers
 

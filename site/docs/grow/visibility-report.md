@@ -26,9 +26,9 @@ If a check stops, the page says "The last check stopped." with the reason and a 
 3. **Site health** shows the number of open issues and a bar by priority: **Fix first**, **Important** and **Worth doing**. **Fix first** can stop search engines reaching or showing pages. Below it, "Since the previous check" counts what was fixed, what is new and what came back. "Came back" means it was fixed before and the check found it again.
 4. **What to do next** lists the top actions, each with a priority badge. Click **All recommendations** to see the rest.
 
-<!-- CLIP: grow/overview-tour — The Overview tab scrolling from the Google search performance area down through Page speed and Site health to What to do next -->
+<video src="/assets/docs/grow/overview-tour.mp4" poster="/assets/docs/grow/overview-tour.jpg" autoplay muted loop playsinline aria-label="The Overview tab scrolling from the Google search performance area down through Page speed and Site health to What to do next."></video>
 
-<!-- CLIP: grow/overview-speed-toggle — Clicking Mobile then Desktop in the Page speed panel -->
+<video src="/assets/docs/grow/overview-speed-toggle.mp4" poster="/assets/docs/grow/overview-speed-toggle.jpg" autoplay muted loop playsinline aria-label="Clicking Desktop in the Page speed panel to see the desktop numbers, then clicking Mobile again."></video>
 
 ### How many pages Clara checks
 
@@ -41,7 +41,7 @@ Under **Site health**, "Checked N of M pages found" tells you how much of the si
 3. Click **Save schedule**. The panel shows "Next check: ..." with the date.
 4. Click **Pause** to stop the scheduled checks, and **Resume** to start them again.
 
-<!-- CLIP: grow/overview-schedule — Choosing Weekly in Regular checks and clicking Save schedule -->
+<video src="/assets/docs/grow/overview-schedule.mp4" poster="/assets/docs/grow/overview-schedule.jpg" autoplay muted loop playsinline aria-label="Choosing Weekly under How often in Regular checks and clicking Save schedule; the summary then reads Weekly at 09:00 with the next check."></video>
 
 Every two days and weekly count from today. Scheduled checks act for whoever saved the schedule. If that person later loses access to the product, the checks stop and ask you to save the schedule again.
 

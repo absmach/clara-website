@@ -29,7 +29,7 @@ Clara only reads your site. It never changes it. The one way a change can reach 
 6. In the **GitHub** step, connect GitHub and choose the **Repository behind the website** and the **Base branch** if you want Clara to propose fixes as draft pull requests. Otherwise click **Skip and start**. If you connected something, the button reads **Finish and start**.
 7. You land on the website's page with the message "The first check has started." The check takes a few minutes. See [Your website overview](/docs/grow/visibility-report).
 
-<!-- CLIP: grow/visibility-start — Plays > Improve website visibility: type a website that is already set up, see already has its page, click Open it, and land on its overview -->
+<video src="/assets/docs/grow/visibility-start.mp4" poster="/assets/docs/grow/visibility-start.jpg" autoplay muted loop playsinline aria-label="Typing example.com in the Improve website visibility dialog, choosing Acme Analytics, clicking Next, seeing that the website already has its page, and clicking Open it to land on its Overview."></video>
 
 If the website is already set up, the dialog shows "already has its page" with an **Open it** button. Existing websites also appear under "Or open one you already check".
 
@@ -48,7 +48,7 @@ Search for **Website visibility** in the global search to open the **Websites** 
 
 With no websites, the page reads **No websites yet**: "Check a website to see how it shows up in search and AI answers."
 
-<!-- CLIP: grow/visibility-websites-list — The Websites page with two sites, one Done and one Running, then clicking one -->
+<video src="/assets/docs/grow/visibility-websites-list.mp4" poster="/assets/docs/grow/visibility-websites-list.jpg" autoplay muted loop playsinline aria-label="The Websites page with one site marked Done and one marked Running; the cursor hovers each, then clicks the first and the website opens on its Overview."></video>
 
 > **Note:** There is no sidebar entry for this page. Reach it with global search or from **My work**.
 

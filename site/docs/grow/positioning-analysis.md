@@ -16,12 +16,12 @@ The play page shows an **Analyze** badge next to the title. It means the play an
 ## Run an analysis
 
 1. Open the **Competitive positioning analysis** card. The page shows **Settings**, **What this play does**, **What you'll get** and how it works.
-2. Under **Product**, choose a product or **Organization-level**.
-3. In **Competitor websites**, enter one address per line. Add up to 5. Clara reads a few pages of each.
-4. In **Your website**, leave the default (your organization's website) or enter another address.
+2. In **Competitor websites**, enter one address per line. Add up to 5. Clara reads a few pages of each.
+3. In **Your website**, leave the default (your organization's website) or enter another address.
+4. Under **Product**, choose a product or **Organization-level**.
 5. Click **Run now**.
 
-<!-- CLIP: grow/positioning-run — Play page with three competitor sites typed in, the cursor resting on Run now -->
+<video src="/assets/docs/grow/positioning-run.mp4" poster="/assets/docs/grow/positioning-run.jpg" autoplay muted loop playsinline aria-label="The Competitive positioning analysis page: three competitor sites typed in, Acme Analytics chosen, then Run now; the run page ticks off each step until it reads Done with five documents."></video>
 
 > **Note:** Running the play needs the Editor role. You may hit a usage limit. If you start it from a private chat, the documents are private to you.
 
@@ -36,7 +36,7 @@ The run page is titled **Competitive positioning analysis**, with your site "aga
 
 When it is done, the banner says "Done. All five documents are saved in **My work**."
 
-<!-- CLIP: grow/positioning-progress — The run page of a finished analysis: all seven steps done and the five documents listed as links -->
+<video src="/assets/docs/grow/positioning-progress.mp4" poster="/assets/docs/grow/positioning-progress.jpg" autoplay muted loop playsinline aria-label="The run page of a finished analysis: all seven steps done and the five documents listed as links."></video>
 
 You can leave the page. The documents appear in **My work** as Clara writes them. Earlier runs are listed under **Recent analyses** on the play page.
 
@@ -50,7 +50,7 @@ You can leave the page. The documents appear in **My work** as Clara writes them
 
 Start with the brief. It is the summary of the other four.
 
-<!-- CLIP: grow/positioning-brief — Opening the Positioning and competitive brief from the Documents list -->
+<video src="/assets/docs/grow/positioning-brief.mp4" poster="/assets/docs/grow/positioning-brief.jpg" autoplay muted loop playsinline aria-label="Opening the Positioning and competitive brief from the Documents list; the brief opens in My work."></video>
 
 ## FAQ
 

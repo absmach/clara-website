@@ -22,7 +22,7 @@ The page is titled **Competitors**: "Who you compete with, what they've changed 
 
 The competitor appears in the registry with the status "Waiting for the first read". Adding a website also adds one monitored source for it. Clara doesn't read it until you click **Sync** on that source (see Add a source below).
 
-<!-- CLIP: grow/competitors-add — Add competitor dialog: fill Name, Website, Relationship, Save; the card shows Waiting for the first read -->
+<video src="/assets/docs/grow/competitors-add.mp4" poster="/assets/docs/grow/competitors-add.jpg" autoplay muted loop playsinline aria-label="The Add competitor dialog filled with a name, a website and the Direct relationship, then Save; the new card shows Waiting for the first read."></video>
 
 ## Let Clara suggest competitors
 
@@ -34,7 +34,7 @@ The competitor appears in the registry with the status "Waiting for the first re
 
 Nothing is watched until you approve it.
 
-<!-- CLIP: grow/competitors-find — Reading where Clara found a suggestion under Suggested competitors, with Approve and Dismiss beside it -->
+<video src="/assets/docs/grow/competitors-find.mp4" poster="/assets/docs/grow/competitors-find.jpg" autoplay muted loop playsinline aria-label="The Suggested competitors list with Approve and Dismiss beside each; opening Where Clara found them on two suggestions shows the pages that led Clara to them."></video>
 
 > **Note:** **Find competitors** shows only for people who may manage competitors for the organization or a product.
 
@@ -78,7 +78,7 @@ When does Clara read a source? When you click **Sync**, when you approve a sugge
 
 The **Sync history** tab lists each read, with its result and how many pages it kept.
 
-<!-- CLIP: grow/competitors-activity — Activity tab: set the Page type filter, expand Pricing, offers and launches on a row -->
+<video src="/assets/docs/grow/competitors-activity.mp4" poster="/assets/docs/grow/competitors-activity.jpg" autoplay muted loop playsinline aria-label="On the Activity tab, setting Page type to Pricing and expanding Pricing, offers and launches on a row to show the quoted pricing text."></video>
 
 > **Note:** Adding, editing, syncing and approving need the Editor role and access to the product.
 
