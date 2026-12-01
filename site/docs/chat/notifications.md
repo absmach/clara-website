@@ -59,4 +59,4 @@ When a list is empty, you see "No notifications yet.", "No unread notifications.
 ## Next steps
 - [Chat history and sharing](/docs/chat/chats)
 - [Search](/docs/chat/search)
-- [Review and share your work](/docs/publish/review-and-approvals)
+- [Review and approvals](/docs/publish/review-and-approvals)
