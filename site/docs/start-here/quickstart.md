@@ -93,7 +93,7 @@ Nothing is published until you click. For content Clara can't publish itself, su
 1. On the draft's page, check the text and any claims Clara flags.
 2. Click **Approve**.
 
-<video src="/assets/docs/start-here/quickstart-approve.mp4" poster="/assets/docs/start-here/quickstart-approve.jpg" autoplay muted loop playsinline aria-label="On a release announcement draft page, clicking Approve replaces the button with the line Approved by John Doe replaces the button"></video>
+<video src="/assets/docs/start-here/quickstart-approve.mp4" poster="/assets/docs/start-here/quickstart-approve.jpg" autoplay muted loop playsinline aria-label="On a release notes draft page, clicking Approve replaces the button with the line Approved by John Doe and the date"></video>
 
 **You should see:** the line "Approved by" followed by your name and the date in place of the button.
 
