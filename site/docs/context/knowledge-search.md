@@ -35,7 +35,7 @@ Organization admins see three buttons on each passage: **Pin**, **Correct** and 
 - **Correct** lets you replace the text. Write what the passage should say under "Write what this should say", then click **Save correction**. The passage shows **Corrected by you** and **Pinned**, and your text replaces the original everywhere Clara reads. The source itself isn't changed.
 - **Exclude** stops Clara using the passage.
 
-<video src="/assets/docs/context/search-correct.mp4" poster="/assets/docs/context/search-correct.jpg" autoplay muted loop playsinline aria-label="Clicking Correct on a Find information result, replacing the text with a corrected sentence and clicking Save correction; the passage shows the new text with Corrected by you and Pinned"></video>
+<video src="/assets/docs/context/search-correct.mp4" poster="/assets/docs/context/search-correct.jpg" autoplay muted loop playsinline aria-label="Searching Find information for analytics, clicking Correct on the first passage, replacing its text with a short corrected sentence and clicking Save correction; the corrected passage is at the top of the results marked Corrected by you and Pinned"></video>
 
 Memory results are labelled "Memory ·" followed by the kind. You can exclude them, but not pin or correct them.
 

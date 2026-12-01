@@ -44,7 +44,7 @@ The **Carousel studio** says "One story, in each channel's format." and "Shape y
 2. Click **Download PDF** for LinkedIn, or **Download images + caption** for Instagram.
 3. For Instagram, **Make Instagram images** makes the 1080×1350 JPEGs so you can check them before publishing.
 
-<!-- CLIP: create/carousel-approve-export — Ready to share: Approve current revision, Download PDF -->
+<video src="/assets/docs/create/carousel-approve-export.mp4" poster="/assets/docs/create/carousel-approve-export.jpg" autoplay muted loop playsinline aria-label="In the Carousel studio, under Ready to share, clicking Approve current revision, which changes to Approved, and the Download PDF button then appears next to it"></video>
 
 > **Note:** You can't approve with unsaved changes, or while illustrations are still being made ("Waiting for the illustrations to finish."). If one failed, you see "An illustration failed. Make it again or remove it." Downloads need the export service. When it isn't available, the download is greyed out with the reason.
 
