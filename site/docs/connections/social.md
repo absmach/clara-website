@@ -99,7 +99,7 @@ To use an app password instead, open **Advanced: app password**. In Bluesky, go 
 ## Pinterest and TikTok
 
 - **Pinterest**: click **Connect** and approve Clara on Pinterest's sign-in page. If a dialog asks for them first, an admin enters a **Client ID** and **Client Secret** first.
-- **TikTok**: click **Connect** and sign in with the TikTok account. On the card, **Options** has **Upload to TikTok drafts** and **Read performance stats**. Both are off until you click **Turn on**, which reconnects TikTok to ask for the extra permission. **Upload to TikTok drafts** lets Calendar send an approved video to the account's TikTok inbox as a draft. You finish and post it in TikTok. Until TikTok audits your organization's TikTok app, TikTok limits who can use it and keeps direct posts private.
+- **TikTok**: click **Connect** and sign in with the TikTok account. On the card, **Options** has **Upload to TikTok drafts** and **Read performance stats**. Both are off until you click **Turn on**, which reconnects TikTok to ask for the extra permission. **Upload to TikTok drafts** lets Calendar send an approved video to the account's TikTok inbox as a draft. You finish and post it in TikTok. On the connected TikTok page, **TikTok posts** has a **Review TikTok posts** button. It opens the TikTok review page, where you check each video, choose who can see it and confirm the creator settings before it is posted. See [Review a TikTok video](/docs/publish/tiktok). Until TikTok audits your organization's TikTok app, TikTok limits who can use it and keeps direct posts private.
 
 > **Note:** Connecting a channel never publishes anything. Every post still needs approval, and each personal profile also needs its owner's consent.
 

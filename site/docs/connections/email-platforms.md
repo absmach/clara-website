@@ -52,6 +52,8 @@ The section shows the status, such as "Not handed over yet" or "Scheduled for" a
 
 > **Note:** You start every hand-over yourself, and Clara adds no approval step of its own. What it may do is what your email platform allows (for listmonk, the API user's role). Scheduling is a button you click, so only people who should be able to schedule should have the Editor role. Sending always stays with the email platform.
 
+> **Note:** Unlike Mailchimp, scheduling a campaign on listmonk doesn't wait for approval in Clara. On the connected listmonk page, **Scheduling** reminds you to check the campaign and its send time before you ask Clara to schedule it.
+
 ## FAQ
 
 **Does Clara send newsletters itself?** No. Clara hands the issue to Mailchimp or listmonk, and that platform sends it.

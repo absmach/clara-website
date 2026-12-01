@@ -5,7 +5,7 @@ order: 3
 ---
 # Google
 
-One Google sign-in connects every Google service Clara can use. You tick the services you want. Each service asks Google only for its own permissions, and nothing is ticked by default. Connecting never changes anything in Google by itself.
+One Google sign-in connects every Google service Clara can use. You tick the services you want. Each service asks Google only for its own permissions, and nothing is ticked by default. Connecting never changes anything in Google by itself. Clara sends email only when a person approves a media pitch.
 
 **Where to find it:** sidebar → **Connectors** → **Google** card (at the top of **All connectors**)
 
@@ -56,9 +56,9 @@ Open the **Gmail** card.
 3. Optionally fill in **And only mail matching (optional)**, for example `-category:promotions newer_than:2y`.
 4. Click **Save**.
 
-Clara searches only what you chose, as the connected account. Email is never added to your shared knowledge. Click **Stop searching** to take the permission back.
+Clara searches only what you chose, as the connected account. Email is never added to your shared knowledge. Clara can also send a media pitch email, but only once a person approves it. Click **Stop searching** to take the permission back.
 
-Under **Options**, **Gmail drafts** lets Clara create drafts in your Gmail Drafts folder. Click **Turn on**. Nothing is sent: a person sends each draft from Gmail.
+Under **Options**, **Gmail drafts** lets Clara create drafts in your Gmail Drafts folder. Click **Turn on**. This option never sends anything: a person sends each draft from Gmail.
 
 <!-- CLIP: connections/gmail-search-scope — On the Gmail card, click Choose, pick Only these labels, tick two labels, click Save -->
 
@@ -92,7 +92,7 @@ To stop Clara reading a file, click **Remove selection** next to it. Clara saves
 
 **What does "Permission required" mean?** The Google sign-in you made doesn't include that service yet. Click **Connect**, tick the service and sign in again.
 
-**Does Gmail send emails on its own?** No. Clara can search the mail you allow and create drafts. A person sends each draft from Gmail.
+**Does Gmail send emails on its own?** No. Clara can search the mail you allow and create drafts, and a person sends each draft from Gmail. The one email Clara sends is a media pitch, and only after a person approves it.
 
 ## Next steps
 - [Connections overview](/docs/connections/overview)

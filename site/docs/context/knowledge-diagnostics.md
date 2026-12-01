@@ -35,7 +35,7 @@ Below them, each source that needs attention explains the problem in words. When
 The **Actions** column shows what applies to the source:
 
 - **Cancel** stops a sync that is running.
-- **Resync** reads the source again. The page doesn't always refresh by itself, so open **Diagnostics** again to see the new **Synced** time. A source that keeps failing stays in **Needs attention** with its reason.
+- **Resync** reads the source again. The row shows **Syncing…** while it works, then the new **Synced** time appears by itself. A source that keeps failing stays in **Needs attention** with its reason.
 - **Embed** prepares passages that are missing their embeddings, so meaning search works. You see "Embedding queued."
 - **Rebuild graph** builds the knowledge graph again after a failure. You see "Knowledge graph build queued."
 

@@ -56,7 +56,7 @@ The agent's page has these tabs:
 - **Learning**: what the agent has learned.
 - **Settings**: the autonomy summary and the **Danger zone**.
 
-Community Manager also has a **Comments** tab, with the comments it has found. Briefing also has a **Meetings** tab.
+An agent has a **Comments** tab, with the comments it has found, when one of its jobs starts on comments. It has a **Meetings** tab when one of its jobs starts on meeting transcripts. Community Manager and Briefing have them, and so do copies of them that keep those jobs.
 
 ## Run a job once and open the draft
 

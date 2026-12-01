@@ -76,7 +76,7 @@ If something is wrong, a message appears above the canvas in plain words, for ex
 ### The building blocks
 
 **Triggers**
-- **Trigger**: start from a schedule, a webhook or an event.
+- **Trigger**: start manually, on a schedule, from a webhook or on an event.
 
 **AI & content**
 - **Research & angle**: research current sources and select a shared angle.
