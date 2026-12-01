@@ -17,7 +17,7 @@ The page title is **Calendar**, with the subtitle "A shared plan for what Clara 
 2. Click the arrows to go to the previous or next period. Click **Today** to come back.
 3. Open **Calendar timezone** and choose a zone. Every time on the page changes to that zone. The footer says "All times in" followed by the zone.
 
-<!-- CLIP: publish/calendar-views — Calendar: click Week, Month, then Agenda; then open Calendar timezone and pick another zone -->
+<video src="/assets/docs/publish/calendar-views.mp4" poster="/assets/docs/publish/calendar-views.jpg" autoplay muted loop playsinline aria-label="Calendar: switching from Week to Month and then Agenda, then opening Calendar timezone and choosing Europe/London; the times on the page change to the new zone"></video>
 
 - **Week** and **Day** show each card with its time.
 - **Month** shows one line per item and "+N more" when a day is full. Click it to open that day.
@@ -56,9 +56,9 @@ If you connected Google Calendar and picked calendars as key dates, their events
 2. Calendar switches to **Agenda** and shows only those items, on every date. Click the chip again to go back to your earlier view.
 3. To narrow further, use **Channel** (**All actions**, **LinkedIn**, **X / Twitter**, **Workflow starts**), **Status**, **Added or approved by** and **Campaign**. **Status** is disabled while a chip is active.
 
-<!-- CLIP: publish/calendar-filter — Calendar: click the "need approval" chip, the Agenda lists only those items, then click Approve on one row -->
+<video src="/assets/docs/publish/calendar-filter.mp4" poster="/assets/docs/publish/calendar-filter.jpg" autoplay muted loop playsinline aria-label="Calendar: clicking the need approval chip switches to Agenda with only the items waiting for approval; clicking Approve on one row opens it, it shows Scheduled, and after closing the panel that row has left the list"></video>
 
-In the filtered **Agenda**, each row has the buttons you need, such as **Approve** (**Review and approve** when claims need a look), **Retry**, **Choose a new time** or **Dismiss**, so you can act without opening it.
+In the filtered **Agenda**, each row has the buttons you need, such as **Approve** (**Review and approve** when claims need a look), **Retry**, **Choose a new time** or **Dismiss**, so you can act without opening it. **Approve** also opens the item's details, which then show **Scheduled** and "Ready for its scheduled time".
 
 ## Open an item and leave a note
 
@@ -68,7 +68,7 @@ In the filtered **Agenda**, each row has the buttons you need, such as **Approve
 4. Use the buttons at the bottom: **Approve & schedule**, **Cancel**, **Delete** or **Dismiss**, depending on the status.
 5. Close the panel with the x, or press Escape.
 
-<!-- CLIP: publish/calendar-comment — Calendar: click a card, type a note in Comment, click Add comment; the note appears under Team activity -->
+<video src="/assets/docs/publish/calendar-comment.mp4" poster="/assets/docs/publish/calendar-comment.jpg" autoplay muted loop playsinline aria-label="Calendar: opening a card, typing Please check the link before this goes out. in Comment and clicking Add comment; the note appears under Team activity"></video>
 
 Cards for workflows open a panel called **Workflow run** or **Planned workflow run**. It has **Open workflow** and, for people who may run it, **Run now**.
 

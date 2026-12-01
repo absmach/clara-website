@@ -24,7 +24,7 @@ The page is always in the sidebar. It becomes useful once you connect an adverti
 
 With no proposals, the page says **Start with a campaign proposal**: "Connect a supported advertising account, then ask Clara to draft a campaign. Preparation keeps campaigns paused. You approve spending separately." Click **Talk to Clara** to start.
 
-<!-- CLIP: publish/ads-empty — Advertising empty state: click Draft a proposal and Home opens -->
+<video src="/assets/docs/publish/ads-empty.mp4" poster="/assets/docs/publish/ads-empty.jpg" autoplay muted loop playsinline aria-label="Advertising with no proposals: clicking Draft a proposal opens Home, ready for a chat"></video>
 
 ## Review a proposal
 

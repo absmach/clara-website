@@ -20,9 +20,9 @@ You need a draft first. Create one in [Plays](/docs/create/plays) or ask Clara i
 5. Under **Publish as**, choose the account to post from. Accounts are grouped as **Company accounts** and **My accounts**.
 6. Set **Date**, **Time** and **Timezone**.
 7. Click **Add to calendar**. The item appears with **Needs approval**.
-8. Click the new card, then **Approve & schedule**. The card shows **Scheduled** and "Ready for its scheduled time".
+8. The details panel of the new item opens. Click **Approve & schedule**. The card shows **Scheduled** and "Ready for its scheduled time".
 
-<!-- CLIP: publish/schedule-post — Calendar: click Schedule post, choose a draft, pick Publish as, date and time, click Add to calendar, then Approve & schedule; the card turns Scheduled -->
+<video src="/assets/docs/publish/schedule-post.mp4" poster="/assets/docs/publish/schedule-post.jpg" autoplay muted loop playsinline aria-label="Calendar: clicking Schedule post, choosing a LinkedIn draft, choosing the company account under Publish as, picking tomorrow and 09:00, clicking Add to calendar, then Approve & schedule; the panel shows Scheduled"></video>
 
 > **Note:** You can plan a post before choosing an account, but it cannot be approved until you do. The panel lists what is missing, with a fix next to each: **Open Connectors**, **Choose an account** or **Open draft to review**.
 
@@ -54,7 +54,7 @@ Instagram needs one reviewed image. Add it in the draft editor.
 1. Drag the card to another day. It keeps its time and its approval.
 2. Or click the card, open **Change time or account**, change **Date**, **Time**, **Timezone** or **Publish as**, and click **Save changes**.
 
-<!-- CLIP: publish/move-post — Calendar week view: drag a card from Tuesday to Thursday; Clara says it moved and its approval still applies -->
+<video src="/assets/docs/publish/move-post.mp4" poster="/assets/docs/publish/move-post.jpg" autoplay muted loop playsinline aria-label="Calendar week view: dragging a Scheduled card from Tuesday to Thursday; the card now sits on Thursday with the same time"></video>
 
 A message tells you the result: "Its approval still applies." or "It still needs approval."
 
@@ -71,7 +71,7 @@ A message tells you the result: "Its approval still applies." or "It still needs
 3. Check the text and images. Choose the account in **Publish as**.
 4. Click **Approve & publish now**. If claims need a look, the button says **Acknowledge and publish now**.
 
-<!-- CLIP: publish/publish-now — My work draft: click Publish now, check the preview, click Approve & publish now; the draft shows Publishing… -->
+<video src="/assets/docs/publish/publish-now.mp4" poster="/assets/docs/publish/publish-now.jpg" autoplay muted loop playsinline aria-label="A LinkedIn draft in My work: clicking Publish now opens a dialog with Publish as set to the company account, a text preview and the Approve & publish now button; the clip stops before approving"></video>
 
 This approves the saved version and posts it to the account shown. The result appears in Calendar. The status goes from **Publishing…** to **Published**, with **View published post**.
 

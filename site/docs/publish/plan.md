@@ -17,7 +17,7 @@ Your agents work to a plan. The **Plan** view in Calendar shows what Clara has b
 
 Some lines say "Runs on its own schedule". That is a workflow with its own schedule.
 
-<!-- CLIP: publish/plan-view — Calendar: click Plan, expand Why this plan, scroll the day list -->
+<video src="/assets/docs/publish/plan-view.mp4" poster="/assets/docs/publish/plan-view.jpg" autoplay muted loop playsinline aria-label="Calendar: clicking Plan, expanding Why this plan, moving down the day list of booked work, then opening Ideas and Not booked"></video>
 
 If there is no plan yet, the page says "No plan yet. Use Re-plan now and Clara will book your agents' coming work." Click **Re-plan now**. Clara answers "Clara is preparing your plan…" and the plan appears.
 
@@ -32,7 +32,7 @@ If there is no plan yet, the page says "No plan yet. Use Re-plan now and Clara w
 
 Your guidance shows under **Active**, with its end date, or "no end date". Click **Edit** to change it, or **Clear** to remove it. Guidance past its date shows as "Expired".
 
-<!-- CLIP: publish/plan-guidance — Plan view: type guidance in Tell Clara what to focus on, set Until…, send; the plan updates and the guidance shows under Active -->
+<video src="/assets/docs/publish/plan-guidance.mp4" poster="/assets/docs/publish/plan-guidance.jpg" autoplay muted loop playsinline aria-label="Calendar Plan view: typing Push the Acme Analytics launch next week, no posts on Fridays. in Tell Clara what to focus on, setting Until to Dec 11 and sending; the guidance shows under Active and the plan updates with a new summary and reply"></video>
 
 ## See what Clara suggests and what it left out
 
@@ -49,7 +49,7 @@ Calendar has no separate gap finder. Gaps show up in these two lists.
 
 Items whose agent you paused show **On hold: agent paused**. If their time passes meanwhile they show **Missed while paused**.
 
-<!-- CLIP: publish/autopilot-pause — Calendar header: click Pause autopilot, the button becomes Resume autopilot, then click it again -->
+<video src="/assets/docs/publish/autopilot-pause.mp4" poster="/assets/docs/publish/autopilot-pause.jpg" autoplay muted loop playsinline aria-label="Calendar header: clicking Pause autopilot, which becomes Resume autopilot, then clicking Resume autopilot so the button reads Pause autopilot again"></video>
 
 Pausing holds automatic actions for approval. It does not undo work that already happened. To stop an agent for good, pause the agent itself. See [Choose your level of autonomy](/docs/automate/autonomy).
 

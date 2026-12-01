@@ -38,7 +38,7 @@ Approving does not always publish. Each place below says what it triggers.
 2. In **Needs your attention**, read the card. Click **Open the draft** to see the whole text.
 3. Click **Approve**. Clara answers "Approved." and the card leaves the list.
 
-<!-- CLIP: publish/home-approve — Home, Needs your attention: click Approve on a draft card; the list ends on "You're up to date. Nothing needs your attention." -->
+<video src="/assets/docs/publish/home-approve.mp4" poster="/assets/docs/publish/home-approve.jpg" autoplay muted loop playsinline aria-label="Home, Needs your attention with two draft cards: clicking Approve on the first and then on the second; the list ends on You're up to date. Nothing needs your attention."></video>
 
 **You should see:** the list says "You're up to date. Nothing needs your attention." once every card is handled.
 
@@ -55,11 +55,11 @@ To stop the whole run instead, open the workflow and choose **Reject and stop th
 
 There is no single "Request changes" button. Use the one that fits where you are:
 
-- **Workflow draft review.** Open the workflow, type what to change in **Feedback** ("What should Clara change?") and click **Revise with feedback**. Clara revises the draft and the review opens again when it is ready.
+- **Workflow draft review.** Open the workflow's **Activity** tab, type what to change in **Feedback** ("What should Clara change?") and click **Revise with feedback**. Clara revises the draft and the review opens again when it is ready.
 - **Media pitch.** Click **Send back**.
 - **Any other draft.** Tell Clara what to change in the draft's chat, or edit the draft yourself. Editing reopens its approval.
 
-<!-- CLIP: publish/workflow-revise — Workflow page, Draft reviews panel: type feedback in Feedback and click Revise with feedback; the row says Clara is revising the draft -->
+<video src="/assets/docs/publish/workflow-revise.mp4" poster="/assets/docs/publish/workflow-revise.jpg" autoplay muted loop playsinline aria-label="A workflow page: opening the Activity tab, typing Make the opening shorter. in Feedback under Draft reviews and clicking Revise with feedback; the draft's row then says Clara is revising this draft using your feedback"></video>
 
 ## Approve and schedule a post in Calendar
 
@@ -67,7 +67,7 @@ There is no single "Request changes" button. Use the one that fits where you are
 2. Click **Approve** on a row, or open the item and click **Approve & schedule**.
 3. The item shows **Scheduled** and "Ready for its scheduled time".
 
-<!-- CLIP: publish/calendar-approve — Calendar: open an item that needs approval and click Approve & schedule; the card turns Scheduled -->
+<video src="/assets/docs/publish/calendar-approve.mp4" poster="/assets/docs/publish/calendar-approve.jpg" autoplay muted loop playsinline aria-label="Calendar week view: opening a Needs approval card for Tuesday and clicking Approve & schedule; the panel shows Scheduled and Ready for its scheduled time, and the card turns Scheduled"></video>
 
 For the full flow, see [Schedule, move and publish a post](/docs/publish/schedule-a-post).
 

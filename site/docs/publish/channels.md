@@ -32,7 +32,7 @@ Changing any of these settings asks for a new approval.
 2. The card shows **Publishing…** and then **Published**.
 3. Open the card and click **View published post** to see it on the channel.
 
-<!-- CLIP: publish/post-published — Calendar: open a Published card and click View published post -->
+<video src="/assets/docs/publish/post-published.mp4" poster="/assets/docs/publish/post-published.jpg" autoplay muted loop playsinline aria-label="Calendar Agenda: opening a Published card; the panel shows Published and a View published post link, which the cursor points at"></video>
 
 If a post is removed from a channel later, Clara shows "Removed from" and the channel and date. If that is wrong, click **Not removed** on the draft.
 
@@ -64,7 +64,7 @@ Sometimes the channel does not say whether a post arrived. The card shows **Chec
 
 A **Blocked** card shows why, for example that the account was disconnected. In the **Agenda** list you can click **Choose a new time**, **Cancel** or **Dismiss**. Open the item and use **Check the account in Connectors** to fix the account.
 
-<!-- CLIP: publish/blocked-new-time — Calendar Agenda, need attention filter: click Choose a new time on a Blocked item and save a new time -->
+<video src="/assets/docs/publish/blocked-new-time.mp4" poster="/assets/docs/publish/blocked-new-time.jpg" autoplay muted loop playsinline aria-label="Calendar, need attention chip: clicking Choose a new time on a Blocked X post, changing Time to 14:00 and clicking Save changes; the panel shows the new time, Dec 3 14:00"></video>
 
 > **Note:** Admins can approve and retry. Editors can reschedule, cancel and dismiss. Automatic posts that failed link to **Review autonomy settings and decisions**.
 

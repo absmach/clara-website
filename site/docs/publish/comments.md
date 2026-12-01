@@ -35,9 +35,10 @@ Clara marks a comment **Needs you** when a person should decide, and says why on
 
 1. On a card, click **Draft a reply**. Clara writes one. The reply shows as **Suggested reply**.
 2. Read it. If you want to change it, click **Edit**, change the text and click **Save draft**. To write your own from scratch, click **Write a reply**.
-3. Click **Approve and post**. The reply shows **Posting…** and then **Posted**. Click **Open our reply** to see it on the network.
 
-<!-- CLIP: publish/comments-reply — Comments: on a To do card click Draft a reply, then Approve and post; the reply shows Posted -->
+<video src="/assets/docs/publish/comments-reply.mp4" poster="/assets/docs/publish/comments-reply.jpg" autoplay muted loop playsinline aria-label="Comments: a To do card with a suggested reply; clicking Edit, adding a sentence to the text and clicking Save draft; the reply now shows Waiting for approval"></video>
+
+3. Click **Approve and post**. The reply shows **Posting…** and then **Posted**. Click **Open our reply** to see it on the network.
 
 If the reply makes claims Clara could not check, the card says "Check the facts in this reply before posting." Read it carefully first.
 
@@ -52,7 +53,7 @@ When you are editing, **Post reply** approves and posts in one step.
 3. When Clara proposes a reply, click **Use this reply**. It becomes the draft.
 4. Check the draft, then click **Approve and post**.
 
-<!-- CLIP: publish/comments-talk — Comments: click Talk to Clara, ask for a friendlier version, click Use this reply; the draft on the card changes -->
+<video src="/assets/docs/publish/comments-talk.mp4" poster="/assets/docs/publish/comments-talk.jpg" autoplay muted loop playsinline aria-label="Comments: clicking Talk to Clara opens a side chat that already holds Clara's friendlier reply; clicking Use this reply puts it on the card, which shows it as the draft waiting for approval"></video>
 
 ## Close a comment without replying
 
@@ -65,7 +66,7 @@ Both move the comment out of **To do**.
 
 When there are enough comments, an **Insights** panel shows the week's themes with short quotes. Click **Promote** to turn a theme into a content idea that the planner reads. Click **Dismiss** to remove it. A promoted theme shows **Content idea**.
 
-<!-- CLIP: publish/comments-promote — Comments: in the Insights panel click Promote on a theme; it shows Content idea -->
+<video src="/assets/docs/publish/comments-promote.mp4" poster="/assets/docs/publish/comments-promote.jpg" autoplay muted loop playsinline aria-label="Comments, Insights panel: clicking Promote on a theme; the theme then shows Content idea"></video>
 
 > **Note:** Editors can sort and draft. Posting needs permission to use that account. If you lack it, the button is greyed out with "You don't have permission to post on this account." If the account is not connected, it says "Connect this LinkedIn account to post replies." (or X) and links to **Open Connectors**.
 
