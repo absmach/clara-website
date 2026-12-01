@@ -72,3 +72,4 @@ With a launch date, Clara puts each piece on the Calendar on its day, waiting fo
 - [Campaigns](/docs/create/campaigns)
 - [Carousels](/docs/create/carousels)
 - [Brand guidelines](/docs/context/brand)
+- [Review and approvals](/docs/publish/review-and-approvals)
