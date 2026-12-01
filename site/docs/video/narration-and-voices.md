@@ -19,7 +19,7 @@ The card says "Hear a voice read your first line, or play its sample. Choosing o
 4. Click **Use this voice**.
 5. To make a video with no voice, click **No narration** instead.
 
-<video src="/assets/docs/video/choose-voice.mp4" poster="/assets/docs/video/choose-voice.jpg" autoplay muted loop playsinline aria-label="Choose a voice card: the Accent filter set to Australian, Use this voice clicked, and the Storyboard card appears while the narration is recorded."></video>
+<video src="/assets/docs/video/choose-voice.mp4" poster="/assets/docs/video/choose-voice.jpg" autoplay muted loop playsinline aria-label="Choose a voice card: the Accent filter set to British, Hear it clicked on George so a small player reads the first line and the card stays readable, then Use this voice clicked and the Storyboard card appears while the narration is recorded."></video>
 
 **You should see:** the **Storyboard** card with "Recording the narration...". When it finishes, each scene has a small player for its narration.
 
