@@ -60,7 +60,7 @@ Your answers guide the next plan. They don't change existing plans, approvals or
 3. Under **Role**, choose **Viewer** or **Manager**.
 4. Click **Grant access**.
 
-<video src="/assets/docs/context/product-manage-access.mp4" poster="/assets/docs/context/product-manage-access.jpg" autoplay muted loop playsinline aria-label="Clicking Manage access on the Acme Insights product, choosing Jane Doe and the Viewer role and clicking Grant access; Jane Doe appears in the list as a Viewer, then Done"></video>
+<video src="/assets/docs/context/product-manage-access.mp4" poster="/assets/docs/context/product-manage-access.jpg" autoplay muted loop playsinline aria-label="Clicking Manage access on the Acme Insights product, choosing Jane Doe and the Viewer role and clicking Grant access; Jane Doe appears in the list as a Viewer"></video>
 
 - **Viewer** can read the product and what is made with it.
 - **Manager** can also edit the product, manage its sources and manage its people.
