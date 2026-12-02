@@ -26,6 +26,8 @@ Next comes **Choose a voice**. See [Narration and voices](/docs/video/narration-
 
 The **Storyboard** card is your last check before rendering. It has the voice and brand colours, the switches for [captions and on-screen text](/docs/video/text-and-design), each scene with its narration player, the design settings and the [music](/docs/video/music). There is no preview of the finished video, so use the players.
 
+To finish, click **Render video**. Clara makes the video from the approved scenes.
+
 > **Note:** **Render video** stays greyed out until the narration is recorded (if you chose a voice) and while the music is still being prepared.
 
 <video src="/assets/docs/video/render-video.mp4" poster="/assets/docs/video/render-video.jpg" autoplay muted loop playsinline aria-label="Storyboard card: Render video clicked, a Making your video progress card, then the finished video with Approve & download."></video>
