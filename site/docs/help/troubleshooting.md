@@ -7,13 +7,11 @@ order: 1
 
 Find the message you see, or the thing that did not happen, and follow the fix. Messages are quoted exactly as Clara shows them.
 
-**Where to find it:** this page.
-
 ## Signing in
 
-**"Incorrect identifier or password."** The email, username or password is wrong. Check for a typo, then use **Forgot password?** if you are unsure. See [Sign in, sign up and password reset](/docs/account/sign-in).
+**"Incorrect identifier or password."** The email, username or password is wrong. Use **Forgot password?** if you are unsure. See [Sign in, sign up and password reset](/docs/account/sign-in).
 
-**"Too many failed login attempts. Wait *the time shown* before trying again with your existing password."** Wait the time shown, then try again.
+**"Too many failed login attempts. Wait *the time shown* before trying again with your existing password."** Wait, then try again.
 
 **"Sign-in is temporarily unavailable. Please try again shortly."** Clara could not check your details just now. Wait a minute and try again.
 
@@ -21,7 +19,7 @@ Find the message you see, or the thing that did not happen, and follow the fix. 
 
 **"That verification link is invalid or has already been used."** The link in the email was already used, or it is not the full link. Copy the whole link from the email and try again. If it still fails, ask your organization admin.
 
-**There is no Sign up button.** Sign-up is closed for your Clara setup. Ask an administrator to create an account for you.
+**There is no Sign up button.** Sign-up is closed for your Clara setup. Ask an admin to create an account for you.
 
 ## Invitations
 
@@ -41,7 +39,7 @@ Connected accounts live under **Connectors** in the sidebar.
 
 <!-- CLIP: help/reconnect-verify — opening a non-social connector with the red reconnect notice, clicking Reconnect and then Verify connection from the more options menu (optional) -->
 
-**"*The tool* wasn't connected: the login was cancelled or declined."** You closed the sign-in window or clicked cancel. Start the connection again and approve it. LinkedIn, X and Mastodon show a similar message.
+**"*The tool* wasn't connected: the login was cancelled or declined."** You closed or cancelled the sign-in. Start again and approve it. LinkedIn, X and Mastodon show a similar message.
 
 **"*The tool* wasn't connected: the sign-in took longer than 10 minutes. Connect again."** The sign-in timed out. Start again and finish within 10 minutes.
 
@@ -53,7 +51,7 @@ Open **Calendar** and look at the card. A status of **Failed** or **Blocked** ha
 
 **"A tool this post needs is turned off on the *channel* connection. Turn it on in Connectors."** Open that connector and turn the tool on.
 
-**"Reconnect this account before trying again."** The account's access ended. Reconnect it under **Connectors**, as above.
+**"Reconnect this account before trying again."** The account's access ended. Reconnect it, as above.
 
 **"The profile owner has paused publishing. Ask them to authorize it in Connectors."** The owner of that personal profile opens it in **Connectors** and clicks **Authorize publishing**. Saving a profile does not turn publishing on.
 
@@ -83,7 +81,7 @@ See [Autonomy](/docs/automate/autonomy) and [Agents](/docs/automate/agents).
 
 ## Buttons are greyed out
 
-**"You have view-only access. Ask an organization admin for the Editor role to do this."** Your role is Viewer. An admin can change it. See [People and roles](/docs/account/people).
+**"You have view-only access. Ask an organization admin for the Editor role to do this."** Your role is Viewer. See [People and roles](/docs/account/people).
 
 **"Only organization admins can do this."** The action is for admins only, for example changing settings or connecting accounts.
 
@@ -97,9 +95,7 @@ See [Autonomy](/docs/automate/autonomy) and [Agents](/docs/automate/agents).
 
 **Where do I see what Clara did on its own?** In **Settings** → **Autonomy**, the **Decision log** lists what Clara did automatically. For one agent, open it and use its **Activity** tab.
 
-**Where do I get help?** For questions about your organization's setup, such as access, roles or connected accounts, ask your organization admin. For anything else, [contact the Clara team](/contact/) and choose **Support** as the topic. Include the exact message you saw and the page you were on.
-
-**A page shows an error I don't see here. What now?** Reload the page. If it comes back, copy the message and [contact the Clara team](/contact/) with it.
+**Where do I get help?** For access, roles or connected accounts, ask your organization admin. For anything else, or an error not listed here, reload the page, then [contact the Clara team](/contact/) with **Support** as the topic. Include the exact message and the page you were on.
 
 ## Next steps
 - [Sign in, sign up and password reset](/docs/account/sign-in)

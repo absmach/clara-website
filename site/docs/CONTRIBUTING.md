@@ -62,6 +62,8 @@ The docs home lists up to seven pages under **Popular tasks**. Add `popular: <nu
 - Bold UI labels and keep their exact spelling and casing.
 - Don't add screenshots. Use clips only, and only where motion helps.
 - Bots can't watch video. The steps in the text must cover the whole flow without the clip.
+- Explain what an option does and when to use it; don't restate what the screen shows (placeholders, every choice in a list, button positions).
+- Don't repeat the body in the FAQ, and link to the page that covers a topic instead of describing it again.
 - Billing, plans, prices and the Usage tab are out of scope until billing is final.
 
 ## Clips
