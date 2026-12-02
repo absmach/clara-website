@@ -13,7 +13,7 @@ The search box at the top of every page finds pages, plays, settings and your ow
 
 ## Find something
 
-Click the search box, or press **Ctrl K** (Cmd K on a Mac) or **/** when you aren't typing in a field. Type a few letters, then press Enter to open the highlighted result, or pick another with the arrow keys or a click. **Esc** closes search. Before you type, search shows your most recent results and suggested pages.
+Click the search box, or press **Ctrl K** (Cmd K on a Mac) or **/** when you aren't typing in a field. Type a few letters, then press Enter to open the highlighted result, or pick another with the arrow keys or a click.
 
 <video src="/assets/docs/chat/search-open-product.mp4" poster="/assets/docs/chat/search-open-product.jpg" autoplay muted loop playsinline aria-label="Pressing Ctrl K, typing the product name Acme Analytics and pressing Enter on the first result to open the product page"></video>
 

@@ -18,7 +18,7 @@ Every conversation with Clara is saved as a chat. Find recent chats in the sideb
 
 <video src="/assets/docs/chat/chats-rename.mp4" poster="/assets/docs/chat/chats-rename.jpg" autoplay muted loop playsinline aria-label="Opening a chat's three-dot menu in the sidebar, clicking Rename, typing a new title and saving it so the sidebar title updates"></video>
 
-To bring back an archived chat, click **View all chats**, then **Archived**, then **Restore**.
+Restore an archived chat from **View all chats** → **Archived**.
 
 <video src="/assets/docs/chat/chats-restore-archived.mp4" poster="/assets/docs/chat/chats-restore-archived.jpg" autoplay muted loop playsinline aria-label="Clicking View all chats, switching to the Archived filter and clicking Restore on a chat"></video>
 

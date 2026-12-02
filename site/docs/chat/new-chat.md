@@ -13,9 +13,9 @@ Home is where you start a conversation with Clara. Describe an idea, ask a quest
 
 ## What Home shows
 
-- **Quick cards** (**Write something**, **Plan a launch**, **Find a new angle**) open a play. Use them when you'd rather fill in a brief than type a request. **Explore all plays** lists every play.
+- **Quick cards** open a play. Use them when you'd rather fill in a brief than type a request.
 - **Needs your attention** collects drafts waiting for review, drafts that failed and pitches waiting for approval. If you are allowed to review one, you can **Approve**, **Reject** or **Review claims** from here.
-- **Pick up where you left off** shows recent work. **View all** opens **My work**.
+- **Pick up where you left off** shows your recent work.
 
 ## Start a chat
 
@@ -46,7 +46,7 @@ Clara always applies your brand guidelines. On Home, **View guidelines** shows w
 
 The chat opens right away. The message box stays locked while Clara reads your files, which can take a while for long documents.
 
-- You can attach up to 6 files and 5 links per message. Documents can be up to 10 MB. Images, audio and video have their own limits, and the message box shows the limit when a file is too large or its type isn't supported.
+- You can attach up to 6 files and 5 links per message. Documents can be up to 10 MB. Documents, PNG, JPG, WebP, GIF, audio and video files are accepted; anything else shows "That file type isn't supported." Images, audio and video have their own size limits, shown when a file is too large.
 - If you leave the chat while Clara is still reading, the message isn't sent. Clara tells you and puts your text back in the message box. Attach the files again and resend.
 
 ## Start a play from chat
@@ -71,7 +71,7 @@ The header shows the product chip and who can see the chat: **Only you**, **Shar
 
 ## FAQ
 
-**Why can't I attach this file?** The message box shows the reason under the file chip: the type isn't supported, the file is too large, or you reached 6 files.
+**Why can't I attach this file?** The type isn't supported, it is too large, or you reached 6 files. The message box shows which.
 
 **Where did my draft go?** In the **Draft preview** panel of the chat, and in **My work**.
 

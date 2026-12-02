@@ -11,7 +11,7 @@ The building blocks of Clara, named as in the sidebar. Each links to its page.
 
 ## The concepts
 
-- **Organization** (workspace). <!-- TODO link: /docs/account/organizations --> The account everything belongs to. Switch between organizations, or add one with **Create organization**, from the organization menu at the top of the sidebar. Members, connections and autonomy are set in **Settings**. Non-admins see **Connections** only.
+- **Organization** (workspace). <!-- TODO link: /docs/account/organizations --> The account everything belongs to. Switch between organizations, or add one with **Create organization**, from the organization menu at the top of the sidebar. Members, connections and autonomy are set in **Settings**. Non-admins see **Connectors** only.
 - [**Products**](/docs/context/products). What you sell. Each product can have its own voice, sources and people. Sidebar → **Products**.
 - [**Brand & knowledge**](/docs/context/brand). Where Clara learns about you: **Brand guidelines** (voice, audience, writing rules, logo, colours), **Sources** (what Clara reads) and **Skills** (reusable instructions). Sidebar → **Brand & knowledge**.
 - [**Plays**](/docs/create/plays). Ready-made jobs, such as writing a post, planning a launch or finding a new angle. Sidebar → **Plays**.

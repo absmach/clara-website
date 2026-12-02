@@ -89,6 +89,8 @@ See [Autonomy](/docs/automate/autonomy) and [Agents](/docs/automate/agents).
 
 **An app using a token stopped working.** The token expired or was revoked. Create a new one. See [Developer access](/docs/account/developer-access).
 
+**"That token was not found."** It was already removed. Reload the list.
+
 ## FAQ
 
 **Where do I see what Clara did on its own?** In **Settings** → **Autonomy**, the **Decision log** lists what Clara did automatically. For one agent, open it and use its **Activity** tab.

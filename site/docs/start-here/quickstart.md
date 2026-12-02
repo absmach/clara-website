@@ -11,8 +11,7 @@ This page takes you from a new account to your first approved draft in about ten
 
 ## 1. Sign up
 
-1. Open the sign-up page and fill in the form. The username is 3 to 32 characters (lowercase letters, numbers, dashes and underscores; capitals are saved as lowercase). The password needs at least 12 characters.
-2. Click **Sign up**.
+Open the sign-up page and fill in the form, then click **Sign up**. The username is 3 to 32 characters (lowercase letters, numbers, dashes and underscores; capitals are saved as lowercase). The password needs at least 12 characters.
 
 <video src="/assets/docs/start-here/quickstart-sign-up.mp4" poster="/assets/docs/start-here/quickstart-sign-up.jpg" autoplay muted loop playsinline aria-label="Filling in the sign-up form as John Doe and clicking Sign up, then the first chat with Clara appears"></video>
 
@@ -36,8 +35,7 @@ After the last question, Clara recaps your answers and shows **What Clara knows 
 
 ## 4. Ask for a first draft
 
-1. On Home, describe what you want in the message box. For example: "Write a LinkedIn post about Acme Analytics, our app for tracking website traffic. Speak to small marketing teams."
-2. Press Enter.
+On Home, describe what you want in the message box and press Enter. For example: "Write a LinkedIn post about Acme Analytics, our app for tracking website traffic. Speak to small marketing teams."
 
 <video src="/assets/docs/start-here/quickstart-first-draft.mp4" poster="/assets/docs/start-here/quickstart-first-draft.jpg" autoplay muted loop playsinline aria-label="Typing a LinkedIn post request on Home and sending it, then the finished draft appears in the preview panel beside the chat"></video>
 
@@ -71,7 +69,7 @@ If someone invited you to a workspace, the first chat starts with the invitation
 
 **Can I skip the first-run chat?** Yes, except the company name, which Clara needs to create your workspace. Use **Skip** on a question or **Skip setup** to leave the chat.
 
-**Where do I change these answers later?** Company details are in **Settings**. If you are not an admin, **Settings** opens **Connections** instead. Voice and audience are in **Brand & knowledge** → **Brand guidelines**. Websites and files are under **Sources**.
+**Where do I change these answers later?** Company details are in **Settings**. If you are not an admin, **Settings** opens **Connectors** instead. Voice and audience are in **Brand & knowledge** → **Brand guidelines**. Websites and files are under **Sources**.
 
 ## Next steps
 - [Home and New chat](/docs/chat/new-chat)

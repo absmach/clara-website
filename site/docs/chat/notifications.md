@@ -13,11 +13,11 @@ Clara tells you when a draft is ready, when something failed and when something 
 
 ## Read and clear notifications
 
-The number on the bell is your unread count. Click a notification to open what it is about and mark it as read. **Mark all as read** clears the count. The x on a notification removes it, and **Clear all** removes them all. **View all notifications** opens the full page.
+Clicking a notification opens what it is about and marks it as read. **Clear all** removes every notification from the bell.
 
 <video src="/assets/docs/chat/notifications-mark-all-read.mp4" poster="/assets/docs/chat/notifications-mark-all-read.jpg" autoplay muted loop playsinline aria-label="Clicking the bell in the header to open the notification list, then clicking Mark all as read so the unread count disappears"></video>
 
-On the **Notifications** page, filter by **All**, **Unread** and **Read**, and use **Mark read** or **Mark unread** on a notification. **Delete all** removes only the notifications in the current filter, after you confirm.
+On the **Notifications** page, **Delete all** removes only the notifications in the current filter, after you confirm.
 
 ## Choose how you hear about each kind
 

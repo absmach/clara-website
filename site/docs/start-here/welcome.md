@@ -15,13 +15,13 @@ You decide how much Clara does alone. New workspaces start on Co-pilot. With **A
 
 ## What Clara does for you
 
-Clara runs ongoing marketing work through agents. Each agent has a role and one or more jobs, and each job is a workflow with its own triggers. Start from the **Agent library**: roles cover writing articles and release notes, planning social posts, tracking competitors, checking search visibility and replying to comments. Some need a connection first, such as a GitHub repository for release notes or a social account for comments. Each agent writes a weekly report on its work. See [Build your marketing team](/docs/automate/agents).
+Clara runs ongoing marketing work through agents. Each agent has a role and one or more jobs, and each job is a workflow with its own triggers. Start from the **Agent library**: roles cover writing articles and release notes, planning social posts, tracking competitors, checking search visibility and replying to comments. Some need a connection first, such as a GitHub repository for release notes or a social account for comments. Each agent writes a weekly report on its work, and Clara can send reports and notifications to Slack. See [Build your marketing team](/docs/automate/agents).
 
 For example, Acme Corp publishes a post about Acme Analytics. That can start a job that repurposes it into social posts, which wait in **Calendar** for the approval you require.
 
 ## How you work with Clara
 
-1. **Set up your team.** Open **Agents** and choose roles from the **Agent library**. Tailor the instructions to your product and choose how each job starts.
+1. **Set up your team.** Open **Agents** and choose roles from the **Agent library**, or use **Set up your marketing team**. Tailor the instructions to your product and choose how each job starts.
 2. **Hand off one-off work.** Describe it in **New chat**, or pick a format in **Plays**. See [Home and New chat](/docs/chat/new-chat) and [From a brief to a first draft](/docs/create/plays).
 3. **Review.** Drafts and their statuses are in **My work**. Anything waiting for a decision appears under **Needs your attention** on Home. See [Review and approvals](/docs/publish/review-and-approvals).
 4. **Stay informed.** Notifications and each agent's **Activity** tab show what finished, what failed and what needs you. See [Notifications](/docs/chat/notifications).
