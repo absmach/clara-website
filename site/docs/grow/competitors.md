@@ -36,7 +36,7 @@ Nothing is watched until you approve it.
 
 ## Read the registry
 
-Each card shows a status: "Waiting for the first read" (until the first **Sync**), "Reading their site now", "No new activity", "N new or changed pages", "Couldn't read their site" or "No website to read". **Last 30 days** summarises recent activity. Use **Find a competitor** to search and **Product** to filter.
+Each card's status line stays at "Waiting for the first read" until the first **Sync**. "Couldn't read their site" means the last read failed (see the FAQ).
 
 ## Add a source
 
@@ -54,8 +54,8 @@ Clara reads a source when you click **Sync**, when you approve a suggested compe
 ## Read the activity
 
 1. Open the **Activity** tab.
-2. Filter by **Source**, **Page type** (for example **Pricing** or **Blog**) and **Observed after**.
-3. Each row is marked **new** or **changed**. Open **Pricing, offers and launches** to see quoted text from the page.
+2. Filter by source, page type (for example **Pricing**) or date.
+3. Open **Pricing, offers and launches** on a row to see quoted text from the page.
 
 That text is the competitor's own wording, not verified pricing. Check the source and its conditions. The **Sync history** tab lists each read, with its result and how many pages it kept.
 

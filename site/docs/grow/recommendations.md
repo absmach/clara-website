@@ -23,10 +23,8 @@ The same problem on several pages is one item, so you decide once. **Pages** sho
 
 ## Decide what to do
 
-- **Accept**: you will fix it.
-- **Dismiss**: it doesn't apply to you.
-- **Snooze a week**, **a month** or **three months**: hide it for now. It comes back as open after that time.
-- **Reopen**: put an accepted, snoozed or dismissed item back to **Open**.
+- **Accept** when you will fix it, **Dismiss** when it doesn't apply. **Reopen** undoes either.
+- **Snooze**: hide it for a week, a month or three months. It comes back as open after that time.
 - **Prepare change**: shown when the card says "Clara can prepare the change". See [Fixes and pull requests](/docs/grow/website-fixes).
 
 <video src="/assets/docs/grow/recs-snooze.mp4" poster="/assets/docs/grow/recs-snooze.jpg" autoplay muted loop playsinline aria-label="Clicking Snooze a week on the second recommendation; it leaves the Open list."></video>

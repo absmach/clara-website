@@ -16,7 +16,7 @@ Every check writes a report, and Clara keeps them. The **History & trends** tab 
    - **Fixed**: the check no longer finds it. It doesn't say what fixed it.
    - **New**: found for the first time.
    - **Came back**: it was fixed before and is found again.
-3. Click an item to open it in **Recommendations**. **Open issues in this report** and **Its top actions** summarise the report itself.
+3. Click an item to open it in **Recommendations**. Long lists show the first eight and a link for the rest. **Open issues in this report** and **Its top actions** summarise the report itself.
 
 <video src="/assets/docs/grow/history-what-changed.mp4" poster="/assets/docs/grow/history-what-changed.jpg" autoplay muted loop playsinline aria-label="On History and trends, choosing the older check from the Report list and then the latest check, with the What changed lists Fixed, New and Came back."></video>
 
@@ -34,7 +34,7 @@ Some reports aren't compared:
 
 ## Follow changes made through Clara
 
-When Clara prepares a change and opens a pull request, **Changes made through Clara** lists the five most recent events, such as "Change proposed for review", "Change closed without being used", "Change accepted, with edits made outside Clara" or "Change not yet seen on the live page". A line links to the pull request on GitHub when there is one. See [Fixes and pull requests](/docs/grow/website-fixes).
+When Clara prepares a change and opens a pull request, **Changes made through Clara** lists the five most recent events: change proposed for review; accepted on the website's code; closed without being used; accepted with edits made outside Clara; confirmed on the live page; or not yet seen on the live page. A line links to the pull request on GitHub when there is one. See [Fixes and pull requests](/docs/grow/website-fixes).
 
 <video src="/assets/docs/grow/history-changes-via-clara.mp4" poster="/assets/docs/grow/history-changes-via-clara.jpg" autoplay muted loop playsinline aria-label="Scrolling the History and trends tab down to Changes made through Clara, which lists a change proposed for review and a change accepted on the website code."></video>
 

@@ -17,7 +17,7 @@ The checks cover three goals:
 
 You don't pick one. Clara groups its findings under five topics. **Technical setup**, **Content** and **Speed** mostly help SEO. **Answering questions** helps AEO. **Clarity about who you are** helps AI assistants describe you correctly (GEO). See [Recommendations](/docs/grow/recommendations).
 
-Clara only reads your site. It never changes it. The one way a change can reach your site is a draft pull request that you review and merge yourself. See [Fixes and pull requests](/docs/grow/website-fixes).
+Clara reads your site within safe limits and never changes it. The one way a change can reach your site is a draft pull request that you review and merge yourself. See [Fixes and pull requests](/docs/grow/website-fixes).
 
 ## Add a website and start the first check
 
@@ -38,7 +38,7 @@ If the website is already set up, the dialog offers **Open it** instead. Existin
 
 ## See all your websites
 
-Search for **Website visibility** in the global search to open the **Websites** page, which lists each website with its latest check status. You can also open a website from **My work**. There is no sidebar entry. **Check a website** adds another one.
+Search for **Website visibility** in the global search to open the **Websites** page. You can also open a website from **My work**. There is no sidebar entry. **Check a website** adds another one.
 
 <video src="/assets/docs/grow/visibility-websites-list.mp4" poster="/assets/docs/grow/visibility-websites-list.jpg" autoplay muted loop playsinline aria-label="The Websites page with one site marked Done and one marked Running; the cursor hovers each, then clicks the first and the website opens on its Overview."></video>
 

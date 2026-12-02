@@ -24,7 +24,7 @@ Each card shows why the contact fits, a relevance label, **How to reach them** (
 
 ## Work the list
 
-Filter by name, **Status**, **Product**, **Platform** or whether a contact **Has an email**, and sort by relevance or newest. Set each contact's status as you go, for example **Shortlisted** or **Not a fit**.
+Set each contact's status as you go, for example **Shortlisted** or **Not a fit**, and filter by it.
 
 To add or fix an address, click **Edit contact details**. A new search never overwrites what you enter.
 

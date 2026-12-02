@@ -20,7 +20,6 @@ Click **Check now** to start a check. **Cancel check** stops it and keeps what C
 - **Google search performance**: clicks, times shown, click rate and average position for the last 28 days, compared with the 28 days before. For average position, lower is better. Without Search Console you see **Connect Search Console**. Checks work without it.
 - **Page speed**: switch between **Mobile** and **Desktop**. Four scores come from one test load that Clara runs itself. Three measures (**Loading**, **Responding to taps**, **Layout stability**) come from real visitors, when Google has them. Small sites often have no real-visitor data yet. That is common and is not a bad score.
 - **Site health**: open issues by priority. **Fix first** can stop search engines reaching or showing pages. "Since the previous check" counts what was fixed, what is new and what came back. "Came back" means it was fixed before and the check found it again.
-- **What to do next**: the top actions. **All recommendations** shows the rest.
 
 <video src="/assets/docs/grow/overview-tour.mp4" poster="/assets/docs/grow/overview-tour.jpg" autoplay muted loop playsinline aria-label="The Overview tab scrolling from the Google search performance area down through Page speed and Site health to What to do next."></video>
 
