@@ -9,7 +9,7 @@ Clara does the marketing work through the accounts and tools you connect: social
 
 **Where to find it:** sidebar → **Connectors**
 
-Each tool is a card. **Connected** means it works. **Needs attention** means the tool turned down Clara's access. The tabs group tools by purpose, and **Connected** shows only yours. A **Google** card at the top connects several Google services with one sign-in (see [Google](/docs/connections/google)).
+**Needs attention** on a card means the tool turned down Clara's access (see below). A **Google** card at the top connects several Google services with one sign-in (see [Google](/docs/connections/google)).
 
 <video src="/assets/docs/connections/overview-search-and-tabs.mp4" poster="/assets/docs/connections/overview-search-and-tabs.jpg" autoplay muted loop playsinline aria-label="On the Connectors page, linkedin is typed into Find a connector, which narrows the cards to LinkedIn and LinkedIn Ads. The search is cleared, then the Connected tab shows Nothing is connected yet and the Publishing tab shows the publishing connectors."></video>
 
@@ -23,10 +23,7 @@ LinkedIn and X work differently: admins connect company accounts, and Editors an
 
 ## Connect a tool
 
-1. Open the tool's card and click **Connect**.
-2. Follow the steps for that tool on its page in this section.
-
-Most tools send you to the tool's own sign-in page. Tools that need a token, a site address or an application set up first ask for those in a dialog.
+Open the tool's card, click **Connect** and follow the steps for that tool in this section. Most tools send you to the tool's own sign-in page. Tools that need a token, a site address or an application set up first ask for those in a dialog.
 
 ## The tool's page
 

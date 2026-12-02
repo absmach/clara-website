@@ -47,11 +47,11 @@ Clara can read posts, categories and tags, create drafts, upload images, and pub
 2. Click **Make default** on the site that most articles should go to.
 3. To send one product's articles elsewhere, tick that product next to **Articles of:** on that site.
 
-A product's articles go to the site chosen for it. Everything else goes to the default site.
+A product's articles go to the site chosen for it. Everything else goes to the default site. **Rename** changes a site's label. **Remove** deletes a site, except the default one.
 
 ## Connect Strapi
 
-Strapi is a content system for websites. Open the **Strapi (CMS)** card, click **Connect**, enter the **Strapi base URL** and an **API token**, and click **Save connection**. Clara can read and publish content through it.
+Strapi is a content system for websites. Connect it with its base URL and an API token from the **Strapi (CMS)** card. Clara can read and publish content through it.
 
 > **Note:** If Clara says a site or Notion "needs reconnecting", open the card and click **Reconnect**. See [Connections overview](/docs/connections/overview).
 

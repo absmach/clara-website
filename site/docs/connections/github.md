@@ -16,7 +16,7 @@ Only organization admins can connect GitHub. There are two ways:
 
 ## Sign in with GitHub
 
-1. Open the **GitHub** card, click **Connect** and approve Clara.
+Click **Connect** on the **GitHub** card and approve Clara.
 
 If the dialog says "Connection setup is required. Ask your Clara operator to configure the application.", the person who runs your Clara has to set it up first. An admin can also paste their own app's **Client ID** and **Client Secret** under the advanced setup.
 

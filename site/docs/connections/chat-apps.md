@@ -15,7 +15,7 @@ Each channel or group has a **Product context**: **Organization only**, or one o
 
 ## Slack
 
-1. Open the **Slack** card, click **Connect** and approve Clara.
+Connect Slack with its card's **Connect** button.
 
 ### Let Clara listen in Slack
 

@@ -13,8 +13,7 @@ Only organization admins can connect an email platform. Handing over an issue ne
 
 ## Connect Mailchimp
 
-1. Open the **Mailchimp** card, click **Connect**, and approve Clara in Mailchimp.
-2. Click **More options**, then **Verify connection**.
+Click **Connect** on the **Mailchimp** card and approve Clara, then use **More options**, **Verify connection** to confirm it works.
 
 <!-- CLIP: connections/mailchimp-connect-verify — Click Connect on the Mailchimp card, then (after sign-in) open More options and click Verify connection -->
 
@@ -35,12 +34,9 @@ Clara can list your mailing lists and templates, create or update a draft campai
 ## Hand over a newsletter issue
 
 1. Open the newsletter issue from **My work**. The hand-over appears once the issue is generated.
-2. In the side panel, under **Send with your email platform**, choose the **Email platform** (if you connected both) and tick the lists to send to. For Mailchimp you can also set the sender name, reply-to address and a template.
+2. In the side panel, under **Send with your email platform**, choose the **Email platform** (if you connected both) and tick the lists to send to (Clara reads your lists from the platform). For Mailchimp you can also set the sender name, reply-to address and a template.
 3. Click **Push as draft**. It appears as a draft in the email platform. Later the button reads **Update the draft**.
 4. To schedule it, set **Send at** and **Timezone**, then click **Schedule**. Mailchimp accepts :00, :15, :30 or :45 minutes.
-5. **Cancel schedule** undoes a schedule. **Send test to me** emails you a test.
-
-The section shows the status and an **Open in** link to the campaign.
 
 > **Note:** You start every hand-over yourself, and Clara adds no approval step of its own. What it may do is what your email platform allows (for listmonk, the API user's role). Only people who should be able to schedule should have the Editor role. Sending always stays with the email platform.
 

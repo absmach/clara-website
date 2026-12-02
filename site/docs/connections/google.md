@@ -17,7 +17,7 @@ Only organization admins can connect Google. Others can see what is connected un
 2. Tick the services Clara may use. **Gmail**, **Google Calendar** and **YouTube** are under **Other Google services**. **Google Drive** appears only when it is switched on for your Clara.
 3. Click **Connect Google**, sign in and approve the permissions Google shows.
 
-Each ticked service gets its own card. To add a service later, click **Connect** again and tick it. **Remove** drops only that service. If a service says **Permission required**, the sign-in doesn't include it yet: connect again and tick it. **Reconnect required** means access expired.
+Each ticked service gets its own card. To add a service later, click **Connect** again and tick it. **Remove** drops only that service. If a service says **Permission required**, the sign-in doesn't include it yet: connect again and tick it. **Reconnect required** means access expired. **Provider unavailable** means Google can't be reached right now, so try again later. **Choose Ads customer** means you still need to pick the Ads account (see Google Ads below).
 
 <!-- CLIP: connections/google-connect-dialog — Click the Google card, click Connect, tick Search Console, stop before clicking Connect Google -->
 
@@ -57,7 +57,7 @@ Clara searches only what you choose, as the connected account. Email is never ad
 
 ## Google Calendar
 
-On the **Google Calendar** card, under **Key dates**, choose a **Calendar** and click **Add calendar**. Its launches, events and holidays show on Clara's **Calendar** for the next 90 days. Clara adds deadlines and reminders only to these calendars, after approval, and only where the account can write.
+Add a calendar under **Key dates** on the **Google Calendar** card. Its launches, events and holidays show on Clara's **Calendar** for the next 90 days. Clara adds deadlines and reminders only to these calendars, after approval, and only where the account can write.
 
 ## YouTube
 
@@ -65,7 +65,7 @@ On the **YouTube** card, under **Options**, **YouTube insights** lets Clara read
 
 ## Google Drive
 
-Clara reads only the files you select, never whole folders, and treats them as knowledge. See [Knowledge sources](/docs/context/knowledge-sources).
+Clara reads only the files you pick when you connect, and treats them as knowledge. (Folders apply only to older connections that were given broad Drive access.) See [Knowledge sources](/docs/context/knowledge-sources).
 
 1. Connect Google with **Google Drive** ticked, open the **Google Drive** card and click **Choose files in Google Drive** under **Selected files**.
 2. In Drive, select the files and choose **Open with Clara**.
@@ -80,7 +80,7 @@ Clara reads only the files you select, never whole folders, and treats them as k
 
 **Do I need one Google connection per service?** No. One sign-in covers all of them.
 
-**Why can't Clara see my whole Drive?** By design. Clara reads only the files you select, and a folder doesn't include what is inside it.
+**Why can't Clara see my whole Drive?** By design. New connections add only the files you pick.
 
 ## Next steps
 - [Connections overview](/docs/connections/overview)

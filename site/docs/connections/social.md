@@ -23,9 +23,8 @@ LinkedIn and X need an app. Clara's own app is used when your operator has set i
 
 ### Set up the app (admin, once, only if asked)
 
-1. Click **Set up app** (later **Edit app**).
-2. Register an app with LinkedIn or X, using the redirect address the dialog shows.
-3. Paste the **Client ID** and **Client Secret**, then click **Save app**.
+1. Register an app with LinkedIn or X, using the redirect address the dialog shows.
+2. Paste the **Client ID** and **Client Secret** in **Set up app** and save.
 
 For LinkedIn you can optionally add a separate app for personal profiles under **Use a separate app for personal profiles**.
 
@@ -34,7 +33,7 @@ For LinkedIn you can optionally add a separate app for personal profiles under *
 1. Open the LinkedIn card, click **Connect**, then **Connect LinkedIn account**, and sign in on LinkedIn.
 2. Back in Clara, under **Company page**, choose your page and click **Connect selected page**.
 
-X works the same way, without the page step: **Connect**, **Connect X account**, sign in.
+X works the same way, without the page step.
 
 <!-- CLIP: connections/linkedin-company-page — Click Connect on the LinkedIn card, Connect LinkedIn account, then choose a page and click Connect selected page -->
 
@@ -46,7 +45,7 @@ For LinkedIn, **Optional LinkedIn access** asks for extra permissions first. Bas
 
 ### Control your own profile
 
-Each profile under **My accounts** shows whether publishing is authorized or paused. Its controls:
+Each profile under **My accounts** shows whether publishing is authorized, or paused until you give consent as the owner. Its controls:
 
 - **Authorize publishing** lets Clara publish posts you approve. **Pause publishing** stops it. Turning it on again needs fresh approval of pending posts.
 - **Manage access** chooses the teammates who can schedule posts for you. Tick **Also allow these teammates to approve and publish posts** only if they may approve for you. Changing access means earlier publication approvals no longer count.
@@ -71,8 +70,7 @@ Each channel's page lists its accounts. You can **Rename** an account, **Make de
 
 ## Mastodon
 
-1. Click **Connect** on the Mastodon card.
-2. Enter your **Mastodon server**, for example mastodon.social, click **Continue to Mastodon** and approve Clara.
+Click **Connect** on the Mastodon card and enter your **Mastodon server**, for example mastodon.social and click **Continue to Mastodon**.
 
 To add a second account, click **Add account** on the card's page. The current default stays selected.
 
@@ -80,8 +78,7 @@ To add a second account, click **Add account** on the card's page. The current d
 
 ## Bluesky
 
-1. Click **Connect** on the Bluesky card.
-2. Enter your **Bluesky handle or DID**, click **Continue to Bluesky** and approve Clara.
+Click **Connect** on the Bluesky card, enter your **Bluesky handle or DID** and click **Continue to Bluesky**.
 
 To use an app password instead, open **Advanced: app password**. In Bluesky, go to Settings, Privacy and security, App passwords, and add one called Clara. Enter it with your handle and click **Connect with app password**. Never use your account password.
 
