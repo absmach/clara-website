@@ -19,19 +19,17 @@ The number on the bell is your unread count. Click a notification to open what i
 
 On the **Notifications** page, filter by **All**, **Unread** and **Read**, and use **Mark read** or **Mark unread** on a notification. **Delete all** removes only the notifications in the current filter, after you confirm.
 
-## Choose which notifications to show
+## Choose how you hear about each kind
 
-1. On the **Notifications** page, scroll to **Which notifications to show**.
-2. Untick the kinds you don't want to see, and tick the ones you do.
-3. Click **Save preferences**.
+At the bottom of the **Notifications** page, each kind of notification has a column for each way you can hear about it. Tick what you want, then click **Save preferences**. Your choices are yours alone.
+
+- **In app** shows it in the bell and on this page. Turning it off only hides it; turn it back on and it shows again.
+- **Email** sends it to your confirmed email address the moment it happens, even when **In app** is off. Every email has a link to stop that kind.
+- **Slack** appears once your organization has connected Slack and you choose where your Slack notifications go: a direct message from Clara, or a channel Clara is in. In a channel, anything about a product or a shared chat is sent as a link only.
+
+Agent reports and things waiting for you to review are on for email and Slack to start with. Invitations and things waiting for your review always show in the app.
 
 <video src="/assets/docs/chat/notifications-preferences.mp4" poster="/assets/docs/chat/notifications-preferences.jpg" autoplay muted loop playsinline aria-label="On the Notifications page, filtering by Unread, clicking Mark read on one notification, unticking Knowledge syncs under Which notifications to show and clicking Save preferences"></video>
-
-Muting a kind only hides its notifications. Clara still creates them, so ticking the kind again shows them again. **Organization invitations** is always shown and can't be turned off.
-
-## FAQ
-
-**Do I get email notifications?** No. Clara doesn't email these notifications. They appear in the bell and on the **Notifications** page.
 
 ## Next steps
 - [Chat history and sharing](/docs/chat/chats)

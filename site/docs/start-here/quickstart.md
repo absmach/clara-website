@@ -1,6 +1,6 @@
 ---
 title: Quickstart
-description: Sign up, meet Clara, and get your first approved draft in seven steps.
+description: Sign up, meet Clara, and get your first approved draft in six steps.
 order: 4
 popular: 1
 task: Write your first draft
