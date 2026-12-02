@@ -14,10 +14,10 @@ The page is always in the sidebar. It becomes useful once you connect an adverti
 ## Connect an advertising account and ask for a proposal
 
 1. Click **Connectors** at the top of the page and connect Meta Ads, Google Ads, LinkedIn Ads, X Ads or TikTok Ads.
-2. Click **Draft a proposal**. It opens Home.
+2. Click **Draft a proposal**.
 3. In the chat, ask Clara to draft a campaign. Give the product, the goal, the budget and when it should end.
 
-The proposal then appears on **Advertising** as a card. With no proposals, **Talk to Clara** takes you to the same chat.
+**Talk to Clara** (shown when there are no proposals) opens the same chat.
 
 <video src="/assets/docs/publish/ads-empty.mp4" poster="/assets/docs/publish/ads-empty.jpg" autoplay muted loop playsinline aria-label="Advertising with no proposals: clicking Draft a proposal opens Home, ready for a chat"></video>
 

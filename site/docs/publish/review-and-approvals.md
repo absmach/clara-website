@@ -34,7 +34,7 @@ Approving does not always publish. Each place below says what it triggers.
 
 ## Approve a draft from Home
 
-In **Needs your attention**, **Open the draft** shows the whole text. **Approve** lets the workflow carry on. The list ends on "You're up to date" once every card is handled.
+**Approve** on a card in **Needs your attention** lets the workflow carry on. **Open the draft** shows the whole text first.
 
 <video src="/assets/docs/publish/home-approve.mp4" poster="/assets/docs/publish/home-approve.jpg" autoplay muted loop playsinline aria-label="Home, Needs your attention with two draft cards: clicking Approve on the first and then on the second; the list ends on You're up to date. Nothing needs your attention."></video>
 

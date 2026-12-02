@@ -13,7 +13,7 @@ A draft only goes out when you schedule or publish it and a person approves it. 
 
 You need a draft first. Create one in [Plays](/docs/create/plays) or ask Clara in chat.
 
-1. Open **Calendar** and click **Schedule post**. The **+** on a day does the same for that day.
+1. Open **Calendar** and click **Schedule post**.
 2. Under **Content**, choose the draft. **Open draft to review or add its image** lets you check it first.
 3. Leave **Calendar title (optional)** empty to use the draft's title.
 4. Under **Publish as**, choose the account to post from.
@@ -23,8 +23,6 @@ You need a draft first. Create one in [Plays](/docs/create/plays) or ask Clara i
 <video src="/assets/docs/publish/schedule-post.mp4" poster="/assets/docs/publish/schedule-post.jpg" autoplay muted loop playsinline aria-label="Calendar: clicking Schedule post, choosing a LinkedIn draft, choosing the company account under Publish as, picking tomorrow and 09:00, clicking Add to calendar, then Approve & schedule; the panel shows Scheduled"></video>
 
 > **Note:** You can plan a post before choosing an account, but it cannot be approved until you do. The panel lists what is missing, with a fix next to each (**Open Connectors**, **Choose an account**, **Open draft to review**). With no draft or no connected account, it links to **Create a draft in Plays** or **Connect an account**.
-
-**Unscheduled**, below the calendar, lists drafts ready to plan. Drag one onto a day, or click **Schedule**.
 
 ### Write a short post in Calendar
 

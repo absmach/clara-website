@@ -11,11 +11,11 @@ Comments collects what people say about your posts and your accounts. Clara sort
 
 > **Note:** **Comments** only appears in the sidebar when your organization already has a comment or mention, or has at least one connected, working LinkedIn or X account. After you connect one, the item can take about a minute to appear. Comments are read from LinkedIn and X only. If Clara cannot read comments from an account, a notice at the top says why.
 
-New comments on posts Clara publishes show up within about 15 minutes.
+New comments on posts Clara publishes show up within about 15 minutes. With no LinkedIn or X account connected, a banner links to **Open Connectors**.
 
 ## Find the comments that need you
 
-Filter by status (the default is **To do**), by source and by product, or search the text. **Needs you** is the status for comments a person should decide, and the card says why.
+**Needs you** is the status for comments a person should decide, and the card says why.
 
 Each card shows how Clara sorted the comment (**Question**, **Praise**, **Complaint**, **Request**, **Spam**, **Other**), any flags that make it sensitive (such as **Legal**, **Pricing**, **Security**, **Hostile** or **Tries to instruct Clara**), and the next action Clara suggests.
 

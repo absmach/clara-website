@@ -30,9 +30,9 @@ The review panel shows the creator, the video preview and the video limit. Then:
 3. Under **Allow people to**, tick **Comment**, **Duet** and **Stitch**. An option is greyed out when the creator's own TikTok settings block it.
 4. If the video promotes a business, tick **Disclose commercial content**, then **Your brand**, **Branded content** or both. Branded content cannot be private.
 5. If AI made or changed the video, tick **This video contains AI-generated content**.
-6. Tick the consent box and click **Publish to TikTok**.
+6. Tick the consent box and click **Publish to TikTok**. It covers TikTok's Music Usage Confirmation and, with **Branded content**, its Branded Content Policy.
 
-The button stays off until you have chosen a privacy setting, ticked the consent box and, for commercial content, chosen **Your brand** or **Branded content**.
+TikTok shows viewers the label **Promotional content** (your brand) or **Paid partnership** (branded content). The button stays off until you have chosen a privacy setting, ticked the consent box and, for commercial content, chosen **Your brand** or **Branded content**.
 
 <!-- CLIP: publish/tiktok-publish — TikTok review panel: choose Who can view this video, tick the consent box, click Publish to TikTok; the state changes to queued -->
 
@@ -44,8 +44,6 @@ The button stays off until you have chosen a privacy setting, ticked the consent
 - **uncertain**: TikTok may have received it. Clara will not send it again. Click **Refresh status**. If that does not settle it, check the account in TikTok before you start another draft.
 - **failed** or **cancelled**: it stopped and will not retry. Create a new draft to try again.
 
-**Recent drafts** lists earlier drafts. **Manage accounts** opens the TikTok connection.
-
 ## Send a video to your TikTok inbox from Calendar
 
 A TikTok item in Calendar sends the approved video to the account's TikTok inbox as a draft. Open TikTok to add the caption and post it. An administrator turns on **Upload to TikTok drafts** under TikTok in **Connectors** first. See [Publishing channels and failures](/docs/publish/channels).
@@ -53,6 +51,8 @@ A TikTok item in Calendar sends the approved video to the account's TikTok inbox
 ## FAQ
 
 **Why can't I make it public?** Until TikTok audits the app, it keeps direct posts private. This is TikTok's rule, not Clara's.
+
+**Why is Publish to TikTok greyed out?** You still need to choose who can view the video, tick the consent box, or choose **Your brand** or **Branded content**.
 
 **Can I edit after publishing?** No. Change the caption and settings before you click **Publish to TikTok**. After that, use TikTok.
 

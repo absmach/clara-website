@@ -11,7 +11,7 @@ Calendar is the shared plan for what Clara does next. It shows posts you schedul
 
 ## Change the view and the time zone
 
-Switch between **Day**, **Week**, **Month** and **Agenda** at the top right. **Plan** is covered in [The plan and autopilot](/docs/publish/plan). **Month** shows one line per item and opens a day when you click "+N more". **Agenda** lists only days that have items.
+**Plan** is covered in [The plan and autopilot](/docs/publish/plan).
 
 **Calendar timezone** sets the zone for every time on the page. The footer always says which zone is in use.
 
@@ -66,8 +66,6 @@ Workflow cards open **Workflow run** or **Planned workflow run**. **Open workflo
 > **Note:** Editors and admins can create and change items. Approving needs an organization admin. Posts to a personal account are approved by its owner. **Re-plan now** and **Pause autopilot** show for admins only.
 
 ## FAQ
-
-**What do the colours mean?** Amber is waiting for you or on hold. The accent colour is scheduled or publishing. Green is published or completed. Red is blocked, failed or missed. Grey is cancelled or dismissed.
 
 **Does Calendar update by itself?** Yes. Changes by your team show without reloading. If an update fails, a notice offers **Try again**.
 

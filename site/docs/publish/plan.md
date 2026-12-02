@@ -13,7 +13,7 @@ Your agents work to a plan. The **Plan** view in Calendar shows what Clara has b
 
 ## Read the plan
 
-The summary at the top says what Clara booked and why. **Why this plan** gives the longer reasoning. Each day lists the work booked for it with its agent and a status (**Needs approval**, **Drafting**, **Drafted**, **Published**, **Needs attention**). Click a line to open it, as in [Calendar](/docs/publish/calendar). "Runs on its own schedule" marks a workflow with its own schedule.
+The summary at the top says what Clara booked and why. **Why this plan** gives the longer reasoning. Click a line in the day list to open it, as in [Calendar](/docs/publish/calendar). "Runs on its own schedule" marks a workflow with its own schedule.
 
 If there is no plan yet, click **Re-plan now** and Clara books your agents' coming work. Existing approvals stay.
 
