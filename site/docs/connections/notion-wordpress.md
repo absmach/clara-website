@@ -14,65 +14,46 @@ Only organization admins can connect these. Sending an article still follows you
 ## Connect Notion
 
 1. Open the **Notion** card and click **Connect**.
-2. Sign in to Notion and choose the pages and databases Clara may use.
+2. Sign in and choose the pages and databases Clara may use.
 
-Clara can then read the pages and databases you shared with it, as knowledge. In Notion, a page you didn't share stays invisible to Clara.
+Clara reads only what you shared with it, as knowledge. If it can't see a page, share the page in Notion and try again.
 
-## Choose where articles go
+### Choose where articles go
 
-1. On the **Notion** page, find **Where articles go**.
-2. Paste a **Database link** (it looks like https://www.notion.so/...). The database must be one you shared with Clara.
-3. Click **Use this database**.
+1. On the **Notion** page, under **Where articles go**, paste a **Database link** to a database you shared with Clara.
+2. Click **Use this database**.
 
-After that, **Send to Notion** on an approved piece adds a row to that database. The row has the title, the text as the row's page, and a status and a date when the database has columns for them. To use another database, paste **Another database's link**. Click **Stop sending** to clear it.
+**Send to Notion** on an approved piece then adds a row with the title, the text as the row's page, and a status and date if the database has columns for them. Paste **Another database's link** to switch, or click **Stop sending** to clear it.
 
 <!-- CLIP: connections/notion-where-articles-go — On the Notion page, paste a database link under Where articles go and click Use this database -->
 
 ## Connect WordPress
 
-There are two kinds of WordPress site, each with its own card.
+**WordPress (hosted)** is for a site on WordPress.com: click **Connect** and approve Clara.
 
-### A site on WordPress.com
+**WordPress (self-hosted)** is for your own server:
 
-1. Open the **WordPress (hosted)** card and click **Connect**.
-2. Sign in to WordPress.com and approve Clara.
+1. In WordPress, open **Users**, then **Profile**, then **Application Passwords**. Add one named Clara and copy it now, because WordPress shows it once. Use an Author, Editor or Administrator account.
+2. Open the card, click **Connect**, and enter the **Site address** (for example https://blog.example.com), the **WordPress user** and the **Application password**.
+3. Click **Connect WordPress**. Clara checks the details before saving them.
 
-### A site on your own server
-
-1. In WordPress, open **Users**, then **Profile**, then **Application Passwords**. Add one named Clara and copy it. Use an Author, Editor or Administrator account.
-2. Open the **WordPress (self-hosted)** card and click **Connect**.
-3. Enter the **Site address**, for example https://blog.example.com. Enter the **WordPress user** and the **Application password**.
-4. Click **Connect WordPress**. Clara checks the details before saving them.
-
-Clara can then read your posts, categories and tags, create drafts, upload images, and publish or update posts. What it does still depends on approval.
+Clara can read posts, categories and tags, create drafts, upload images, and publish or update posts. Approval and your autonomy settings decide when it does.
 
 <!-- CLIP: connections/wordpress-self-hosted — Click Connect on WordPress (self-hosted), fill in the demo site address, user and application password, and click Connect WordPress -->
 
-## Use more than one WordPress site
+### Use more than one WordPress site
 
-Under **Accounts** on a WordPress card you see each connected site.
-
-1. On the **WordPress (self-hosted)** page, click **Add another site**. Enter its **Site address**, **WordPress user** and **Application password**, and click **Add site**.
+1. On the **WordPress (self-hosted)** page, click **Add another site** and enter its details.
 2. Click **Make default** on the site that most articles should go to.
-3. To send one product's articles to a different site, tick that product next to **Articles of:** on that site.
+3. To send one product's articles elsewhere, tick that product next to **Articles of:** on that site.
 
-A product's articles go to the site chosen for it. Everything else goes to the default site. **Rename** changes the label, and **Remove** deletes a site that isn't the main one.
+A product's articles go to the site chosen for it. Everything else goes to the default site.
 
 ## Connect Strapi
 
-Strapi is a content system for websites. Open the **Strapi (CMS)** card and click **Connect**. Enter the **Strapi base URL** and an **API token**, then click **Save connection**. Clara can read and publish content through it.
+Strapi is a content system for websites. Open the **Strapi (CMS)** card, click **Connect**, enter the **Strapi base URL** and an **API token**, and click **Save connection**. Clara can read and publish content through it.
 
 > **Note:** If Clara says a site or Notion "needs reconnecting", open the card and click **Reconnect**. See [Connections overview](/docs/connections/overview).
-
-## FAQ
-
-**Where do I create a WordPress application password?** In WordPress, under **Users**, **Profile**, **Application Passwords**. Name it Clara and copy it when it appears, because WordPress shows it once.
-
-**Can different products publish to different sites?** Yes. Connect each site, then tick the products for each site under **Articles of:**. Products with no choice use the default site.
-
-**Why can't Clara see a Notion page?** Clara only sees what you shared with it in Notion. Share the page or database, then try again.
-
-**Does Clara publish to my website on its own?** Clara creates drafts and can publish or update posts, but approval and your autonomy settings decide when.
 
 ## Next steps
 - [Connections overview](/docs/connections/overview)
