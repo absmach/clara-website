@@ -11,7 +11,7 @@ order: 2
 
 ## Find a draft
 
-Search titles and text with **Search your work**. Filter by product, format and status, and switch between **Cards** and **Table**. The **Documents** format covers research reports.
+Search covers titles and text. The **Documents** format filter covers research reports.
 
 <video src="/assets/docs/create/my-work-filters.mp4" poster="/assets/docs/create/my-work-filters.jpg" autoplay muted loop playsinline aria-label="On My work, choosing Acme Analytics in Filter by product and Needs approval in Filter by status, then switching from Cards to Table"></video>
 
@@ -32,7 +32,7 @@ While a draft is being made, its badge says **Writing** or **Queued**. A stopped
 ## Download or delete a draft
 
 1. Open **Content actions** on a card or row.
-2. Choose **Markdown (.md)**, **Microsoft Word (.docx)** or **PDF (.pdf)** to download. Word and PDF only appear when the service can produce them. **Delete** removes the draft.
+2. Choose a format to download. Word and PDF only appear when the service can produce them. **Delete** removes the draft.
 
 <video src="/assets/docs/create/my-work-download.mp4" poster="/assets/docs/create/my-work-download.jpg" autoplay muted loop playsinline aria-label="Opening the Content actions menu on a card in My work and choosing Microsoft Word (.docx)"></video>
 

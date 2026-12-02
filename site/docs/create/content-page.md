@@ -11,9 +11,9 @@ Every draft has its own page. This is where you read it, revise it with Clara or
 
 ## What the page shows
 
-The status badge is one of **Draft ready**, **Needs approval**, **Scheduled**, **Published**, **Needs attention** or **Report**. **Draft ready** means generated, not approved or published.
+**Draft ready** means generated, not approved or published. The other badges are explained in [My work](/docs/create/my-work).
 
-Switch between **Preview** and **Raw Markdown** above the text. The side panels are:
+The side panels are:
 
 - **Post images**. See [Images on a draft](/docs/create/images).
 - **Sources & context**: what Clara used. **Manage sources** changes it.
@@ -67,7 +67,7 @@ For content Clara can't publish itself, such as articles, release notes and emai
 
 ## Download it
 
-Click **Download** and choose **Markdown (.md)**, **Microsoft Word (.docx)** or **PDF (.pdf)**. Drafts with images also offer **With images (.zip)**. Word and PDF only appear when the service can produce them. **More actions** has **Copy** and **Delete**.
+Click **Download** to get Markdown, Word or PDF. Drafts with images also offer a zip with the images. Word and PDF only appear when the service can produce them. **More actions** has **Copy** and **Delete**.
 
 ## Share a private draft
 
@@ -84,7 +84,7 @@ A failed draft shows **Generation failed** with these choices:
 
 ## Other hand-offs
 
-Depending on the format and your connections, the page can also show **Send with your email platform** (newsletters), **Publish on WordPress** and **Send to Notion**. For a carousel, **Edit carousel** opens [the carousel studio](/docs/create/carousels). These are covered in the publishing pages.
+Depending on the format and your connections, the page can also show **Send with your email platform** (newsletters, through listmonk or Mailchimp), **Publish on WordPress** and **Send to Notion**. For a carousel, **Edit carousel** opens [the carousel studio](/docs/create/carousels). These are covered in the publishing pages.
 
 ## FAQ
 

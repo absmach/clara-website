@@ -11,7 +11,7 @@ A play is a ready-made job for one kind of work: a LinkedIn post, a blog post, r
 
 ## Find a play
 
-Search with **Find a play**, or narrow the list with the tabs: **All plays**, **Content**, **Campaigns**, **Research** and **Studios**. **Plan a launch** starts a launch campaign.
+Search by name, or use the tabs to narrow the list. **Plan a launch** starts a launch campaign.
 
 ## Run a play
 
@@ -32,7 +32,7 @@ Clara applies your organization's brand guidelines automatically. **View guideli
 
 ## Content plays
 
-Each content play writes one draft, in one format: blog post, release notes, newsletter, Reddit comment, carousel, or a post for LinkedIn, X, Facebook, Threads, Bluesky, Mastodon, Instagram, YouTube or TikTok, including video posts and Reels.
+Each content play writes one draft in one format: a post for a social network, a blog post, release notes, a newsletter and more.
 
 The video-post plays also ask for an optional **Video**: pick an approved video, or Clara starts one for you to approve. The **Carousel** play is covered in [Carousels](/docs/create/carousels).
 

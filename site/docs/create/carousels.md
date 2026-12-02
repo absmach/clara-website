@@ -21,15 +21,14 @@ When it is ready, open the draft and click **Edit carousel**.
 
 ## Edit the slides
 
-1. Choose **LinkedIn · PDF** or **Instagram · JPEGs**. Each has its own slides and caption.
-2. Pick a slide in **Your slides**. Use **Move slide earlier** and **Move slide later** to reorder.
-3. Edit **Slide headline**, **Slide text** and **Source / credit**.
-4. Under **Visual**, choose what the slide shows:
+1. Pick a slide. The LinkedIn and Instagram tabs each have their own caption, and you can reorder slides.
+2. Edit **Slide headline**, **Slide text** and **Source / credit**.
+3. Under **Visual**, choose what the slide shows:
    - **Screenshot or image**: use **Add a product visual** to attach one of your own.
    - **Terminal output**: paste the real command and output, so the slide shows what the product really prints.
    - **Generated illustration**: Clara draws it. Use **Generate illustration**, **Change it** or **Remove**. It only appears where image generation is on.
-5. Under **Brand and post caption**, set the title, brand name, accent colour, typography and the **Post caption** for each channel.
-6. Click **Save changes**.
+4. Under **Brand and post caption**, set the title, brand name, accent colour, typography and the **Post caption** for each channel.
+5. Click **Save changes**.
 
 <video src="/assets/docs/create/carousel-edit.mp4" poster="/assets/docs/create/carousel-edit.jpg" autoplay muted loop playsinline aria-label="In the Carousel studio, switching between Instagram · JPEGs and LinkedIn · PDF, picking slides, editing the slide 1 headline and clicking Save changes"></video>
 
@@ -40,7 +39,7 @@ When it is ready, open the draft and click **Edit carousel**.
 
 <video src="/assets/docs/create/carousel-approve-export.mp4" poster="/assets/docs/create/carousel-approve-export.jpg" autoplay muted loop playsinline aria-label="In the Carousel studio, under Ready to share, clicking Approve current revision, which changes to Approved, and the Download PDF button then appears next to it"></video>
 
-> **Note:** You can't approve with unsaved changes or while illustrations are still being made. If an illustration failed, make it again or remove it. Downloads need the export service. When it isn't available, the download is greyed out with the reason.
+> **Note:** **Approve current revision** is disabled when you have unsaved changes, while illustrations are still being made, or once the revision is already approved. If an illustration failed, make it again or remove it. Downloads need the export service. When it isn't available, the download is greyed out with the reason.
 
 Scheduling and publishing happen from the content page and the Calendar. See [Review and share your work](/docs/publish/review-and-approvals).
 

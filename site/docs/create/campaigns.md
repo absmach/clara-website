@@ -11,19 +11,18 @@ A campaign is one story told through several drafts: a blog post, social posts, 
 
 ## Start a campaign
 
-1. Click **Start a campaign**. It opens [Plays](/docs/create/plays) on the **Campaigns** tab.
-2. Choose a campaign play, for example **Product Launch**.
-3. Choose a **Product context** and write the **Campaign brief**: what you are promoting, and what the audience should understand or do. The **Name** is optional.
-4. Optional: set a **Launch date (optional)** and **Timezone**.
-5. Click **Run now**.
+1. Click **Start a campaign** and choose a campaign play, for example **Product Launch**. See [Plays](/docs/create/plays).
+2. Choose a **Product context** and write the **Campaign brief**: what you are promoting, and what the audience should understand or do. The **Name** is optional.
+3. Optional: set a **Launch date (optional)** and **Timezone**.
+4. Click **Run now**.
 
-With a launch date, Clara puts each piece on the Calendar around that day, waiting for your approval. Nothing is published until you approve it.
+With a launch date, Clara puts each piece on the Calendar on its day, waiting for your approval. Nothing is published until you approve it.
 
 > **Note:** Campaign plays need the Editor role or an organization admin.
 
 ## The campaigns list
 
-Each campaign shows its brief, launch time and progress, such as "3 of 5 drafts ready", with the number that failed. The status is **Queued**, **In progress**, **Drafts ready**, **Completed with errors** or **Failed**. Click a campaign to open it.
+Each campaign shows its brief, launch time and progress, such as "3 of 5 drafts ready", with the number that failed. **Completed with errors** means some drafts failed; open the campaign to retry them. Click a campaign to open it.
 
 ## The campaign page
 
@@ -46,10 +45,9 @@ The **Actions** menu on a piece offers:
 
 ## Add a draft
 
-1. Click **Add a draft**.
-2. Choose a format under **Content**, such as **Blog post** or **LinkedIn post**.
-3. Under "What should it cover?", say what the piece should say and who it is for.
-4. Click **Add draft**.
+1. Click **Add a draft** and choose a format under **Content**, such as **Blog post** or **LinkedIn post**.
+2. Under "What should it cover?", say what the piece should say and who it is for.
+3. Click **Add draft**.
 
 The campaign's brief, goal and audience are applied automatically.
 
@@ -57,8 +55,7 @@ The campaign's brief, goal and audience are applied automatically.
 
 ## Share a campaign
 
-1. Click **People & access**.
-2. Choose a **Person** and a **Role**, then click **Grant access**.
+Click **People & access**, choose a **Person** and a **Role**, then click **Grant access**.
 
 **Viewer** can read the campaign. **Manager** can also edit it and manage its people. Organization admins can always manage it. **Remove** takes access away. To share a group of campaigns at once, see [Campaign folders](/docs/create/campaign-folders).
 
@@ -72,7 +69,7 @@ When reporting is set up, **Campaign results** shows sessions, signups and activ
 
 **What is the difference between a campaign and a play?** A campaign is what a campaign play creates: a set of related drafts with their own page, progress and access. Other plays make one draft.
 
-**Can I change the brief later?** No. To cover something new, use **Add a draft**.
+**Can I change the brief later?** The brief is saved with the campaign. To cover something new, use **Add a draft**.
 
 ## Next steps
 - [Campaign folders](/docs/create/campaign-folders)
