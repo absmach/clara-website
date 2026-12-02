@@ -38,7 +38,7 @@ The **Actions** table lists every action with its risk (**Read**, **Analyze**, *
 - **Needs approval**: Clara prepares it and waits for a person to approve.
 - **Automatic**: Clara does it without asking.
 
-Search or filter the table, change a **Mode**, for example **Publish to LinkedIn** to **Needs approval**, then click **Save settings**.
+Changes, for example **Publish to LinkedIn** to **Needs approval**, apply when you click **Save settings**.
 
 <video src="/assets/docs/automate/autonomy-action-mode.mp4" poster="/assets/docs/automate/autonomy-action-mode.jpg" autoplay muted loop playsinline aria-label="The Autonomy settings: publish is typed in Search actions, Publish to LinkedIn is set to Needs approval and Save settings is clicked"></video>
 

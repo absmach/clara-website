@@ -22,7 +22,7 @@ You change what runs by publishing the draft. The button that does it has a diff
 - On a job of an agent that isn't published yet, it reads **Publish job**.
 - Once the workflow runs, it reads **Apply changes**. It only appears when the draft differs from what runs.
 
-The line under the workflow's name shows the state: "Draft · Not running yet" (nothing published), "Active · Following its start rules", "Active · You have draft changes" (the older version runs until you click **Apply changes**) or "Paused".
+While the line under the workflow's name says "Active · You have draft changes", the older version keeps running until you click **Apply changes**.
 
 > **Note:** If you edit a workflow and nothing changes in its runs, you saved the draft but did not publish it. Click **Apply changes**.
 
@@ -31,7 +31,7 @@ The line under the workflow's name shows the state: "Draft · Not running yet" (
 The **Workflows** page lists every workflow, with search and status filters. A workflow that belongs to an agent shows "Part of" and the agent's name. **Published** in the filter includes both active and paused workflows.
 
 
-Click **New workflow**, enter a **Workflow name** such as "Weekly LinkedIn post" and click **Create and build workflow**. The workflow has three tabs: **Overview**, **Workflow** (the canvas) and **Activity**.
+**New workflow** creates a workflow and opens it on its canvas. It has three tabs: **Overview**, **Workflow** (the canvas) and **Activity**.
 
 > **Note:** Only Editors and Admins can create workflows.
 
@@ -52,8 +52,10 @@ Clara may ask a question first. The canvas changes only when Clara has a design,
 
 1. Add blocks from the **Building blocks** list by clicking or dragging them onto the canvas.
 2. Connect them by dragging from the dot on the right of a block to the next block.
-3. Click a block to edit it in **Step details**.
+3. Click a block to edit it in **Step details**. **Remove node** deletes the block and its connections after you confirm.
 4. Click **Save**.
+
+To remove a connection, hover over it and click the bin icon.
 
 Every workflow needs a **Trigger** block. It decides how the workflow starts. See [Triggers and events](/docs/automate/triggers). If something is wrong, a message above the canvas says what, for example "Some steps are connected in a circle." Fix it before you activate.
 
@@ -62,9 +64,9 @@ Every workflow needs a **Trigger** block. It decides how the workflow starts. Se
 The blocks fall into groups:
 
 - **Trigger**: how the workflow starts.
-- **AI & content**: **Research & angle**, **Generate content** (grounded in your product knowledge and brand), **Review and revise**, **Decide**, **Skill** (reusable specialist instructions), **Recall** and **Remember** (read and save the workflow's lessons and run summaries), **Human review** and **Plan publication**.
+- **AI & content**: **Research & angle**, **Generate content** (grounded in your product knowledge and brand), **Review and revise** (checks a draft and revises it within a fixed limit), **Decide** (chooses a branch or fills declared parameters), **Skill** (reusable specialist instructions), **Recall** and **Remember** (read and save the workflow's lessons and run summaries), **Human review** and **Plan publication** (puts a draft on the Calendar under your autonomy settings).
 - **Actions**: **Notify team**, **Run campaign**, **Sync knowledge** and **Connector** (read from or act in an external system).
-- **Research & SEO**: competitor scraping, competitor discovery, media discovery, **SEO audit**, **Search Console sync**, **SERP check** and **SEO report**.
+- **Research & SEO**: competitor scraping, **Find competitors** (suggests competitors for you to approve), media discovery, **SEO audit**, **Search Console sync**, **SERP check** and **SEO report**.
 - **Control flow**: **Condition** (branch on a rule), **Wait** and **For each**.
 
 The Community Manager's job also uses a **Reply to a comment** block, which isn't in the list.
@@ -103,7 +105,7 @@ Add a **Human review** block after the step that writes the draft. The run stops
 
 ## Run, pause and follow a workflow
 
-- **Run once** starts one run now. It needs a published version, or the workflow must be a job of an agent.
+- **Run once** starts one run now. It needs a published version, or the workflow must be a job of an agent. It is disabled while a run is in progress.
 - **Pause** stops automatic runs. For a standalone workflow, click **Activate** to start it again. For an agent's job, click **Resume**.
 - The **Activity** tab lists each run and how far it got. **Clear history** removes finished runs.
 

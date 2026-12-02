@@ -44,7 +44,7 @@ The library holds ready-made agents. Each one comes with jobs that already have 
 - **Release Notes Writer**: turns your product changes into clear release notes.
 - **Briefing**: turns meeting transcripts you opted in into briefs, knowledge suggestions and planner input.
 
-**Set up agent** opens the setup form. **Make a copy** creates your own editable copy, such as "Content Writer (copy)", with approval required for every action.
+**Make a copy** creates your own editable copy, such as "Content Writer (copy)", with approval required for every action.
 
 > **Note:** Only Editors and Admins can create or copy agents. Viewers see "An editor can set up this agent."
 

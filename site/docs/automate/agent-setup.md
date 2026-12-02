@@ -11,7 +11,7 @@ Setting up an agent means giving it standing instructions, choosing its jobs and
 
 ## Set up an agent from the library
 
-1. Click **Set up agent** on a card. **Preview** first shows what each job does.
+1. Click **Set up agent** on a library card.
 2. Check the **Agent name** and choose a **Product context**. The agent works from that product's knowledge and brand.
 3. Optional: write a **Role (optional)**, for example "Writes and reviews our weekly LinkedIn posts".
 4. In **Standing instructions**, describe the audience, the focus, the sources to use and what a good result looks like (up to 8000 characters). Every job follows them, together with your brand guidelines and product knowledge.
@@ -62,7 +62,7 @@ Agents whose jobs start on comments or meeting transcripts (Community Manager, B
 
 **Run once** works even if the agent isn't activated. Clara publishes the job with its start rules off and runs it once, and the agent stays inactive. If the job already has a run waiting for your review, finish that first. If a job has no **Trigger** step, **Run once** is disabled until you add one.
 
-A line such as "Used 3 lessons" on a run links to the **Learning** tab and shows how many lessons the agent applied.
+A run's "Used N lessons" line links to the lessons it applied.
 
 ## Manage the jobs
 

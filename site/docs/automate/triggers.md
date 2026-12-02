@@ -18,8 +18,7 @@ Every workflow starts from its **Trigger** block. The trigger decides what sets 
    - **On a schedule**: it starts at the times you set.
    - **When something happens**: it starts when an event happens in Clara.
    - **From another app**: it starts when another tool sends a request to Clara.
-2. Fill in the settings that appear and click **Save**.
-3. Click **Activate** (**Apply changes** if it already runs).
+2. Click **Save**, then **Activate** (**Apply changes** if it already runs).
 
 <video src="/assets/docs/automate/trigger-how-it-starts.mp4" poster="/assets/docs/automate/trigger-how-it-starts.jpg" autoplay muted loop playsinline aria-label="The Trigger block: How it starts is switched through When I ask, On a schedule, When something happens and From another app, then On a schedule is set to every week on Monday at 09:00 with the sentence Every Mon at 09:00 below"></video>
 
@@ -27,7 +26,7 @@ For a job of an agent, the first option reads **On demand or on a schedule**. Th
 
 ## Start on a schedule
 
-Set **How it starts** to **On a schedule**, choose **Repeats** (hourly, daily, weekly, monthly or **Custom (cron)**), fill in the time fields and pick the **Timezone**. The timezone starts as your organization's. A line under the fields describes the schedule in words so you can check it. For a custom schedule, write a **Cron expression**, for example `0 10 * * 1-5` for 10:00 on weekdays.
+Set **How it starts** to **On a schedule**, choose how often it repeats and the **Timezone**, which starts as your organization's. A line under the fields describes the schedule in words so you can check it. For a custom schedule, write a **Cron expression**, for example `0 10 * * 1-5` for 10:00 on weekdays.
 
 A schedule only runs while the workflow is active.
 
