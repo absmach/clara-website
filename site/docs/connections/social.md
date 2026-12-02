@@ -70,7 +70,7 @@ Each channel's page lists its accounts. You can **Rename** an account, **Make de
 
 ## Mastodon
 
-Click **Connect** on the Mastodon card and enter your **Mastodon server**, for example mastodon.social and click **Continue to Mastodon**.
+Click **Connect** on the Mastodon card and enter your **Mastodon server**, for example mastodon.social, and click **Continue to Mastodon**.
 
 To add a second account, click **Add account** on the card's page. The current default stays selected.
 
