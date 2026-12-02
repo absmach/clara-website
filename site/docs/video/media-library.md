@@ -15,11 +15,7 @@ A video made in someone's private chat is visible only to that person and to org
 
 ## Video status
 
-- **In progress**: Clara is still planning, recording or rendering it.
-- **Needs review**: it is waiting for you, either finished and not yet approved, or stopped at the plan, voice or storyboard step.
-- **Ready**: approved and can be downloaded.
-- **Uploaded**: you added the file yourself.
-- **Failed**, **Cancelled** or **Expired**: see the notes below.
+**Needs review** means the video is waiting for you: finished but not approved, or stopped at the plan, voice or storyboard step. **Ready** means approved and downloadable. **Expired** is explained below.
 
 On a card, **Open chat** takes you to the chat where the video was made (only on videos you started). **Approve** and **Download** are explained in [Approve, download and use a video](/docs/video/approve-and-download). The trash icon deletes the video and its files; other versions are kept.
 
@@ -42,9 +38,7 @@ An MP4 plays everywhere. Clara keeps a MOV as it is, so it may not play in every
 
 If an organization admin uploads, the video is approved at once and shows **Ready**. If anyone else uploads, it shows **Needs review** and an admin must approve it before it can be downloaded or used in a post.
 
-## Start something new
-
-The header also has **Create video** ([Make a video](/docs/video/make-a-video)) and **Record a walkthrough** ([Record a walkthrough](/docs/video/record-a-walkthrough)). The **Music** tab is covered in [Add and compose music](/docs/video/music).
+The **Music** tab is covered in [Add and compose music](/docs/video/music).
 
 > **Note:** Videos nobody approved, and site recordings, are removed after 30 days and then show **Expired**.
 

@@ -18,8 +18,6 @@ The **Music** tab is your library of tracks. Upload music you own or have licens
 
 <video src="/assets/docs/video/upload-music.mp4" poster="/assets/docs/video/upload-music.jpg" autoplay muted loop playsinline aria-label="Music tab: the Upload music dialog with a title typed and a file chosen, Add track clicked, and the new card showing Preparing."></video>
 
-The card shows **Preparing** until the track is ready.
-
 > **Note:** Only add music you have the right to use. The license note lets your team see where a track came from.
 
 ## Compose a track
@@ -40,7 +38,7 @@ Use **Find a track**, **Source**, **Status** and **Sort** to filter the list. Th
 
 ## Use music in a video
 
-- **When you create a video:** choose under **Music** in the **Create video** dialog: no music, an upload, a track from **My library** or **From this chat**, or **Compose one**.
+- **When you create a video:** choose under **Music** in the **Create video** dialog: no music, an upload, a track from **My library**, **From this chat** (only when audio is attached in the chat), or **Compose one** (only where composing is set up).
 - **On the storyboard:** in the **Music** block, pick a track under **Library track** and click **Use**. You can also upload a file, compose one, or choose **No music**.
 
 <video src="/assets/docs/video/pick-music.mp4" poster="/assets/docs/video/pick-music.jpg" autoplay muted loop playsinline aria-label="Storyboard Music block: a library track chosen in Library track, Use clicked, and the block shows the new title with its player."></video>

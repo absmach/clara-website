@@ -11,12 +11,10 @@ Tell Clara what the video is about and where it will run. Clara plans it, you ch
 
 ## Start a video
 
-1. Click **Create video**.
-2. Choose a product, or **Organization-level**.
+1. In **Create video**, choose a product, or **Organization-level**.
 3. In **What is the video about?**, write the brief: the topic, the audience and the call to action. For example: "Announce the new dashboard in Acme Analytics to marketing managers; end with a free-trial call to action."
 4. Under **What do you have?**, pick what applies (see below), then pick where the video will go.
-5. Choose **Music** (see [Add and compose music](/docs/video/music)).
-6. Click **Run now**. A chat for this video opens.
+5. Choose **Music** (see [Add and compose music](/docs/video/music)) and click **Run now**.
 
 <video src="/assets/docs/video/create-video.mp4" poster="/assets/docs/video/create-video.jpg" autoplay muted loop playsinline aria-label="Create video dialog: a brief typed, Nothing make an animated explainer and LinkedIn picked, Run now clicked, and the video chat opens showing Planning your video."></video>
 

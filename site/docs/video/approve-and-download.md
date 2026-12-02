@@ -11,12 +11,12 @@ A finished video must be approved before you can download it or attach it to a p
 
 ## Approve and download
 
-1. Watch the video, then click **Approve & download**. The card changes to **Approved**.
+1. Watch the video, then click **Approve & download**.
 2. Click **Download**.
 
 <video src="/assets/docs/video/approve-video.mp4" poster="/assets/docs/video/approve-video.jpg" autoplay muted loop playsinline aria-label="Result card: the video plays, Approve & download is clicked, the card reads Approved and the button becomes Download."></video>
 
-**Approve & download** only approves; it doesn't start the download. On the studio grid the same two steps are **Approve** and **Download**.
+**Approve & download** only approves; it doesn't start the download.
 
 If you aren't an organization admin, the button is greyed out ("Only organization admins can do this.") or you get a permission message. If an agent made the video and your settings ask first, a hold message says why. See [Choose your level of autonomy](/docs/automate/autonomy).
 

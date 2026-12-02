@@ -19,8 +19,6 @@ Choosing a voice narrates the video, which uses your narration allowance.
 
 <video src="/assets/docs/video/choose-voice.mp4" poster="/assets/docs/video/choose-voice.jpg" autoplay muted loop playsinline aria-label="Choose a voice card: the Accent filter set to British, Hear it clicked on George so a small player reads the first line and the card stays readable, then Use this voice clicked and the Storyboard card appears while the narration is recorded."></video>
 
-Clara then records the narration and shows a player on each scene of the **Storyboard**.
-
 ## Check and change the narration
 
 Listen to each scene's player. To change a line, edit it on the plan or ask in the chat ("rewrite the second line"). Then click **Record narration**. It appears when the narration failed, is missing, or the script changed since it was recorded.

@@ -14,8 +14,7 @@ While Clara works, a progress bar shows. Click **Cancel** to stop.
 ## Check the plan
 
 1. On **The plan**, edit a scene's **Spoken line** (the narration) or **On screen** (the text shown), then click **Save scene**.
-2. If Clara recorded your product, open **Your recording** to watch the footage.
-3. Click **Looks good**.
+2. If Clara recorded your product, open **Your recording** to watch the footage. Then click **Looks good**.
 
 You can edit scene text only until you click **Looks good**. After that, ask in the chat.
 
@@ -26,8 +25,6 @@ Next comes **Choose a voice**. See [Narration and voices](/docs/video/narration-
 ## Check the storyboard
 
 The **Storyboard** card is your last check before rendering. It has the voice and brand colours, the switches for [captions and on-screen text](/docs/video/text-and-design), each scene with its narration player, the design settings and the [music](/docs/video/music). There is no preview of the finished video, so use the players.
-
-Click **Render video** when you are happy.
 
 > **Note:** **Render video** stays greyed out until the narration is recorded (if you chose a voice) and while the music is still being prepared.
 

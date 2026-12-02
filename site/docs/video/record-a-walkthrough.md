@@ -16,7 +16,7 @@ A walkthrough is a screen recording of your product that Clara makes for you. Yo
 1. In **Starting page**, enter the address of the page to start on, or click a saved site.
 2. In **What should we show?**, describe the flow in at least 10 characters. For example: "Show how to create a report. Click New report, fill Report name with Monthly overview, then pause on the preview."
 3. Optional: tick **Inspect the starting page before drafting**. Clara reads the names of the page's buttons and fields so the steps use real labels. It doesn't click or type while inspecting.
-4. Click **Draft steps**, or **Write the steps myself**.
+4. **Draft steps** lets Clara propose the steps; **Write the steps myself** skips that.
 
 <video src="/assets/docs/video/walkthrough-brief.mp4" poster="/assets/docs/video/walkthrough-brief.jpg" autoplay muted loop playsinline aria-label="Record a walkthrough, Brief stage: the starting page and what to show typed, Draft steps clicked, and the Steps stage opens with Review recording steps."></video>
 
@@ -43,7 +43,7 @@ After a successful run, describe the next part under **What should happen next?*
 
 ## Record
 
-Click **Start recording**. Use **Save draft** to come back later; saved drafts are under **Saved walkthroughs**. Clara records in the background, so you can leave the page.
+Click **Start recording**. Use **Save draft** to come back later; saved drafts are under **Saved walkthroughs**. Clara records in the background, so you can leave the page. Click **Cancel recording** to stop it.
 
 When it is done, click **Use in a new video** to open **Create video** with the recording attached. If Clara couldn't find a step's button, or a step led away to another site, it lists that step as skipped. Click **Reuse steps as a draft** to fix the steps and record again.
 
@@ -51,7 +51,7 @@ When it is done, click **Use in a new video** to open **Create video** with the 
 
 ## Saved sites and recent recordings
 
-The right column lists **Saved sites** (with their login status) and **Recent recordings**. Only an organization admin or the person who saved a site's login can change it.
+The right column lists **Saved sites** (each shows "Login saved", "No login" or "Login needs to be entered again"; the last means re-enter the password) and **Recent recordings**. Only an organization admin or the person who saved a site's login can change it.
 
 > **Note:** You need the Editor role or higher. Recordings are private to your organization and removed after 30 days.
 
