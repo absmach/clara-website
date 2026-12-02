@@ -56,7 +56,7 @@ Anything using the token stops working immediately.
 
 ## FAQ
 
-**Which scope do I need?** For looking things up, **read**. To have an app write drafts, add **draft**. To approve or publish, add **publish**. Start with the smallest set.
+**Which scope do I need?** For looking things up, **read**. To have an app write drafts, add **draft**. To approve or publish, add **publish**. Start with the smallest set. You can't add scopes to an existing token later, so create a new one when you need more.
 
 **What if I lost the token?** Clara can't show it again. Revoke it and create a new one.
 

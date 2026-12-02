@@ -16,7 +16,7 @@ Brand guidelines tell Clara how your company sounds and looks. Chats, plays, age
 1. In **How you sound**, fill in **Brand voice**, for example "Clear, warm and confident. Expert without the jargon."
 2. Fill in **Who you're speaking to**: who they are, what they care about and what they are trying to do.
 3. Add **Writing guidelines**: preferences, words to avoid, or a short example of writing you love.
-4. Optional: choose a **Video narration voice**. Agents use it when they make a video without asking you.
+4. Optional: choose a **Video narration voice**. Agents use it when they make a video without asking you. The default is "Let Clara choose".
 5. Optional: describe **How you write email**. Clara uses it for outreach and follow-up drafts. If Gmail is connected, **Learn from my sent mail** fills it in from your recent sent mail. Clara keeps only the summary, never the emails.
 6. Click **Save guidelines**.
 

@@ -30,7 +30,7 @@ The source types:
 - **Upload document.** PDF, Word, Markdown, text or SVG, up to 20 MB.
 - **Notion page or database.** Paste the link. Connect Notion under Connectors, and share the page with Clara's integration in Notion first (••• → Connections). A page brings the pages and databases inside it. A database brings its rows.
 
-Google Drive folders are added and changed from the Google Drive connection page, not from this dialog.
+Google Drive is added from the Google Drive connection page, not from this dialog. It adds the files you pick. Folders apply only to older broad-access connections, which the app confirms.
 
 ## Authority tier
 
@@ -42,7 +42,7 @@ Google Drive folders are added and changed from the Google Drive connection page
 - **Sync all** at the top reads every source again.
 - The row menu has **Edit**, **Disable** or **Enable** (to stop Clara using a source without deleting it), and **Delete**. Deleting removes the source and everything Clara stored from it. It can't be undone.
 
-The **Status** column shows where each source is: **Ready**, a syncing step, or a problem such as "Synced, but no text found" or "Synced, embeddings failed (keyword search only)". For anything that needs a look, **View details** opens [Diagnostics](/docs/context/knowledge-diagnostics) at that source.
+The **Status** column shows where each source is: **Ready**, a syncing step, or a warning or failure such as "Ready, with warnings", "Sync failed: knowledge graph failed", "Synced, but no text found" or "Synced, embeddings failed (keyword search only)". A source that is queued, being read or turned off shows in lower case (pending, syncing, disabled). For anything that needs a look, **View details** opens [Diagnostics](/docs/context/knowledge-diagnostics) at that source.
 
 ## Memory
 

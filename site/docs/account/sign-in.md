@@ -20,7 +20,7 @@ You need a Clara account to use Clara. You create it with an email and a passwor
 
 Clara signs you in. If you have no organization yet, Clara's first chat helps you create one or join one you were invited to.
 
-> **Note:** Some Clara setups close sign-up. The **Sign up** link and the Google button are then hidden, and you need an administrator to create an account for you.
+> **Note:** Some Clara setups close sign-up. The **Sign up** link and the Google button are then hidden, and you need an administrator to create an account for you. An invitation link still lets you join: open it and create your account from there.
 
 ## Verify your email
 
@@ -29,8 +29,7 @@ Open the welcome email and click the link. Clara doesn't block you while your em
 ## Log in
 
 1. Open **Log in**.
-2. Enter your email or username and your **Password**.
-3. Click **Log in**.
+2. Enter your email or username and your **Password**, then click **Log in**.
 
 Clara opens the last organization you used, or the first one you belong to. After too many failed attempts you have to wait before trying again.
 
@@ -47,7 +46,7 @@ The clip shows steps 1 and 2.
 
 ## Sign in with Google
 
-Click **Sign in with Google** on the **Log in** page (**Continue with Google** on the sign-up page) and choose your account. The button only shows when sign-up is open and Google sign-in is turned on for your Clara setup. Otherwise use your email and password.
+Use **Sign in with Google** instead of a password. The button only shows when sign-up is open and Google sign-in is turned on for your Clara setup. Otherwise use your email and password.
 
 > **Note:** If your company signs you in through single sign-on, you can't change your name, username, email or password in Clara. See [Your profile](/docs/account/profile).
 

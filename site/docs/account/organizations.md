@@ -23,11 +23,9 @@ You become the new organization's first admin and start in Clara's first chat, w
 
 ## Switch organization
 
-Click the organization name at the top of the sidebar and choose another organization. Clara reloads the page you were on inside it. Your profile does not change.
+Choose another organization from the switcher at the top of the sidebar. Clara reloads the page you were on inside it. Your profile does not change.
 
 <video src="/assets/docs/account/org-switch.mp4" poster="/assets/docs/account/org-switch.jpg" autoplay muted loop playsinline aria-label="Opening the organization switcher and choosing Acme Insights Inc; the page reloads in that organization"></video>
-
-The **Manage organizations** page lists every organization you belong to, with **Open** and **Manage** for each. It also has **Invitations** (waiting invitations) and **New organization**.
 
 ## Change organization details
 

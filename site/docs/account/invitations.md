@@ -19,12 +19,12 @@ An admin invites you to an organization by email. The invitation says which role
 
 The clip shows a new person using the email link. A new account also needs to verify its email, so check your inbox.
 
-To turn the invitation down, click **Decline**. If you are signed in with a different email than the one invited, click **Use another account**.
+If you decline, or are signed in with a different email than the one invited, click **Use another account**.
 
 ## Accept from your Invitations page
 
 1. Open the **Invitations** page. Each pending invitation shows the organization, who invited you and the role.
-2. Click **Accept** or **Decline**.
+2. Click **Accept**, or **Decline** to turn it down.
 
 <video src="/assets/docs/account/invitations-page-accept.mp4" poster="/assets/docs/account/invitations-page-accept.jpg" autoplay muted loop playsinline aria-label="Clicking Accept on a pending invitation on the Invitations page and landing on the organization home"></video>
 

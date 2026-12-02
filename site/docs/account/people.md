@@ -50,8 +50,7 @@ You can't remove yourself or change your own role, so an organization never ends
 ## Manage pending invitations
 
 - **Copy invite link:** copy a link you can send yourself. The person opens it, then signs in or creates an account with the invited email address.
-- **Resend:** send the email again.
-- **Revoke:** cancel the invitation.
+- **Resend** sends the email again. **Revoke** cancels the invitation.
 
 > **Note:** Only admins manage members. A button you may not use is greyed out, and its tooltip says why.
 

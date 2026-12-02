@@ -43,7 +43,7 @@ To go back to the shared guidelines, open **Customize** again and click **Reset 
 
 ## Set the marketing direction
 
-Click **Edit direction**, answer the three questions and click **Save direction**. Your answers guide the next plan. They don't change existing plans, approvals or verified product facts.
+**Edit direction** sets it. Your answers guide the next plan. They don't change existing plans, approvals or verified product facts.
 
 ## Give people access
 
@@ -66,7 +66,7 @@ Only organization members can be added. Admins can follow **Invite people to the
 ## The Sources and Activity tabs
 
 - **Sources** lists the product's sources. Organization-wide context also applies. **Sync all** and **Add source** need manager access.
-- **Activity** shows recent work and conversations for the product. **New chat** starts a chat tagged with it.
+- **Activity** shows recent work and conversations for the product.
 
 ## FAQ
 

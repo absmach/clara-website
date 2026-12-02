@@ -18,8 +18,6 @@ Your profile holds your personal details. It is the same in every organization y
 
 ## Change your name, username or email
 
-Edit **Full name**, **Username** or **Email**, then click **Save profile**.
-
 If you change your email, Clara sends a link to the new address. Your old email stays in use until you click it.
 
 ## Change your password
@@ -32,7 +30,7 @@ If you change your email, Clara sends a link to the new address. Your old email 
 
 ## Switch between light and dark
 
-Use the sun or moon button beside your name at the bottom of the sidebar.
+The theme button is beside your name in the sidebar.
 
 > **Note:** If your company signs you in through single sign-on, your name, username and email are managed by your SSO provider and can't be changed here. The **Password** card is hidden.
 

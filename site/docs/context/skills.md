@@ -9,9 +9,7 @@ A skill is a set of reusable instructions, such as "write release notes the way 
 
 **Where to find it:** sidebar → **Brand & knowledge** → **Skills**
 
-Each skill is a card showing its status, version, a risk badge and where it came from. Click **View instructions** to read it, or **Use in chat** to start a chat with it.
-
-Status can be **Live**, **Archived**, **Rejected** or **Not live**. The risk badge tells you what the skill's steps may do, from **Read** and **Analyze** to **Reversible**, **External** and **Destructive**.
+**View instructions** opens a skill, and **Use in chat** starts a chat with it. The risk badge tells you what the skill's steps may do, from **Read** and **Analyze** to **Reversible**, **External** and **Destructive**.
 
 ## Build a skill in chat
 

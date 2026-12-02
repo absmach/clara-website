@@ -20,7 +20,7 @@ This is not the search box in the page header. That one finds pages, plays and y
 
 <video src="/assets/docs/context/search-knowledge.mp4" poster="/assets/docs/context/search-knowledge.jpg" autoplay muted loop playsinline aria-label="Typing What does Acme Analytics help teams do? on Find information and clicking Search; passages from the Acme Analytics product guide appear, then How was this found? shows the search details"></video>
 
-Each result is a passage with the page or file it came from. Click **How was this found?** to see how the search worked: keyword matches, meaning matches, the knowledge graph and the reranker.
+Each result is a passage with the page or file it came from.
 
 If nothing matches, try **All tiers**. If nothing has been read yet, Clara points you to the **Sources** tab. If your sources are limited to products you can't open, ask an admin for access.
 
