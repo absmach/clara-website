@@ -5,68 +5,52 @@ order: 8
 ---
 # Approve, download and use a video
 
-When a video is finished, you review it, approve it and download it. An organization admin approves videos. Once a video is approved you can also make a version for another channel and attach it to a post draft.
+A finished video must be approved before you can download it or attach it to a post. Only organization admins can approve.
 
-**Where to find it:** the finished video in its chat, or the card in **Plays** → **Video**.
+**Where to find it:** the finished video in its chat, or its card in **Plays** → **Video**.
 
-## Review and approve
+## Approve and download
 
-1. Open the video's chat. When rendering ends, the card shows the title, a player and the hint **Ready to review**.
-2. Watch the video.
-3. Click **Approve & download**. The hint changes to **Approved**.
-4. Click **Download**.
+1. Watch the video, then click **Approve & download**.
+2. Click **Download**.
 
 <video src="/assets/docs/video/approve-video.mp4" poster="/assets/docs/video/approve-video.jpg" autoplay muted loop playsinline aria-label="Result card: the video plays, Approve & download is clicked, the card reads Approved and the button becomes Download."></video>
 
-> **Note:** **Approve & download** approves the video. It doesn't start the download by itself. Click **Download** afterwards.
+**Approve & download** only approves; it doesn't start the download.
 
-On the Video studio grid, the same two steps are the buttons **Approve** and **Download** on the card.
-
-A video must be approved before it can be downloaded or attached to a post. Only organization admins can approve. On the studio grid the button is greyed out with the tooltip "Only organization admins can do this." On the card in the chat, you get a permission message. If an agent made the video and your settings ask first, a hold message says why, for example "Your autonomy setting asks before approving videos."
+If you aren't an organization admin, the button is greyed out ("Only organization admins can do this.") or you get a permission message. If an agent made the video and your settings ask first, a hold message says why. See [Choose your level of autonomy](/docs/automate/autonomy).
 
 ## Make a version for another channel
 
-1. On the finished video's card, open **Make a version for**.
-2. Choose a destination: **LinkedIn**, **Reels, Shorts, TikTok**, **YouTube** or **Website**. The one the video is already for isn't listed.
-3. Click **Make a version**.
+1. On the finished video's card, open **Make a version for** and pick a destination.
+2. Click **Make a version**.
 
 <video src="/assets/docs/video/make-version.mp4" poster="/assets/docs/video/make-version.jpg" autoplay muted loop playsinline aria-label="Result card: YouTube chosen under Make a version, Make a version clicked, and the chat says Made a version for youtube while the new plan opens."></video>
 
-Clara keeps your lines, design and framing choices, and fits the video to the new shape and length. The chat says "Made a version for ... Review its plan, then render it." The original stays as it is. The new version starts at the plan, so check it and render it like any other video.
+Clara keeps your lines, design and framing choices and fits the video to the new shape and length. The original stays as it is. The new version starts at the plan, so check it and render it like any other video.
 
 ## Use a video in a post
 
-Approved videos appear in the video post plays: **YouTube video post**, **TikTok video post**, **Instagram Reel**, **Threads video post**, **X video post**, **LinkedIn video post**, **Facebook video post** and **Facebook Reel**. In the play's dialog, the **Video (optional)** field lists them. If you leave it on the default, Clara uses the newest approved video that suits. If there is none, Clara starts one for you to approve.
+Approved videos can go into the video post plays (for example **YouTube video post**, **Instagram Reel**, **LinkedIn video post**). In the play's dialog, **Video (optional)** lists them. On the default, Clara uses the newest approved video that suits. If there is none, Clara starts one for you to approve.
 
-You can also add a video to a video post draft in **My work** (the video post plays listed above):
+To attach a video to an existing draft in **My work**:
 
-1. Open the draft. The **Video** panel shows **Incomplete** or **Video attached**.
-2. Click **Add a video**. Only people who can edit the draft see it. If one is already attached, the button reads **Change video**.
-3. Under **Approved video**, pick one.
-4. Click **Use this video**.
+1. In the draft's **Video** panel, click **Add a video** (or **Change video**). Only people who can edit the draft see it.
+2. Under **Approved video**, pick one, then click **Use this video**.
 
 <video src="/assets/docs/video/attach-video.mp4" poster="/assets/docs/video/attach-video.jpg" autoplay muted loop playsinline aria-label="A YouTube video post draft in My work: Add a video clicked, an approved video chosen, Use this video clicked, and the panel shows Video attached with Open in Videos."></video>
 
-The panel also has these buttons:
-
-- **Remove**: detaches the video.
-- **Make a video for this**: opens **Create video** with the draft's idea filled in.
-- **Open in Videos**: opens the attached video.
-- **Rewrite for this video**: shown only when a video is attached and nothing blocks the draft. It writes the text again for the attached video. It replaces your edits, so Clara asks you to confirm first.
+The panel also has **Remove** (detach), **Make a video for this** (opens **Create video** with the draft's idea filled in) and **Open in Videos**. **Rewrite for this video** writes the post text again for the attached video. It replaces your edits, so Clara asks you to confirm first.
 
 ## Publish
 
-Publishing a video is a separate approval in the Calendar. Attaching or approving a video doesn't publish it. See [Review and share your work](/docs/publish/review-and-approvals).
+Attaching or approving a video doesn't publish it. Publishing is a separate approval in the Calendar. See [Review and share your work](/docs/publish/review-and-approvals).
 
 > **Note:** A video you don't approve is removed after 30 days. Editors can do everything on this page except approve.
 
 ## FAQ
 
-**Why can't I download yet?** The video isn't approved. Ask an organization admin to approve it. Uploaded videos also need approval, unless an admin uploaded them.
-
-**Who can approve?** Organization admins only.
-
-**Can I post the video straight away?** No. Approving only lets you download it or attach it to a post. Publishing is a separate approval in the Calendar.
+**Why can't I download yet?** The video isn't approved. Ask an organization admin. Uploaded videos also need approval, unless an admin uploaded them.
 
 ## Next steps
 - [Review and share your work](/docs/publish/review-and-approvals)
