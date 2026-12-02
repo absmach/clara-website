@@ -11,7 +11,7 @@ This page takes you from a new account to your first approved draft in about ten
 
 ## 1. Sign up
 
-1. Open the sign-up page and fill in the form. The username is 3 to 32 characters (lowercase letters, numbers, dashes and underscores; capitals are saved as lowercase). The password needs at least 10 characters.
+1. Open the sign-up page and fill in the form. The username is 3 to 32 characters (lowercase letters, numbers, dashes and underscores; capitals are saved as lowercase). The password needs at least 12 characters.
 2. Click **Sign up**.
 
 <video src="/assets/docs/start-here/quickstart-sign-up.mp4" poster="/assets/docs/start-here/quickstart-sign-up.jpg" autoplay muted loop playsinline aria-label="Filling in the sign-up form as John Doe and clicking Sign up, then the first chat with Clara appears"></video>
