@@ -30,7 +30,7 @@ Open **[localhost:4173](http://localhost:4173)**. After editing source files, ru
 - **Product homepage** with real app screenshots, an animated product tour, and interactive content examples.
 - **How it works and About** pages explaining Clara’s workflow and approach.
 - **Docs**: a Markdown user guide in `site/docs/` (each page also served as raw `.md`, plus `/llms.txt` and `/llms-full.txt`), and a **Blog** with introductory articles.
-- **Privacy Policy and Terms of Service** pages for the website and the Clara app.
+- **Legal pages**: Privacy Policy, Terms of Service, Data Processing Agreement and Legal Notice, for the website and the Clara app.
 - **Early access** and **Contact** forms, protected by Cloudflare Turnstile. Early-access requests go to Listmonk; contact messages are emailed to info@absmach.eu.
 
 The site is static HTML, CSS, and JavaScript, plus a small Worker that handles the two forms. Fonts and artwork are served locally. There is no analytics integration or AI generation running on the website.

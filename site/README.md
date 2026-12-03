@@ -7,7 +7,7 @@ For setup and an overview, see the [repository README](../README.md).
 | Change | Source |
 | --- | --- |
 | Homepage and content examples | `src/home.html` |
-| How it works, About, early access, contact, privacy, terms | Corresponding HTML files in `src/` |
+| How it works, About, early access, contact, privacy, terms, DPA, legal notice | Corresponding HTML files in `src/` |
 | Early-access and contact form fields | `accessForm` and `contactForm` in `scripts/build.mjs`; topics and notice version in `../worker/forms.js` (`NOTICE_VERSION` changes with the privacy page) |
 | User guide pages | `docs/<section>/<slug>.md`; sections in `docs/sections.json`, moved pages in `docs/redirects.json`. See [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) for the template, writing rules and recording guide |
 | Docs layout and sidebar, llms files | `scripts/docs.mjs`, `scripts/build.mjs`, styles under "Docs" in `src/styles.css`, clip script `src/docs.js` |

@@ -448,7 +448,7 @@ dialog .dialog-intro{font-size:17px;margin-top:14px}
   .legal-contents{position:static;max-height:none;padding-bottom:22px;border-bottom:1px solid var(--line)}
   .legal-contents a{padding:7px 0;border:0}
 }
-.legal-prose>div{margin-top:28px}.legal-prose>div p+p{margin-top:14px}.legal-prose li{color:var(--muted)}.legal-prose p,.legal-prose li{font-size:17px;line-height:1.75}.legal-prose h2{font-size:clamp(24px,2.4vw,30px);line-height:1.25;margin:44px 0 14px}.legal-prose h2:first-child{margin-top:0}.legal-prose p+p{margin-top:14px}.legal-prose ul{margin:14px 0;padding-left:24px}.legal-prose li+li{margin-top:8px}.legal-prose strong{font-weight:650}.footer-legal{display:inline-flex;gap:24px}.footer-legal a{display:inline-flex;align-items:center;min-height:32px}
+.legal-prose>div{margin-top:28px}.legal-prose>div p+p{margin-top:14px}.legal-prose li{color:var(--muted)}.legal-prose p,.legal-prose li{font-size:17px;line-height:1.75}.legal-prose h2{font-size:clamp(24px,2.4vw,30px);line-height:1.25;margin:44px 0 14px}.legal-prose h2:first-child{margin-top:0}.legal-prose p+p{margin-top:14px}.legal-prose ul{margin:14px 0;padding-left:24px}.legal-prose li+li{margin-top:8px}.legal-prose strong{font-weight:650}.footer-legal{display:flex;flex-wrap:wrap;gap:10px 24px}.footer-legal a{display:inline-flex;align-items:center;min-height:32px}
 .reading-content section p{font-size:18px;line-height:1.75}
 .reading-lead{font-size:var(--lead)}
 .resource-note{font-size:15px}
