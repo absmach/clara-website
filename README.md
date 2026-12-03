@@ -30,6 +30,7 @@ Open **[localhost:4173](http://localhost:4173)**. After editing source files, ru
 - **Product homepage** with real app screenshots, an animated product tour, and interactive content examples.
 - **How it works and About** pages explaining Clara’s workflow and approach.
 - **Docs**: a Markdown user guide in `site/docs/` (each page also served as raw `.md`, plus `/llms.txt` and `/llms-full.txt`), and a **Blog** with introductory articles.
+- **Legal pages**: Privacy Policy, Terms of Service, Data Processing Agreement and Legal Notice, for the website and the Clara app.
 - **Early access** and **Contact** forms, protected by Cloudflare Turnstile. Early-access requests go to Listmonk; contact messages are emailed to info@absmach.eu.
 
 The site is static HTML, CSS, and JavaScript, plus a small Worker that handles the two forms. Fonts and artwork are served locally. There is no analytics integration or AI generation running on the website.
@@ -92,7 +93,7 @@ Both forms post JSON to the Worker in `worker/index.js`. It checks the Cloudflar
 
 **Email templates** live in Listmonk as transactional templates: the early-access thank-you (it reads `.Subscriber.Attribs.clara`) the contact notification (it reads `.Tx.Data`: `name`, `email`, `company`, `topic`, `message`, `submitted_at`), and the contact receipt (it reads only `.Tx.Data.topic`). The receipt goes to an address the form can't verify, so it never repeats anything the visitor typed. Their logo is a PNG on the Abstract Machines image CDN, since Gmail blocks SVG.
 
-**Privacy notice.** `NOTICE_VERSION` in `worker/forms.js` is sent with every submission and recorded on early-access subscribers. Update it whenever `site/src/privacy.html` changes. Pages built with an older version are rejected.
+**Privacy notice.** `NOTICE_VERSION` in `worker/forms.js` is sent with every submission and recorded on early-access subscribers. Update it whenever `site/src/privacy.html` changes (the terms page, `site/src/terms.html`, doesn't need it). Pages built with an older version are rejected.
 
 **Local run.** Copy `.dev.vars.example` to `.dev.vars` and run `pnpm run dev:worker`. On localhost the forms use Cloudflare's always-pass Turnstile test keys. Leave the IDs at `0` to try the forms without writing anywhere, or point `LISTMONK_URL` at a test instance.
 
