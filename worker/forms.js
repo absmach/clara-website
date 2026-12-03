@@ -1,7 +1,7 @@
 // The privacy notice version each form shows. The client sends it back and the
 // Worker records it, so a stale page cannot submit under older wording.
 // Update it with the privacy page (site/src/privacy.html).
-export const NOTICE_VERSION = "2026-11-25";
+export const NOTICE_VERSION = "2026-12-03";
 
 // Contact form topics. site/scripts/build.mjs renders the options from this list.
 export const CONTACT_TOPICS = {

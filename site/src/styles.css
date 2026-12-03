@@ -414,7 +414,7 @@ dialog .dialog-intro{font-size:17px;margin-top:14px}
 .dialog-close{width:40px;height:40px;right:16px;top:16px}
 
 /* Docs, blog, legal */
-.legal-prose p{font-size:18px;line-height:1.7}
+.legal-prose{max-width:760px}.legal-prose p,.legal-prose li{font-size:18px;line-height:1.7}.legal-prose h2{font-size:clamp(24px,2.4vw,30px);line-height:1.25;margin:44px 0 14px}.legal-prose h2:first-child{margin-top:0}.legal-prose p+p{margin-top:14px}.legal-prose ul{margin:14px 0;padding-left:24px}.legal-prose li+li{margin-top:8px}.legal-prose strong{font-weight:650}.footer-legal{display:inline-flex;gap:24px}.footer-legal a{display:inline-flex;align-items:center;min-height:32px}
 .reading-content section p{font-size:18px;line-height:1.75}
 .reading-lead{font-size:var(--lead)}
 .resource-note{font-size:15px}
@@ -618,7 +618,10 @@ dialog .dialog-intro{font-size:17px;margin-top:14px}
   dialog{padding:30px 22px}
   dialog h2{font-size:28px}
 
-  .legal-prose p,.reading-content section p{font-size:17px}
+  .legal-prose p,.legal-prose li,.reading-content section p{font-size:17px}
+  .legal-prose h2{font-size:23px;margin:36px 0 12px}
+  .legal-prose ul{padding-left:20px}
+  .footer-legal{gap:20px}
 }
 @media(max-width:370px){
   .container{width:calc(100% - 32px)}
