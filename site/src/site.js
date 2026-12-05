@@ -165,15 +165,19 @@ const screenDetails = {
   },
   plays: {
     caption: 'Choose a content Play for the format and channel you have in mind.',
-    alt: 'Actual Clara content Plays catalog with starting points for articles, LinkedIn posts, X threads, release notes, and carousels.'
+    alt: 'Actual Clara content Plays catalog with starting points for blog posts and for posts on LinkedIn, X, Facebook, Threads, Bluesky, Mastodon, and Pinterest.'
   },
   linkedin: {
     caption: 'Give your Play a brief and bring in your brand voice before creating a draft.',
     alt: 'Actual Clara LinkedIn Play dialog containing a fictional Fieldnotes launch brief. The Play has not been submitted.'
   },
   brand: {
-    caption: 'Set the voice, audience, and writing guidelines behind the work.',
-    alt: 'Actual Clara Brand and knowledge screen with saved example brand voice, audience, and writing guidelines for the fictional Fieldnotes workspace.'
+    caption: 'Set the voice, audience, and look behind the work.',
+    alt: 'Actual Clara Brand and knowledge screen with an example brand voice and audience for the fictional Fieldnotes workspace, next to its logo uploads.'
+  },
+  connections: {
+    caption: 'Connect your company accounts once, from social networks and newsletters to ads and team tools.',
+    alt: 'Actual Clara Organization connections screen listing Google and publishing connectors such as Bluesky, Facebook Pages, Instagram, LinkedIn, Mailchimp, Threads, TikTok, X, and YouTube. Nothing is connected in this demo workspace.'
   }
 };
 // Each tour owns its playback, focus, image loading, and visible slide.
@@ -272,6 +276,15 @@ for (const gallery of document.querySelectorAll('[data-screenshot-gallery]')) {
       tab.setAttribute('aria-selected', String(active));
       tab.tabIndex = active ? 0 : -1;
       if (active && focus) tab.focus();
+    }
+    // On phones the tab row scrolls sideways; keep the active tab in view without moving the page.
+    const tabList = screenTabs[0].parentElement;
+    const activeTab = screenTabs.find(tab => tab.dataset.screen === key);
+    if (tabList.scrollWidth > tabList.clientWidth) {
+      const left = activeTab.getBoundingClientRect().left - tabList.getBoundingClientRect().left + tabList.scrollLeft;
+      if (left < tabList.scrollLeft || left + activeTab.offsetWidth > tabList.scrollLeft + tabList.clientWidth) {
+        tabList.scrollTo({ left: left - 4, behavior: motion.matches ? 'auto' : 'smooth' });
+      }
     }
     gallery.querySelector('[data-gallery-full]').href = image.src;
     gallery.querySelector('[data-gallery-caption]').textContent = screenDetails[key].caption;
