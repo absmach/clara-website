@@ -1,6 +1,6 @@
 ---
 title: My work
-description: Find, filter and download everything Clara has drafted, and see what still needs a decision.
+description: Find, filter, download and archive everything Clara has drafted, and see what still needs a decision.
 order: 2
 ---
 # My work
@@ -25,7 +25,7 @@ Search covers titles and text. The **Documents** format filter covers research r
 - **Published**: it went out.
 - **Needs attention**: generation failed or the piece is blocked.
 
-While a draft is being made, its badge says **Writing** or **Queued**. A stopped draft shows **Cancelled**. These three are not in the status filter.
+While a draft is being made, its badge says **Writing** or **Queued**. A stopped draft shows **Cancelled**. These three are not in the status filter. **Archived** is a filter of its own; see below.
 
 > **Note:** A status filter looks at your newest drafts only. If you have a lot of work, very old drafts may not appear under a filter. Use the search box to find them.
 
@@ -38,6 +38,17 @@ While a draft is being made, its badge says **Writing** or **Queued**. A stopped
 
 Deleting can't be undone. It needs the Editor role or an organization admin, and it also removes the draft's images and what Clara remembered from it. For website items from **Improve website visibility**, **Website actions** → **Delete** removes the website's reports, history and schedule.
 
+## Archive a draft
+
+Archive a draft you no longer need but don't want to delete. An archived draft is paused: it leaves My work, search and draft lists, agents and repurposing ignore it, and Clara doesn't learn from it. Nothing is sent, published or revised from it until you restore it.
+
+1. Open **Content actions** on a card or row and choose **Archive**.
+2. If the draft has posts in Calendar that haven't gone out, Clara says how many will be unscheduled. Click **Archive** to confirm.
+
+Posts that were already published, or that failed, stay in Calendar as they are. You can't archive a draft while a review is waiting on it, or while it is being published. Decide the review or wait, then try again. Videos and websites can't be archived.
+
+To find archived drafts, choose **Archived** in **Filter by status**. **Restore** (in **Content actions**, or on the draft's page) brings a draft back to My work. Restoring doesn't reschedule anything, so schedule it again in Calendar if you still want it posted. Archiving and restoring need the same access as editing the draft.
+
 ## Who can see what
 
 - Drafts of a product are visible to people with access to that product. You never see drafts of products you can't open. See [Product page and product access](/docs/context/product-page).
@@ -46,7 +57,7 @@ Deleting can't be undone. It needs the Editor role or an organization admin, and
 
 ## FAQ
 
-**Why can't I see a teammate's draft?** It may belong to a product you can't open, or it came from a private chat that isn't shared with you.
+**Why can't I see a teammate's draft?** It may belong to a product you can't open, or it came from a private chat that isn't shared with you. It may also be archived: check the **Archived** filter.
 
 ## Next steps
 - [The content page](/docs/create/content-page)
