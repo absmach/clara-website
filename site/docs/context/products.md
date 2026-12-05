@@ -9,7 +9,7 @@ A product is something you sell, such as Acme Analytics. Each product can have i
 
 **Where to find it:** sidebar → **Products**
 
-Each product is a card. **Custom voice** means it has its own brand guidelines. **Organization voice** means it uses the shared ones. You only see products you have access to. Organization admins see every product.
+Each product is a card with the product's logo, or your organization's logo if the product has none. **Custom voice** means it has its own brand guidelines. **Organization voice** means it uses the shared ones. You only see products you have access to. Organization admins see every product.
 
 ## Add a product
 
@@ -44,7 +44,7 @@ Each card's menu has **Edit**, **Share** and **Delete**.
 
 **Why don't I see any products?** You only see products you have been given access to. Ask an organization admin to add you.
 
-**Can I change a product's voice later?** Yes. Open the product and choose **Customize**. See [Product page and product access](/docs/context/product-page).
+**Can I change a product's voice or logo later?** Yes, on the product's **Brand** tab. See [Product page and product access](/docs/context/product-page).
 
 ## Next steps
 - [Product page and product access](/docs/context/product-page)
