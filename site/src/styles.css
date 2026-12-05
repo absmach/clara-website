@@ -974,30 +974,3 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
 
 /* Home: planner art on the left, so sections alternate */
 @media(min-width:801px){.planner-intro-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}.planner-intro-grid .planner-art{order:-1}}
-
-/* Home: planner art, inputs flow into a compact week */
-.plan-art{display:grid;grid-template-columns:minmax(0,220px) 60px minmax(0,1fr);align-items:center;padding:24px 0}
-.plan-inputs{display:flex;flex-direction:column;justify-content:space-between;height:340px}
-.plan-chip{display:flex;align-items:center;gap:11px;height:64px;padding:0 14px;background:#fffdf8;border:1px solid #e8dacb;border-radius:12px;box-shadow:0 5px 0 #efe6db70}
-.plan-chip:nth-child(1){transform:rotate(-2deg)}.plan-chip:nth-child(2){transform:rotate(1.5deg) translateX(10px)}.plan-chip:nth-child(3){transform:rotate(-1deg)}.plan-chip:nth-child(4){transform:rotate(2deg) translateX(8px)}
-.plan-chip-icon{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:10px;font-size:18px}
-.plan-chip-label{display:block;font-size:9px;letter-spacing:.12em;font-weight:650;text-transform:uppercase;color:#776d88;line-height:1.6}
-.plan-chip strong{display:block;font-size:13px;font-weight:600;line-height:1.3;color:var(--ink)}
-.tone-goal .plan-chip-icon{background:#ffe6d8;color:#b04a32}
-.tone-offer .plan-chip-icon{background:#fff0aa;color:#6a5825}
-.tone-signal .plan-chip-icon{background:#eee6ff;color:#4f3aa8}
-.tone-meeting .plan-chip-icon{background:#dde8fb;color:#2f4f86}
-.plan-lines{width:60px;height:340px;overflow:visible}
-.plan-lines path{fill:none;stroke:#b9a8dc;stroke-width:1.5;stroke-dasharray:3 4;vector-effect:non-scaling-stroke}
-.plan-week{background:#fffdfb;border:1px solid #ded6e7;border-radius:14px;box-shadow:0 16px 35px #4434590f;overflow:hidden;transform:rotate(1deg)}
-.plan-week-top{display:flex;justify-content:space-between;align-items:center;padding:14px 16px 12px}
-.plan-days{display:grid;grid-template-columns:repeat(5,1fr);border-block:1px solid #ece6ef;background:#faf7ff;text-align:center;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#80758f;padding:6px 0}
-.plan-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(3,44px);gap:8px 0;padding:12px 6px 14px;background:repeating-linear-gradient(to right,transparent 0,transparent calc(20% - 1px),#efebf3 calc(20% - 1px),#efebf3 20%)}
-.plan-job{display:flex;flex-direction:column;justify-content:center;margin-inline:4px;padding:6px 9px;border-radius:8px;font-size:12px;font-weight:600;line-height:1.25;min-width:0}
-.plan-job i{font-style:normal;font-size:7px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.job-writer{grid-column:1/4;grid-row:1;background:#eee6ff;border:1px solid #daccf2;color:#554078;transform:rotate(-1.5deg)}
-.job-social{grid-column:3/6;grid-row:2;background:#ffe6d8;border:1px solid #f0cdb9;color:#844c38;transform:rotate(1.5deg)}
-.job-post{grid-column:4/5;grid-row:3;background:#fff0aa;border:1px solid #e9d883;color:#6a5825}
-@media(max-width:1000px){.plan-art{grid-template-columns:minmax(0,190px) 44px minmax(0,1fr)}.plan-lines{width:44px}.plan-chip{padding:0 10px;gap:8px}.plan-chip strong{font-size:12px}}
-@media(max-width:520px){.plan-art{grid-template-columns:1fr;gap:16px}.plan-inputs{display:grid;grid-template-columns:1fr 1fr;height:auto;gap:10px}.plan-chip{height:auto;padding:10px;transform:none!important}.plan-chip-icon{flex-basis:28px;height:28px;font-size:15px}.plan-lines{display:none}.plan-week{transform:none}}
-.job-post{padding-inline:6px;text-align:center}.job-post i{overflow:visible}
