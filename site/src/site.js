@@ -177,7 +177,7 @@ const screenDetails = {
   },
   connections: {
     caption: 'Connect your company accounts once, from social networks and newsletters to ads and team tools.',
-    alt: 'Actual Clara Organization connections screen listing Google and publishing connectors such as Bluesky, Facebook Pages, Instagram, LinkedIn, Mailchimp, Threads, TikTok, X, and YouTube. Nothing is connected in this demo workspace.'
+    alt: 'Actual Clara Connections screen listing Google and publishing connectors such as Bluesky, Facebook Pages, Instagram, LinkedIn, Mailchimp, Threads, TikTok, X, and YouTube. Nothing is connected in this demo workspace.'
   }
 };
 // Each tour owns its playback, focus, image loading, and visible slide.

@@ -69,7 +69,7 @@ If someone invited you to a workspace, the first chat starts with the invitation
 
 **Can I skip the first-run chat?** Yes, except the company name, which Clara needs to create your workspace. Use **Skip** on a question or **Skip setup** to leave the chat.
 
-**Where do I change these answers later?** Company details are in **Settings**. If you are not an admin, **Settings** opens **Connectors** instead. Voice and audience are in **Brand & knowledge** → **Brand guidelines**. Websites and files are under **Sources**.
+**Where do I change these answers later?** Company details are in **Settings**. If you are not an admin, **Settings** opens **Connections** instead. Voice and audience are in **Brand & knowledge** → **Brand guidelines**. Websites and files are under **Sources**.
 
 ## Next steps
 - [Home and New chat](/docs/chat/new-chat)

@@ -53,7 +53,7 @@ Examples of how agents use events:
 - Community Manager's **Reply to comments** starts on **Someone comments**.
 - Briefing's **Brief a meeting** starts on **A meeting transcript is ready**.
 
-> **Note:** If no publishing channel is connected, **The calendar has a gap** can't start. The block says so and links to **Open Connectors**. A workflow doesn't react to its own posts: a **Content is published** trigger ignores posts that the same workflow planned. Events that arrive while an agent is paused are dropped, not saved for later.
+> **Note:** If no publishing channel is connected, **The calendar has a gap** can't start. The block says so and links to **Open Connections**. A workflow doesn't react to its own posts: a **Content is published** trigger ignores posts that the same workflow planned. Events that arrive while an agent is paused are dropped, not saved for later.
 
 Autonomy still applies after the run starts. A post can wait for approval, or be held by quiet hours. See [Choose your level of autonomy](/docs/automate/autonomy).
 

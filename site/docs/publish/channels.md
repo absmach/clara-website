@@ -57,7 +57,7 @@ Sometimes the channel does not say whether a post arrived. The card shows **Chec
 
 ### Blocked posts
 
-A **Blocked** card shows why, for example a disconnected account. Use **Check the account in Connectors** to fix it. In **Agenda** you can also **Choose a new time**, **Cancel** or **Dismiss**.
+A **Blocked** card shows why, for example a disconnected account. Use **Check the account in Connections** to fix it. In **Agenda** you can also **Choose a new time**, **Cancel** or **Dismiss**.
 
 <video src="/assets/docs/publish/blocked-new-time.mp4" poster="/assets/docs/publish/blocked-new-time.jpg" autoplay muted loop playsinline aria-label="Calendar, need attention chip: clicking Choose a new time on a Blocked X post, changing Time to 14:00 and clicking Save changes; the panel shows the new time, Dec 3 14:00"></video>
 

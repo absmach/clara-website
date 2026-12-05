@@ -5,17 +5,17 @@ order: 1
 ---
 # Connections overview
 
-Clara does the marketing work through the accounts and tools you connect: social channels, Google, your website, team chat and your email platform. Connecting gives Clara access. It never publishes or spends anything by itself. In the sidebar it is **Connections**, and the page is titled **Organization connections**. Your own personal profiles are on **My connections**; see [Social publishing accounts](/docs/connections/social).
+Clara does the marketing work through the accounts and tools you connect: social channels, Google, your website, team chat and your email platform. Connecting gives Clara access. It never publishes or spends anything by itself. In the sidebar it is **Connections**. Your own personal profiles are on **My connections**; see [Social publishing accounts](/docs/connections/social).
 
 **Where to find it:** sidebar → **Connections**
 
 **Needs attention** on a card means the tool turned down Clara's access (see below). A **Google** card at the top connects several Google services with one sign-in (see [Google](/docs/connections/google)).
 
-<video src="/assets/docs/connections/overview-search-and-tabs.mp4" poster="/assets/docs/connections/overview-search-and-tabs.jpg" autoplay muted loop playsinline aria-label="On the Connectors page, linkedin is typed into Find a connector, which narrows the cards to LinkedIn and LinkedIn Ads. The search is cleared, then the Connected tab shows Nothing is connected yet and the Publishing tab shows the publishing connectors."></video>
+<video src="/assets/docs/connections/overview-search-and-tabs.mp4" poster="/assets/docs/connections/overview-search-and-tabs.jpg" autoplay muted loop playsinline aria-label="On the Connections page, linkedin is typed into Find a connector, which narrows the cards to LinkedIn and LinkedIn Ads. The search is cleared, then the Connected tab shows Nothing is connected yet and the Publishing tab shows the publishing connectors."></video>
 
 ## Who can connect
 
-Everyone in your organization can see the Connectors page, unless an admin limits a connector to chosen people. Only organization admins can connect, reconnect, disconnect or verify a tool. A person with the **Manager** role on a connector can also change its tools and access.
+Everyone in your organization can see the Connections page, unless an admin limits a connector to chosen people. Only organization admins can connect, reconnect, disconnect or verify a tool. A person with the **Manager** role on a connector can also change its tools and access.
 
 LinkedIn and X work differently: admins connect company accounts, and Editors and Admins can connect their own profile. See [Social publishing accounts](/docs/connections/social).
 

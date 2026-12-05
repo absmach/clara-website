@@ -22,7 +22,7 @@ You need a draft first. Create one in [Plays](/docs/create/plays) or ask Clara i
 
 <video src="/assets/docs/publish/schedule-post.mp4" poster="/assets/docs/publish/schedule-post.jpg" autoplay muted loop playsinline aria-label="Calendar: clicking Schedule post, choosing a LinkedIn draft, choosing the company account under Publish as, picking tomorrow and 09:00, clicking Add to calendar, then Approve & schedule; the panel shows Scheduled"></video>
 
-> **Note:** You can plan a post before choosing an account, but it cannot be approved until you do. The panel lists what is missing, with a fix next to each (**Open Connectors**, **Choose an account**, **Open draft to review**). With no draft or no connected account, it links to **Create a draft in Plays** or **Connect an account**.
+> **Note:** You can plan a post before choosing an account, but it cannot be approved until you do. The panel lists what is missing, with a fix next to each (**Open Connections**, **Choose an account**, **Open draft to review**). With no draft or no connected account, it links to **Create a draft in Plays** or **Connect an account**.
 
 ### Write a short post in Calendar
 

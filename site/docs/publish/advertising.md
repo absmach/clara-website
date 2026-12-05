@@ -13,7 +13,7 @@ The page is always in the sidebar. It becomes useful once you connect an adverti
 
 ## Connect an advertising account and ask for a proposal
 
-1. Connect Meta Ads, Google Ads, LinkedIn Ads, X Ads or TikTok Ads in **Connectors**. See [Advertising accounts](/docs/connections/advertising).
+1. Connect Meta Ads, Google Ads, LinkedIn Ads, X Ads or TikTok Ads in **Connections**. See [Advertising accounts](/docs/connections/advertising).
 2. Click **Draft a proposal**.
 3. In the chat, ask Clara to draft a campaign. Give the product, the goal, the budget and when it should end. If you connected more than one ad account, say which one.
 

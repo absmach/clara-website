@@ -28,7 +28,7 @@ The source types:
 - **Website / Docs.** Enter the URL. **Web crawl depth** sets how far Clara follows links. **JavaScript rendering** controls whether Clara renders pages that need scripts to show their text. Automatic renders only pages that look incomplete.
 - **GitHub repo.** Enter owner/repo. An optional **Include pattern**, such as docs/, README.md, limits which files Clara reads.
 - **Upload document.** PDF, Word, Markdown, text or SVG, up to 20 MB.
-- **Notion page or database.** Paste the link. Connect Notion under Connectors, and share the page with Clara's integration in Notion first (••• → Connections). A page brings the pages and databases inside it. A database brings its rows.
+- **Notion page or database.** Paste the link. Connect Notion under **Connections** in Clara, and share the page with Clara's integration in Notion first (••• → Connections). A page brings the pages and databases inside it. A database brings its rows.
 
 Google Drive is added from the Google Drive connection page, not from this dialog. It adds the files you pick. Folders apply only to older broad-access connections, which the app confirms.
 

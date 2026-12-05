@@ -11,7 +11,7 @@ Comments collects what people say about your posts and your accounts. Clara sort
 
 > **Note:** **Comments** only appears in the sidebar when your organization already has a comment or mention, or has at least one connected, working LinkedIn or X account. After you connect one, the item can take about a minute to appear. Comments are read from LinkedIn and X only. If Clara cannot read comments from an account, a notice at the top says why. On Facebook, Instagram, Threads, Bluesky, Mastodon and YouTube, ask Clara in chat to read comments and draft replies, see [What Clara can do on each network](/docs/publish/networks).
 
-New comments on posts Clara publishes show up within about 15 minutes. With no LinkedIn or X account connected, a banner links to **Open Connectors**.
+New comments on posts Clara publishes show up within about 15 minutes. With no LinkedIn or X account connected, a banner links to **Open Connections**.
 
 ## Find the comments that need you
 
@@ -48,7 +48,7 @@ When there are enough comments, the **Insights** panel shows the week's themes w
 
 <video src="/assets/docs/publish/comments-promote.mp4" poster="/assets/docs/publish/comments-promote.jpg" autoplay muted loop playsinline aria-label="Comments, Insights panel: clicking Promote on a theme; the theme then shows Content idea"></video>
 
-> **Note:** Editors can sort and draft. Posting needs permission to use that account. Without it, **Approve and post** is greyed out. If the account is not connected, the button links to **Open Connectors**.
+> **Note:** Editors can sort and draft. Posting needs permission to use that account. Without it, **Approve and post** is greyed out. If the account is not connected, the button links to **Open Connections**.
 
 ## FAQ
 

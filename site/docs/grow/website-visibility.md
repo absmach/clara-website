@@ -32,7 +32,7 @@ The first check starts and takes a few minutes. See [Your website overview](/doc
 
 If the website is already set up, the dialog offers **Open it** instead. Existing websites are also listed under "Or open one you already check".
 
-> **Note:** Running the play needs the Editor role. Connecting Google or GitHub is for organization admins. If you aren't one, skip the step and ask an admin to connect it on the **Connectors** page.
+> **Note:** Running the play needs the Editor role. Connecting Google or GitHub is for organization admins. If you aren't one, skip the step and ask an admin to connect it on the **Connections** page.
 
 > **Note:** A website belongs to a product. People without access to that product can't see it. See [Product page and product access](/docs/context/product-page).
 

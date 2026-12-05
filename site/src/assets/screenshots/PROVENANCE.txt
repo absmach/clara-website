@@ -3,7 +3,7 @@ All eight captures refreshed on 5 December 2026 so the sidebar matches the curre
 (Advertising, My connections and Organization connections added). connections.png is new.
 
 Source: the running Clara Phoenix application at http://localhost:4000, from the
-adjacent app checkout at commit 8cbc1ac1.
+adjacent app checkout at commit 8cbc1ac1 plus the connections-name branch.
 
 Chrome driven by Playwright, light theme, device scale factor 1, 1440 x 1000 CSS pixels
 (workflows.png: 1920 x 1100). All captures use the existing fictional
@@ -16,18 +16,17 @@ plays.png: /fieldnotes-bloom-demo/plays. The current content-play catalog.
 linkedin.png: the real LinkedIn post play dialog, opened from the Plays page, with an
 illustrative Fieldnotes brief typed in. The play was not submitted.
 brand.png: /fieldnotes-bloom-demo/brand. Existing fictional brand guidelines.
-connections.png: /organizations/fieldnotes-bloom-demo/connections. The Organization
-connections catalog. Nothing is connected in the demo workspace.
+connections.png: /organizations/fieldnotes-bloom-demo/connections. The Connections
+catalog. Nothing is connected in the demo workspace.
 agents.png: /fieldnotes-bloom-demo/agents/library. The Agent library.
 workflows.png: the Workflows canvas of the existing inactive demo draft
 "Fieldnotes · Release to campaign", with its first Generate content step selected.
 autonomy.png: /organizations/fieldnotes-bloom-demo/settings/autonomy. The three
 presets, pause control and per-action settings, with the existing Co-pilot selection.
 
-One DOM substitution, in every capture: the sidebar item the app labels "Organization
-connections" is shown as "Connections", the name agreed on 5 December 2026 for the app
-(the full label did not fit the sidebar). The page title stays "Organization connections".
-Nothing else was changed in the page, and no image edits were used. Nothing
+Captured from the app's connections-name branch, which renames the shared connections
+page to "Connections" in the sidebar, page title and breadcrumb (the app's pull request
+for that rename). No DOM substitutions or image edits were used. Nothing
 was sent, submitted, saved, activated, run, generated, published or connected, and no
 workspace settings or brand content were changed. Credentials and browser state are not
 included in the website.

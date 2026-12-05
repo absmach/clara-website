@@ -44,7 +44,7 @@ Clara then shows that pull requests and comments come from the App's bot.
 
 The App stays installed until you disconnect GitHub. To go from an App back to signing in, disconnect GitHub first, then connect again. If GitHub shows "Suspended on GitHub", unsuspend the App there. Clara reconnects by itself.
 
-> **Note:** If GitHub can't tell which organization an install belongs to, Clara says so. Open the **GitHub** card in **Connectors** and click **Install** again under "Install it on your repositories".
+> **Note:** If GitHub can't tell which organization an install belongs to, Clara says so. Open the **GitHub** card in **Connections** and click **Install** again under "Install it on your repositories".
 
 ## FAQ
 

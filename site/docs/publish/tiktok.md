@@ -7,9 +7,9 @@ order: 6
 
 TikTok asks you to make the final choices yourself before a video is posted. Clara shows a review page with a preview, your caption and each choice TikTok needs. Nothing is sent until you agree on that page.
 
-**Where to find it:** Clara gives you a link in chat when you ask for a TikTok draft. You can also open the connected TikTok page in **Connectors** and click **Review TikTok posts**, or open *your organization's address* followed by /tiktok.
+**Where to find it:** Clara gives you a link in chat when you ask for a TikTok draft. You can also open the connected TikTok page in **Connections** and click **Review TikTok posts**, or open *your organization's address* followed by /tiktok.
 
-You need a connected TikTok account and a video that you approved in Clara. To connect the account, see **Connectors**.
+You need a connected TikTok account and a video that you approved in Clara. To connect the account, see **Connections**.
 
 > **Note:** TikTok limits who can use Clara's connection until TikTok has audited the app. Until then, direct posts stay private.
 
@@ -46,7 +46,7 @@ TikTok shows viewers the label **Promotional content** (your brand) or **Paid pa
 
 ## Send a video to your TikTok inbox from Calendar
 
-A TikTok item in Calendar sends the approved video to the account's TikTok inbox as a draft. Open TikTok to add the caption and post it. An administrator turns on **Upload to TikTok drafts** under TikTok in **Connectors** first. See [Publishing channels and failures](/docs/publish/channels).
+A TikTok item in Calendar sends the approved video to the account's TikTok inbox as a draft. Open TikTok to add the caption and post it. An administrator turns on **Upload to TikTok drafts** under TikTok in **Connections** first. See [Publishing channels and failures](/docs/publish/channels).
 
 ## FAQ
 

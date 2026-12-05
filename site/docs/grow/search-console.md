@@ -7,7 +7,7 @@ order: 6
 
 Google Search Console tells you how people find your site on Google. Connect it and every report shows clicks, times shown, click rate and average position. Reports work without it.
 
-**Where to find it:** the **Search Console** panel on your website's overview → **Connect** or **Settings**. Or open **Connectors** → **Google Search Console** and choose the website.
+**Where to find it:** the **Search Console** panel on your website's overview → **Connect** or **Settings**. Or open **Connections** → **Google Search Console** and choose the website.
 
 ## Connect Google
 
@@ -16,7 +16,7 @@ Google Search Console tells you how people find your site on Google. Connect it 
 
 If Google no longer accepts the connection, the badge reads **Needs reconnecting**. Click **Reconnect Google**.
 
-> **Note:** Connecting needs an organization admin. If your organization hasn't added its Google app yet, an admin adds the app's Client ID and Secret on the **Connectors** page under Google Search Console first.
+> **Note:** Connecting needs an organization admin. If your organization hasn't added its Google app yet, an admin adds the app's Client ID and Secret on the **Connections** page under Google Search Console first.
 
 ## Choose the property
 

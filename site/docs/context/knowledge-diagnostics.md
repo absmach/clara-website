@@ -38,7 +38,7 @@ For many stuck items at once, click **Repair stuck work** at the top of the page
 
 **When should I rebuild the graph?** When the graph column shows a failure for a source.
 
-**Why does a source say it needs a fresh connection?** The access Clara had to the source expired or was removed. Reconnect it from **Connectors** or edit the source, then resync.
+**Why does a source say it needs a fresh connection?** The access Clara had to the source expired or was removed. Reconnect it from **Connections** or edit the source, then resync.
 
 ## Next steps
 - [Knowledge sources](/docs/context/knowledge-sources)

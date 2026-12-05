@@ -39,7 +39,7 @@ Renaming the organization doesn't change its identifier. For brand voice, use th
 
 Other **Settings** pages are **People & access**, **Autonomy** and **MCP & developer access**. See [People and roles](/docs/account/people), [Autonomy](/docs/automate/autonomy) and [Developer access](/docs/account/developer-access).
 
-> **Note:** Only organization admins can edit settings. For everyone else, **Settings** opens **Connectors** (personal connections and workspace preferences).
+> **Note:** Only organization admins can edit settings. For everyone else, **Settings** opens **Connections** (personal connections and workspace preferences).
 
 ## FAQ
 
