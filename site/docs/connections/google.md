@@ -41,7 +41,7 @@ Clara reads your advertising costs and can prepare campaigns. Spending always ne
 1. Connect Google with **Google Ads** ticked and open the **Google Ads** card.
 2. Click **Find accessible Ads accounts**. For a manager account, click **Browse customers**, then **Use this customer** on the account Clara should use.
 
-Selecting an account only reads its details. It doesn't create or start a campaign.
+Selecting an account only reads its details. It doesn't create or start a campaign. For what a Google Ads campaign from Clara can contain, see [Advertising](/docs/publish/advertising#what-each-platform-can-run).
 
 ## Gmail
 
