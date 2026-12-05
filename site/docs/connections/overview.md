@@ -30,7 +30,7 @@ Open the tool's card, click **Connect** and follow the steps for that tool in th
 - **Details** show how it is connected, how many of its tools are enabled, and when it last worked or failed, with the reason.
 - **Tools** are the actions Clara may use through this connection. Switch each to **Enabled** or **Disabled**, then click **Save tools**. Turn off the ones you don't want Clara to use.
 - **Who can use this connector?** Admins always keep access. Choose **All members** or **Only people granted below**, then grant a person **Viewer** (see and use) or **Manager** (also change tools and access).
-- **More options** has **Verify connection**, **Disconnect** and, for some tools, **Connection settings**.
+- **More options** has **Verify connection**, **Disconnect** and, for some tools, **Connection settings**. A custom connector also has **Delete connector** (see [Add your own tool](#add-your-own-tool)).
 
 <video src="/assets/docs/connections/tool-page-tools-and-access.mp4" poster="/assets/docs/connections/tool-page-tools-and-access.jpg" autoplay muted loop playsinline aria-label="On a custom connector's page, the first tool in the Tools list is switched from Enabled to Disabled and Save tools is clicked. The page then scrolls to Who can use this connector? and Who can use this connector by default? is changed from All members to Only people granted below."></video>
 
@@ -60,6 +60,8 @@ For developers: on **All connectors** and **Team & tools**, an admin can click *
 3. For MCP, give a **Name**, **Description** and the **MCP server URL**, choose the **Authentication** it needs and click **Discover tools**.
 
 Clara reads the tools from the spec or server. You then choose which ones Clara may use, as above.
+
+To remove a custom connector you no longer need, an admin opens it and clicks **More options**, then **Delete connector**. The confirmation lists the agents and workflows that use its tools. They aren't deleted, but their steps that use this connector fail until you choose another tool. Deleting removes the connector, its saved key and its tools for everyone, and can't be undone. To stop using a tool for a while instead, **Disconnect** it.
 
 ## What you can connect
 
@@ -92,6 +94,7 @@ Clara reads the tools from the spec or server. You then choose which ones Clara 
 | WordPress (self-hosted) | Reads and creates posts on your own WordPress site | Site address and application password |
 | Strapi (CMS) | Reads and publishes CMS content | Paste an API token |
 | Google Calendar | Shows key dates, adds reminders after approval | Through Google |
+| Google Meet | Reads transcripts of meetings you allow, after they end, for the Briefing agent | Your own Workspace account, from the Briefing agent |
 | Slack | Answers in channels you pick, posts from workflows | Sign in with Slack |
 | Discord | Answers in channels you pick, posts from workflows | Paste a bot token |
 | Telegram | Answers in groups you add, posts from workflows | Paste a bot token |
