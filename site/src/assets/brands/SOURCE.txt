@@ -1,0 +1,20 @@
+Brand marks used to identify integrations. Trademarks remain the property of their owners.
+
+Full-colour marks, from SVG Logos (gilbarbara/logos, CC0 1.0), fetched through the Iconify API
+https://github.com/gilbarbara/logos  (licence: https://raw.githubusercontent.com/gilbarbara/logos/master/LICENSE.txt)
+  bluesky, discord, facebook, gmail, google, googleads, googleanalytics, googlecalendar,
+  googledrive, googlesearchconsole, jira, linkedin, metaads, microsoftteams, pinterest, slack,
+  telegram, youtube.
+  mailchimp: the Freddie silhouette from SVG Logos, drawn dark on a #FFE01B disc.
+
+One-colour marks, from Simple Icons 14.15.0 (CC0 1.0), filled with the brand colour from simpleicons.org
+https://github.com/simple-icons/simple-icons/tree/14.15.0
+  googlegemini 8E75B2, mastodon 6364FF, strapi 4945FF, stripe 635BFF (stripe.svg: Simple Icons 16.39.0 via Iconify),
+  claude D97757, hubspot FF7A59, perplexity 1FB8CD, reddit FF4500, salesforce 00A1E0, whatsapp 25D366,
+  listmonk 0055D4 (listmonk.svg is from a later Simple Icons release, not in 14.15.0).
+  instagram: the Simple Icons glyph with Instagram's gradient (#FEDA75, #FA7E1E, #D62976, #962FBF, #4F5BD5).
+
+Black or white marks, from Simple Icons 14.15.0 (CC0 1.0), with no fill so they follow the text colour
+and stay visible in light and dark themes: anthropic, github, notion, openai, threads, tiktok,
+wordpress, x.
+
