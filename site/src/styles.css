@@ -1001,3 +1001,8 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
 @media(max-width:1000px){.plan-art{grid-template-columns:minmax(0,190px) 44px minmax(0,1fr)}.plan-lines{width:44px}.plan-chip{padding:0 10px;gap:8px}.plan-chip strong{font-size:12px}}
 @media(max-width:520px){.plan-art{grid-template-columns:1fr;gap:16px}.plan-inputs{display:grid;grid-template-columns:1fr 1fr;height:auto;gap:10px}.plan-chip{height:auto;padding:10px;transform:none!important}.plan-chip-icon{flex-basis:28px;height:28px;font-size:15px}.plan-lines{display:none}.plan-week{transform:none}}
 .job-post{padding-inline:6px;text-align:center}.job-post i{overflow:visible}
+
+/* Home hero: calmer art. One ring and one burst; the cards carry the picture. */
+.hero-art .orbit-two,.hero-art .joy-ribbon,.hero-art .joy-dot,.hero-art .joy-burst-yellow{display:none}
+.hero-art .story-card{rotate:2deg}
+.hero-art .social-card{rotate:-2deg}
