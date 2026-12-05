@@ -50,7 +50,7 @@ A job you paused on its own stays paused when you activate the agent, and Clara 
 - **Learning**: what the agent has learned.
 - **Settings**: the autonomy summary and the **Danger zone**.
 
-Agents whose jobs start on comments or meeting transcripts (Community Manager, Briefing and copies that keep those jobs) also have a **Comments** or **Meetings** tab.
+Agents whose jobs start on comments or meeting transcripts (Community Manager, Briefing and copies that keep those jobs) also have a **Comments** or **Meetings** tab. Briefing connects Google Meet on its **Meetings** tab; see [Google Meet](/docs/connections/google#google-meet).
 
 ## Run a job once and open the draft
 
