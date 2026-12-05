@@ -1,6 +1,6 @@
 ---
 title: Slack and chat apps
-description: Connect Slack, Discord, Telegram or Microsoft Teams so your team can ask Clara from chat and workflows can post to a channel.
+description: Connect Slack, Discord, Telegram or Microsoft Teams so your team can ask Clara from chat, approve drafts there and let workflows post to a channel.
 order: 6
 ---
 # Slack and chat apps
@@ -9,7 +9,7 @@ Connect a chat app so your team can ask Clara for marketing help where they alre
 
 **Where to find it:** sidebar → **Connectors** → **Team & tools**, then **Slack**, **Discord**, **Telegram** or **Microsoft Teams**
 
-Only organization admins can connect a chat app and choose its channels. Clara doesn't send approval requests to chat by itself. To post a message, add a Slack, Discord, Telegram or Teams step to a workflow.
+Only organization admins can connect a chat app and choose its channels. In Slack, Teams and Discord, an admin can also pick a channel where drafts waiting for review are posted with **Approve** and **Reject** buttons (see [Approve from chat](#approve-from-chat)). To post any other message, add a Slack, Discord, Telegram or Teams step to a workflow.
 
 Each channel or group has a **Product context**: **Organization only**, or one of your products. Clara answers there using that product's knowledge.
 
@@ -75,13 +75,62 @@ Teams needs a bot made in Microsoft's Azure portal, so setup has more steps.
 
 Members ask Clara by mentioning her.
 
+## Approve from chat
+
+Slack, Microsoft Teams and Discord can show what waits for review, so your team can decide without opening Clara. Telegram can't.
+
+**Where to find it:** the chat app's page → **Approvals in Slack**, **Approvals in Teams** or **Approvals in Discord**. It appears once Clara is set up in at least one channel: in Slack after you turn on listening, in Teams after `@Clara here`, in Discord after you add a channel.
+
+1. Under **Default channel**, choose where review requests go. **No approval posts** turns them off for that app.
+2. To send a product's drafts somewhere else, pick a channel next to that product. **Use the default** keeps the default channel.
+3. Click **Save approval channels**.
+
+You can set this up in more than one app. Each posts its own message, and a decision made in one updates the others.
+
+### What Clara posts
+
+- Drafts waiting at a workflow's review step.
+- Calendar posts waiting for approval. A draft planned for several channels gets one message.
+
+A draft about a product, or from a private chat, is posted as a link only, because the channel's members may not all be allowed to read it. Open it in Clara to read it, then decide in the channel or in Clara. Posts to someone's personal account, and Calendar posts from a private chat, are never posted to a channel: approve those in Clara. Posts that autonomy lets Clara schedule on its own don't wait for anyone, so they aren't posted either.
+
+### Who can decide
+
+A button works only for a Clara member with the same rights as in Clara:
+
+- **Calendar posts:** **Approve** needs the right to approve the post in Clara, which for a company account means an organization admin. **Reject** needs the right to cancel it, which Editors have.
+- **A workflow's review step:** both buttons need someone who can manage that workflow and can see the draft's product.
+
+Clara has to know who clicked. In Slack and Teams it matches the email on your chat account to your Clara account. In Discord, link your account first (see [Link your Discord account](#link-your-discord-account)). Anyone else is told they aren't allowed and is sent to Clara.
+
+### What happens after you decide
+
+- The message shows who decided and when, and the buttons go away. **Open in Clara** stays.
+- **Approve** on a Calendar post schedules it for its time, exactly as **Approve** in Calendar does. It never posts early.
+- **Reject** on a Calendar post takes it off the plan. On a workflow's review step it leaves that draft out, and the run goes on. Chat has no field for a reason or a change request, so to ask for changes, use the draft in Clara (see [Ask for changes](/docs/publish/review-and-approvals#ask-for-changes)).
+- If someone decides in Clara first, the message updates too. A post that was cancelled or paused in Clara reads "No longer waiting for review."
+
+Some clicks don't go through:
+
+- If the draft changed after the message was posted, the click is refused and the message is refreshed. Check the new version and click again.
+- If the draft has claims Clara could not confirm, acknowledge them in Clara first (see [Check the claims](/docs/publish/review-and-approvals#check-the-claims)).
+- If only some of a draft's channels could be approved, for example because one has no account chosen, Clara tells you which and why. The buttons stay until every channel is decided.
+
+<!-- CLIP: connections/slack-approvals — On the Slack page, choose a Default channel under Approvals in Slack and click Save approval channels; then in Slack, click Approve on a draft and the message shows who approved it -->
+
 ## FAQ
 
 **Why does Clara not answer in my channel?** Clara answers only in channels you added on the tool's page, and in Slack and Discord only where the bot was invited or added. In Slack, check that listening is on and the events are subscribed. In Discord, check **Message Content Intent**.
 
 **Do I need to link my account?** In Discord and Telegram, yes, once. In Slack and Teams, Clara matches people by the email on their account.
 
+**Why aren't drafts posted to the approvals channel?** Check that a **Default channel** or a product's channel is saved under **Approvals in …**, and that Clara is still in that channel. Posts to personal accounts, posts from a private chat and posts that autonomy approves aren't posted.
+
+**Why does Approve say I'm not allowed?** You need the same right as in Clara, and Clara must recognise you: use the same email in Slack or Teams as in Clara, or link your Discord account.
+
 ## Next steps
 - [Connections overview](/docs/connections/overview)
+- [Review and approvals](/docs/publish/review-and-approvals)
+- [Notifications](/docs/chat/notifications)
 - [Choose your level of autonomy](/docs/automate/autonomy)
 - [Agents](/docs/automate/agents)

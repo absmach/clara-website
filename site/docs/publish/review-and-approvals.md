@@ -26,6 +26,7 @@ Approving does not always publish. Each place below says what it triggers.
 | **Workflows** → a workflow's **Draft reviews** | **Approve draft** lets the run continue with that draft. See "Ask for changes" below. |
 | A draft in **My work** | **Approve** (or **Acknowledge and approve** when claims need a look) is for drafts Calendar cannot publish, such as an article. It only records that your team approved it. Sending an article to a connected site or to Notion needs this first. |
 | **Calendar** | **Approve & schedule** lets Clara post at the scheduled time (**Approve** for planned work from an agent). **Approve & publish now**, in the **Publish now** panel, posts straight away. |
+| **Slack**, **Teams** or **Discord** | **Approve** on a review request in your team's approvals channel does the same as approving the workflow draft or Calendar post in Clara. See [Decide from chat](#decide-from-chat). |
 | **Video studio** | **Approve** (**Approve & download** in the chat result) lets you download the video or attach it to a post. |
 | **Carousel** editor | **Approve current revision** marks the slides ready. You then schedule the carousel in Calendar or download it. |
 | **Comments** | **Approve and post** posts the reply to LinkedIn or X. |
@@ -60,6 +61,10 @@ Click the **need approval** chip to list only items waiting for approval. Click 
 
 <video src="/assets/docs/publish/calendar-approve.mp4" poster="/assets/docs/publish/calendar-approve.jpg" autoplay muted loop playsinline aria-label="Calendar week view: opening a Needs approval card for Tuesday and clicking Approve & schedule; the panel shows Scheduled and Ready for its scheduled time, and the card turns Scheduled"></video>
 
+## Decide from chat
+
+If an admin picked an approvals channel in Slack, Teams or Discord, drafts waiting at a workflow's review step and Calendar posts waiting for approval are also posted there with **Approve** and **Reject**. The buttons follow the same rules as in Clara: the same people can decide, the approval is for the version the message shows, and approving a Calendar post schedules it for its time. A decision in either place updates both. To ask for changes or acknowledge claims, open the draft in Clara. Setup and limits are in [Approve from chat](/docs/connections/chat-apps#approve-from-chat).
+
 ## Check the claims
 
 Clara checks the factual claims in a draft against your knowledge. Claims it cannot confirm are marked **Unconfirmed** or **Not supported**. Posting is held until you open the draft, check each claim yourself and click **Acknowledge** (**Acknowledge and approve** in Calendar). You can add a note.
@@ -81,6 +86,8 @@ Clara checks the factual claims in a draft against your knowledge. Claims it can
 
 **Can Clara post without asking?** Only if an administrator allows it under **Settings** → **Autonomy**. Even then you can keep **Needs approval** on any action, channel or product.
 
+**Why wasn't my post sent to the approvals channel?** Posts to personal accounts and posts from a private chat are approved in Clara only. Posts that autonomy approves don't wait for anyone.
+
 **Why is Approve greyed out or missing?** You may not be an organization admin, or the post is to someone else's personal account. Or the post has a problem to fix first, such as no account chosen. The panel lists the problem and its fix.
 
 ## Next steps
@@ -88,3 +95,4 @@ Clara checks the factual claims in a draft against your knowledge. Claims it can
 - [Schedule, move and publish a post](/docs/publish/schedule-a-post)
 - [Choose your level of autonomy](/docs/automate/autonomy)
 - [Notifications](/docs/chat/notifications)
+- [Slack and chat apps](/docs/connections/chat-apps)
