@@ -7,7 +7,7 @@ order: 5
 
 Connect Notion when your team keeps notes and plans there, or when you want approved articles to land in a Notion database. Connect WordPress or Strapi when articles should go to your website as drafts or posts.
 
-**Where to find it:** sidebar → **Connectors** → **Content**
+**Where to find it:** sidebar → **Organization connections** → **Content**
 
 Only organization admins can connect these. Sending an article still follows your approval and autonomy settings. See [Choose your level of autonomy](/docs/automate/autonomy).
 

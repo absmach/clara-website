@@ -5,9 +5,9 @@ order: 1
 ---
 # Connections overview
 
-Clara does the marketing work through the accounts and tools you connect: social channels, Google, your website, team chat and your email platform. Connecting gives Clara access. It never publishes or spends anything by itself. In Clara this page is called **Connectors**.
+Clara does the marketing work through the accounts and tools you connect: social channels, Google, your website, team chat and your email platform. Connecting gives Clara access. It never publishes or spends anything by itself. In the sidebar it is **Organization connections** and the page itself is called **Connectors**. Your own personal profiles are on **My connections**; see [Social publishing accounts](/docs/connections/social).
 
-**Where to find it:** sidebar → **Connectors**
+**Where to find it:** sidebar → **Organization connections**
 
 **Needs attention** on a card means the tool turned down Clara's access (see below). A **Google** card at the top connects several Google services with one sign-in (see [Google](/docs/connections/google)).
 
@@ -81,10 +81,10 @@ To remove a custom connector you no longer need, an admin opens it and clicks **
 | Mailchimp | Hands newsletters over as draft or scheduled campaigns | Sign in with Mailchimp |
 | listmonk | Hands newsletters over as draft or scheduled campaigns | Paste an API token |
 | Google Ads | Reads costs, prepares campaigns for approval | Through Google |
-| Meta Ads | Prepares paused campaigns for approval | Paste a token |
-| LinkedIn Ads | Prepares paused campaigns for approval | Paste a token |
-| TikTok Ads | Prepares disabled campaigns for approval | Paste a token |
-| X Ads | Prepares paused campaigns for approval | Sign in with X Ads |
+| [Meta Ads](/docs/connections/advertising) | Prepares paused campaigns for approval | Paste a token |
+| [LinkedIn Ads](/docs/connections/advertising) | Prepares paused campaigns for approval | Paste a token |
+| [TikTok Ads](/docs/connections/advertising) | Prepares disabled campaigns for approval | Paste a token |
+| [X Ads](/docs/connections/advertising) | Prepares paused campaigns for approval | Sign in with X Ads |
 | Google Search Console | Reads search performance | Through Google |
 | Google Analytics 4 | Reads visits and signup events | Through Google |
 | Stripe business reporting | Reads payments | Paste a restricted key |
@@ -110,6 +110,8 @@ To remove a custom connector you no longer need, an admin opens it and clicks **
 
 ## Next steps
 - [Social publishing accounts](/docs/connections/social)
+- [What Clara can do on each network](/docs/publish/networks)
+- [Advertising accounts](/docs/connections/advertising)
 - [Google](/docs/connections/google)
 - [Slack and chat apps](/docs/connections/chat-apps)
 - [Choose your level of autonomy](/docs/automate/autonomy)

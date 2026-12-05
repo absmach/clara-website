@@ -7,7 +7,7 @@ order: 7
 
 Clara writes your newsletter issues. Your email platform sends them. Connect Mailchimp or listmonk, and Clara can hand an issue over as a draft campaign, schedule it, or send you a test. Your lists, templates and unsubscribes stay in the email platform.
 
-**Where to find it:** sidebar → **Connectors** → **Publishing** → **Mailchimp** or **listmonk**
+**Where to find it:** sidebar → **Organization connections** → **Publishing** → **Mailchimp** or **listmonk**
 
 Only organization admins can connect an email platform. Handing over an issue needs the Editor role. Gmail is a different tool, for one-to-one outreach drafts. See [Google](/docs/connections/google).
 

@@ -31,7 +31,7 @@ Find the message you see, or the thing that did not happen, and follow the fix. 
 
 ## Connections that stopped working
 
-Connected accounts live under **Connectors** in the sidebar.
+Your organization's accounts live under **Organization connections** in the sidebar, and your own personal profiles under **My connections**.
 
 **A social account shows the badge "Needs reconnecting".** The account's access expired or was removed. Open the connector, find the account row and click **Reconnect**. Sign in again and approve.
 
@@ -53,7 +53,7 @@ Open **Calendar** and look at the card. A status of **Failed** or **Blocked** ha
 
 **"Reconnect this account before trying again."** The account's access ended. Reconnect it, as above.
 
-**"The profile owner has paused publishing. Ask them to authorize it in Connectors."** The owner of that personal profile opens it in **Connectors** and clicks **Authorize publishing**. Saving a profile does not turn publishing on.
+**"The profile owner has paused publishing. Ask them to authorize it in Connectors."** The owner of that personal profile opens it in **My connections** and clicks **Authorize publishing**. Saving a profile does not turn publishing on.
 
 **The item says "Needs approval".** A person has to approve it first. See [Review and share your work](/docs/publish/review-and-approvals).
 

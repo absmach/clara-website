@@ -7,7 +7,7 @@ order: 3
 
 One Google sign-in connects every Google service Clara can use. Google Meet is the exception: each person connects it from the Briefing agent (see [Google Meet](#google-meet) below). You tick the services you want. Each service asks Google only for its own permissions, and nothing is ticked by default. Connecting never changes anything in Google by itself. Clara sends email only when a person approves a media pitch.
 
-**Where to find it:** sidebar → **Connectors** → **Google** card (at the top of **All connectors**)
+**Where to find it:** sidebar → **Organization connections** → **Google** card (at the top of **All connectors**)
 
 Only organization admins can connect Google. Others can see what is connected unless an admin limited the connector to chosen people.
 

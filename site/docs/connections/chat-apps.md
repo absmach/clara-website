@@ -7,7 +7,7 @@ order: 6
 
 Connect a chat app so your team can ask Clara for marketing help where they already talk, and so workflows can post to a channel or group. Clara answers only in the channels or groups you pick.
 
-**Where to find it:** sidebar → **Connectors** → **Team & tools**, then **Slack**, **Discord**, **Telegram** or **Microsoft Teams**
+**Where to find it:** sidebar → **Organization connections** → **Team & tools**, then **Slack**, **Discord**, **Telegram** or **Microsoft Teams**
 
 Only organization admins can connect a chat app and choose its channels. In Slack, Teams and Discord, an admin can also pick a channel where drafts waiting for review are posted with **Approve** and **Reject** buttons (see [Approve from chat](#approve-from-chat)). To post any other message, add a Slack, Discord, Telegram or Teams step to a workflow.
 

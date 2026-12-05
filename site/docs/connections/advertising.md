@@ -7,7 +7,7 @@ order: 8
 
 Connect an advertising account so Clara can prepare campaigns in it. Connecting never spends anything: Clara prepares every campaign paused, and an organization admin approves the spend separately in **Advertising**. See [Advertising](/docs/publish/advertising) for that part.
 
-**Where to find it:** sidebar → **Connectors**, then **Meta Ads**, **LinkedIn Ads**, **TikTok Ads**, **X Ads** or **Google Ads**
+**Where to find it:** sidebar → **Organization connections**, then **Meta Ads**, **LinkedIn Ads**, **TikTok Ads**, **X Ads** or **Google Ads**
 
 Only organization admins can connect an advertising account.
 
