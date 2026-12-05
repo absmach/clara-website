@@ -396,6 +396,7 @@ h1>em,h2>em{display:block;margin-top:.06em;letter-spacing:-.04em}
 .levels li{padding:24px 22px;border:1px solid #e5dfeb;border-radius:16px;background:#fff}
 .levels li::before{content:'';display:block;height:6px;border-radius:6px;background:linear-gradient(90deg,var(--accent) var(--fill),#ece7f8 var(--fill));margin-bottom:22px}
 .levels li:nth-child(1){--fill:33%}.levels li:nth-child(2){--fill:66%}.levels li:nth-child(3){--fill:100%}
+.levels.channels li::before{display:none}
 .step-art .levels{grid-template-columns:1fr;margin:0;max-width:460px}
 .step-art .levels li{display:grid;grid-template-columns:1fr;padding:26px 26px 24px}
 .levels h3{font-size:21px;font-weight:550;margin-bottom:8px}
