@@ -7,7 +7,7 @@ order: 4
 
 Connect GitHub when you want Clara to read your product's repositories as knowledge, or to open draft pull requests for website fixes you approved. Clara never merges them: your team reviews them in GitHub.
 
-**Where to find it:** sidebar → **Organization connections** → **Team & tools** → **GitHub**
+**Where to find it:** sidebar → **Connections** → **Team & tools** → **GitHub**
 
 Only organization admins can connect GitHub. There are two ways:
 

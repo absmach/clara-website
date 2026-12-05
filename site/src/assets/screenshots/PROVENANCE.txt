@@ -24,7 +24,10 @@ workflows.png: the Workflows canvas of the existing inactive demo draft
 autonomy.png: /organizations/fieldnotes-bloom-demo/settings/autonomy. The three
 presets, pause control and per-action settings, with the existing Co-pilot selection.
 
-Screenshots were taken directly. No DOM substitutions or image edits were used. Nothing
+One DOM substitution, in every capture: the sidebar item the app labels "Organization
+connections" is shown as "Connections", the name agreed on 5 December 2026 for the app
+(the full label did not fit the sidebar). The page title stays "Organization connections".
+Nothing else was changed in the page, and no image edits were used. Nothing
 was sent, submitted, saved, activated, run, generated, published or connected, and no
 workspace settings or brand content were changed. Credentials and browser state are not
 included in the website.

@@ -7,7 +7,7 @@ order: 5
 
 Each social network takes different kinds of posts and gives Clara different information back. This page shows what works where, so you know what to ask for before you plan a post. Every post and every reply still needs approval, unless your autonomy settings say otherwise.
 
-**Where to find it:** connect the networks under **Organization connections** or **My connections**, then publish from **Calendar** and ask about results in chat
+**Where to find it:** connect the networks under **Connections** or **My connections**, then publish from **Calendar** and ask about results in chat
 
 ## At a glance
 

@@ -31,7 +31,7 @@ Find the message you see, or the thing that did not happen, and follow the fix. 
 
 ## Connections that stopped working
 
-Your organization's accounts live under **Organization connections** in the sidebar, and your own personal profiles under **My connections**.
+Your organization's accounts live under **Connections** in the sidebar, and your own personal profiles under **My connections**.
 
 **A social account shows the badge "Needs reconnecting".** The account's access expired or was removed. Open the connector, find the account row and click **Reconnect**. Sign in again and approve.
 

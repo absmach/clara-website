@@ -5,9 +5,9 @@ order: 1
 ---
 # Connections overview
 
-Clara does the marketing work through the accounts and tools you connect: social channels, Google, your website, team chat and your email platform. Connecting gives Clara access. It never publishes or spends anything by itself. In the sidebar it is **Organization connections** and the page itself is called **Connectors**. Your own personal profiles are on **My connections**; see [Social publishing accounts](/docs/connections/social).
+Clara does the marketing work through the accounts and tools you connect: social channels, Google, your website, team chat and your email platform. Connecting gives Clara access. It never publishes or spends anything by itself. In the sidebar it is **Connections**, and the page is titled **Organization connections**. Your own personal profiles are on **My connections**; see [Social publishing accounts](/docs/connections/social).
 
-**Where to find it:** sidebar → **Organization connections**
+**Where to find it:** sidebar → **Connections**
 
 **Needs attention** on a card means the tool turned down Clara's access (see below). A **Google** card at the top connects several Google services with one sign-in (see [Google](/docs/connections/google)).
 

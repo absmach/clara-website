@@ -7,13 +7,13 @@ order: 2
 
 Clara publishes your approved posts to the social channels you connect. You connect each channel once. Connecting never publishes anything, and each post still needs approval.
 
-**Where to find it:** sidebar → **Organization connections** → **Publishing** for company accounts, and sidebar → **My connections** for your own profiles
+**Where to find it:** sidebar → **Connections** → **Publishing** for company accounts, and sidebar → **My connections** for your own profiles
 
 The channels are LinkedIn, X, Facebook Pages, Instagram professional accounts, Threads, TikTok, YouTube, Pinterest, Bluesky and Mastodon. YouTube connects through Google, see [Google](/docs/connections/google). What Clara can post and read on each one is in [What Clara can do on each network](/docs/publish/networks).
 
 ## Company accounts and personal profiles
 
-- **Company accounts** belong to the organization and post as your brand. Only organization admins connect them, under **Organization connections**.
+- **Company accounts** belong to the organization and post as your brand. Only organization admins connect them, under **Connections**.
 - **Personal profiles** belong to one person, such as your own LinkedIn. You connect yours under **My connections**. Only you control it, and admins don't get access to it.
 - **Shared with me**, on **My connections**, lists teammates' profiles whose owners let you draft posts for them.
 
@@ -68,7 +68,7 @@ For LinkedIn you can optionally add a separate app for personal profiles under *
 
 ### Connect a company page (admin)
 
-1. Open the LinkedIn card under **Organization connections**, click **Connect**, then **Connect company page**, and sign in on LinkedIn.
+1. Open the LinkedIn card under **Connections**, click **Connect**, then **Connect company page**, and sign in on LinkedIn.
 2. Back in Clara, under **Company page**, choose your page and click **Connect selected page**.
 
 X works the same way: click **Connect organization account**, without the page step.

@@ -7,11 +7,11 @@ order: 5
 
 Clara can post to several channels. Every post is approved first. If something goes wrong, the calendar item says what happened and what you can do.
 
-**Where to find it:** sidebar → **Calendar**, and **Organization connections** or **My connections** to connect accounts
+**Where to find it:** sidebar → **Calendar**, and **Connections** or **My connections** to connect accounts
 
 ## Channels you can post to
 
-Calendar can publish to **LinkedIn**, **X**, **Facebook Page**, **Threads**, **Bluesky**, **Mastodon**, **Instagram**, **YouTube**, **TikTok** and **Pinterest**. Admins connect company accounts under **Organization connections**, and each person connects their own profile under **My connections**. **Publish as** marks each account as **Company account** or **Personal profile**. What each network accepts, and what you can ask about afterwards, is in [What Clara can do on each network](/docs/publish/networks).
+Calendar can publish to **LinkedIn**, **X**, **Facebook Page**, **Threads**, **Bluesky**, **Mastodon**, **Instagram**, **YouTube**, **TikTok** and **Pinterest**. Admins connect company accounts under **Connections**, and each person connects their own profile under **My connections**. **Publish as** marks each account as **Company account** or **Personal profile**. What each network accepts, and what you can ask about afterwards, is in [What Clara can do on each network](/docs/publish/networks).
 
 Channel differences:
 
@@ -36,7 +36,7 @@ If a post is removed from a channel later, Clara shows "Removed from" and the ch
 
 A failed card shows **Failed** and the reason. On the draft in **My work**, the heading says "This post did not go out".
 
-1. Fix what the reason says. For example, reconnect the account under **Organization connections**, or **My connections** for a personal profile.
+1. Fix what the reason says. For example, reconnect the account under **Connections**, or **My connections** for a personal profile.
 2. Click **Retry**. It is there when the approved version has not changed.
 3. If the draft changed since it was approved, review it and approve again.
 4. To post at another time or from another account, open **Reschedule or change account** and click **Reschedule & request approval**.
