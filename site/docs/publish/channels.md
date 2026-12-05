@@ -7,11 +7,11 @@ order: 5
 
 Clara can post to several channels. Every post is approved first. If something goes wrong, the calendar item says what happened and what you can do.
 
-**Where to find it:** sidebar → **Calendar**, and **Connectors** to connect accounts
+**Where to find it:** sidebar → **Calendar**, and **Organization connections** or **My connections** to connect accounts
 
 ## Channels you can post to
 
-Calendar can publish to **LinkedIn**, **X**, **Facebook Page**, **Threads**, **Bluesky**, **Mastodon**, **Instagram**, **YouTube** and **TikTok**. An Editor or organization admin connects the accounts in **Connectors**. **Publish as** lists them as **Company accounts** and **My accounts**.
+Calendar can publish to **LinkedIn**, **X**, **Facebook Page**, **Threads**, **Bluesky**, **Mastodon**, **Instagram**, **YouTube**, **TikTok** and **Pinterest**. Admins connect company accounts under **Organization connections**, and each person connects their own profile under **My connections**. **Publish as** marks each account as **Company account** or **Personal profile**. What each network accepts, and what you can ask about afterwards, is in [What Clara can do on each network](/docs/publish/networks).
 
 Channel differences:
 
@@ -20,6 +20,7 @@ Channel differences:
 - **X** and **LinkedIn** videos are uploaded by Clara. **Facebook**, **Threads** and Instagram Reels get a link to the exact video you attached.
 - **YouTube** videos are **Unlisted** unless you choose **Private** or **Public** under **Who can see it on YouTube**. A tick box says whether the video shows realistic people, places or events made or changed with AI.
 - **TikTok** posts from Calendar go to the account's TikTok inbox as a draft. See [Review a TikTok video](/docs/publish/tiktok).
+- **Pinterest** Pins need one image and a board, chosen under **Pinterest board ID** in the draft editor before approval.
 
 Changing any of these settings asks for a new approval. Each channel is its own calendar item, so schedule one per channel.
 
@@ -35,7 +36,7 @@ If a post is removed from a channel later, Clara shows "Removed from" and the ch
 
 A failed card shows **Failed** and the reason. On the draft in **My work**, the heading says "This post did not go out".
 
-1. Fix what the reason says. For example, reconnect the account in **Connectors**.
+1. Fix what the reason says. For example, reconnect the account under **Organization connections**, or **My connections** for a personal profile.
 2. Click **Retry**. It is there when the approved version has not changed.
 3. If the draft changed since it was approved, review it and approve again.
 4. To post at another time or from another account, open **Reschedule or change account** and click **Reschedule & request approval**.

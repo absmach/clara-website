@@ -7,17 +7,55 @@ order: 2
 
 Clara publishes your approved posts to the social channels you connect. You connect each channel once. Connecting never publishes anything, and each post still needs approval.
 
-**Where to find it:** sidebar → **Connectors** → **Publishing**, then the channel's card
+**Where to find it:** sidebar → **Organization connections** → **Publishing** for company accounts, and sidebar → **My connections** for your own profiles
 
-The channels are LinkedIn, X, Facebook Pages, Instagram professional accounts, Threads, TikTok, YouTube, Pinterest, Bluesky and Mastodon. YouTube connects through Google, see [Google](/docs/connections/google).
+The channels are LinkedIn, X, Facebook Pages, Instagram professional accounts, Threads, TikTok, YouTube, Pinterest, Bluesky and Mastodon. YouTube connects through Google, see [Google](/docs/connections/google). What Clara can post and read on each one is in [What Clara can do on each network](/docs/publish/networks).
 
-## Who can connect what
+## Company accounts and personal profiles
 
-- **Company accounts** are shared by your workspace. Only organization admins can connect them.
-- **My accounts** are your own profile, such as your personal LinkedIn. An Editor or an Admin can connect their own. Only you control it. Workspace admins do not get access automatically.
-- **Shared with me** lists profiles whose owners invited you to schedule posts for them.
+- **Company accounts** belong to the organization and post as your brand. Only organization admins connect them, under **Organization connections**.
+- **Personal profiles** belong to one person, such as your own LinkedIn. You connect yours under **My connections**. Only you control it, and admins don't get access to it.
+- **Shared with me**, on **My connections**, lists teammates' profiles whose owners let you draft posts for them.
 
-## LinkedIn and X
+A personal profile belongs to you in this organization only. If you belong to several organizations, you connect it in each one separately. It never becomes the company's account, and a company account never turns into a personal profile.
+
+## Connect your own profile
+
+1. In the sidebar, click **My connections** and choose LinkedIn, X, Bluesky, Mastodon, Threads, YouTube, TikTok or Pinterest.
+2. Click **Connect personal profile** and sign in on the network. Bluesky first asks for your **Bluesky handle**, and Mastodon for your **Mastodon server**, for example mastodon.social.
+
+Any member can connect their own profile. LinkedIn and X need the Editor or Admin role. If the page says the provider app needs setting up, an organization admin sets it up first: **Open organization setup** goes to that page.
+
+Connecting lets Clara prepare drafts for your profile. It doesn't let Clara publish. That needs **Authorize publishing**, below.
+
+YouTube and TikTok posts need a video. On TikTok, Clara puts the approved video in your TikTok inbox and you finish posting it in TikTok. A Pinterest Pin needs an image and a board.
+
+### Control your own profile
+
+Each of your profiles shows whether publishing is authorized, or paused until you give consent as the owner. Its controls:
+
+- **Authorize publishing** lets Clara publish posts you approve. **Pause publishing** stops it, including approved posts that are waiting. Turning it on again needs fresh approval of pending posts.
+- **Manage access** chooses the teammates who can draft and schedule posts for you. Tick **Also allow these teammates to approve and publish posts** only if they may approve for you. Changing access means earlier publication approvals no longer count.
+- **My voice & expertise** saves your role, expertise, audience, voice, topics and experiences Clara may use, so drafts sound like you. Clara doesn't invent experiences or opinions you didn't give it.
+- **Draft a post** starts a draft for your profile.
+- **Reconnect** appears when access expired. **Disconnect** removes the profile, and planned posts then need a new connection and approval.
+- **Account activity & recovery** shows when a request to the channel last worked or failed.
+
+Before each post goes out, Clara checks again that you're still a member and that publishing is still authorized. Posts already published stay on the network when you pause or disconnect.
+
+<!-- CLIP: connections/personal-profile-controls — On My connections, open LinkedIn, click Authorize publishing, then open Manage access and close it -->
+
+## Draft posts for several employees
+
+Use this when several people should post about the same thing from their own profiles, for example a launch.
+
+1. Open **My connections** and click **Employee profiles** at the top of the page. It lists the profiles whose owners gave you access.
+2. Tick the profiles, up to 100 at a time. A profile can't be ticked until its owner has added a role and expertise under **My voice & expertise**.
+3. Choose the **Product**, describe the topic under **What should employees talk about?** and click **Create personalized drafts**.
+
+Clara writes a separate draft for each person, in that person's voice, and they appear in **My work**. If one profile fails, the others still get their drafts. Each post is approved by its owner, or by a teammate the owner allowed to approve. You need to be able to manage the product.
+
+## LinkedIn and X company accounts
 
 LinkedIn and X need an app. Clara's own app is used when your operator has set it up. If the page says "Setup required. Ask your Clara operator to configure LinkedIn access, or ask an admin to set up a workspace app.", an admin sets up your organization's app first.
 
@@ -30,31 +68,12 @@ For LinkedIn you can optionally add a separate app for personal profiles under *
 
 ### Connect a company page (admin)
 
-1. Open the LinkedIn card, click **Connect**, then **Connect LinkedIn account**, and sign in on LinkedIn.
+1. Open the LinkedIn card under **Organization connections**, click **Connect**, then **Connect company page**, and sign in on LinkedIn.
 2. Back in Clara, under **Company page**, choose your page and click **Connect selected page**.
 
-X works the same way, without the page step.
+X works the same way: click **Connect organization account**, without the page step.
 
-<!-- CLIP: connections/linkedin-company-page — Click Connect on the LinkedIn card, Connect LinkedIn account, then choose a page and click Connect selected page -->
-
-### Connect your own profile (Editor or Admin)
-
-1. Open the LinkedIn or X card, click **Connect**, then **Connect my LinkedIn** (or **Connect my X**) and sign in.
-
-For LinkedIn, **Optional LinkedIn access** asks for extra permissions first. Basic personal posting doesn't need them.
-
-### Control your own profile
-
-Each profile under **My accounts** shows whether publishing is authorized, or paused until you give consent as the owner. Its controls:
-
-- **Authorize publishing** lets Clara publish posts you approve. **Pause publishing** stops it. Turning it on again needs fresh approval of pending posts.
-- **Manage access** chooses the teammates who can schedule posts for you. Tick **Also allow these teammates to approve and publish posts** only if they may approve for you. Changing access means earlier publication approvals no longer count.
-- **My voice & expertise** saves your role, expertise, audience, voice, topics and experiences Clara may use, so drafts sound like you.
-- **Draft a post** starts a draft for your profile.
-- **Reconnect** appears when access expired. **Disconnect** removes the profile, and planned posts then need a new connection and approval.
-- **Account activity & recovery** shows when a request to the channel last worked or failed.
-
-<!-- CLIP: connections/personal-profile-controls — On My accounts, click Authorize publishing, then open Manage access and close it -->
+<!-- CLIP: connections/linkedin-company-page — Click Connect on the LinkedIn card, Connect company page, then choose a page and click Connect selected page -->
 
 ## Facebook, Instagram and Threads
 
@@ -95,9 +114,12 @@ To use an app password instead, open **Advanced: app password**. In Bluesky, go 
 
 **Can a teammate publish from my personal profile?** Only if you allow it under **Manage access**.
 
+**I belong to two organizations. Is my LinkedIn connected in both?** No. Connect it under **My connections** in each organization where you want to post from it.
+
 **My account says it needs reconnecting. What do I do?** Click **Reconnect** and sign in again. Access was revoked or expired.
 
 ## Next steps
+- [What Clara can do on each network](/docs/publish/networks)
 - [Connections overview](/docs/connections/overview)
 - [Review and share your work](/docs/publish/review-and-approvals)
 - [Choose your level of autonomy](/docs/automate/autonomy)
