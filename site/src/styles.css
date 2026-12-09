@@ -1051,7 +1051,6 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
 .button-outline{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
 .pricing-section{padding-top:clamp(48px,6vw,80px)}
 .billing-switch{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:#fff;margin-bottom:36px}
-.billing-switch[hidden]{display:none}
 .billing-switch button{border:0;background:transparent;color:var(--ink);font-size:16px;font-weight:600;min-height:44px;padding:8px 22px;border-radius:999px}
 .billing-switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .billing-switch button span{font-size:13px;font-weight:500;opacity:.8;margin-left:6px}
@@ -1060,9 +1059,10 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
 .plan-card-feature{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
 .plan-card h3{font-size:26px;letter-spacing:-.02em}
 .plan-for{font-size:16px;line-height:1.5;color:var(--muted);margin-top:8px;min-height:3em}
-.plan-price{font-size:17px;color:var(--muted);margin-top:24px;height:50px}.plan-card:last-child .plan-price{padding-top:12px}.plan-card:last-child .plan-price strong{font-size:32px;line-height:1}
+.plan-cost{margin-top:24px;min-height:116px}
+.plan-price{font-size:17px;color:var(--muted)}.plan-card:last-child .plan-price strong{font-size:32px;line-height:1.6}
 .plan-price strong{font-size:40px;letter-spacing:-.03em;color:var(--ink);font-weight:650}
-.plan-note{font-size:15px;line-height:1.5;color:var(--muted);margin-top:4px;min-height:3em}
+.plan-note{font-size:15px;line-height:1.5;color:var(--muted);margin-top:4px}
 .plan-credits{font-size:17px;line-height:1.45;font-weight:600;margin:6px 0 22px;min-height:2.9em}
 .plan-card .button{align-self:flex-start;min-height:48px;padding:12px 20px}
 .plan-list{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--line)}
@@ -1070,8 +1070,6 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
 .plan-list li:before{content:"\2713";position:absolute;left:0;top:12px;color:var(--accent);font-weight:700}
 /* Billing: monthly shows by default, so the page works without JavaScript. */
 .p-yearly{display:none}
-.plan-price .p-monthly,.plan-price .p-yearly{display:inline}
-.plan-price .p-yearly{display:none}
 [data-billing="yearly"] .p-monthly{display:none}
 [data-billing="yearly"] .plan-price .p-yearly{display:inline}
 [data-billing="yearly"] .plan-note.p-yearly{display:block}
@@ -1084,6 +1082,8 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
 .compare-table thead th{font-size:17px;font-weight:650;background:#faf8ff}
 .compare-table tbody th[scope="row"]{font-weight:550;width:26%;position:sticky;left:0;background:#fff}
 .compare-table td{color:var(--muted)}
-.compare-table .compare-group th{background:#f1edff;font-size:15px;letter-spacing:.02em;font-weight:650}
+.compare-table .compare-group th{border-top:1px solid var(--line);background:#f1edff;font-size:15px;letter-spacing:.02em;font-weight:650}
 .compare-table tbody tr:last-child th,.compare-table tbody tr:last-child td{border-bottom:0}
-@media(max-width:1000px){.plan-cards{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:1000px){.plan-for,.plan-note,.plan-credits{min-height:0}.plan-price{height:auto}}@media(max-width:650px){.plan-cards{grid-template-columns:1fr}.plan-card:last-child .plan-price{padding-top:0}.faq-list details ul{margin:0 0 12px;padding:0 44px 0 22px;font-size:17px;line-height:1.65;color:var(--muted)}
+.faq-list details ul{margin:0 0 12px;padding:0 44px 0 22px;font-size:17px;line-height:1.65;color:var(--muted)}
+@media(max-width:1000px){.plan-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.plan-for,.plan-credits{min-height:0}.plan-cost{min-height:0}}
+@media(max-width:650px){.plan-cards{grid-template-columns:1fr}.billing-switch{display:flex}.billing-switch button{flex:1;padding:8px 10px}.billing-switch button span{display:block;margin:0}.compare-table{font-size:15px}.compare-table tbody th[scope="row"]{min-width:150px}}
