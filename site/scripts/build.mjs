@@ -63,7 +63,7 @@ const pages = [
   ...resourcePages,
   { route: '', file: 'home.html', title: 'Clara — Your product. Out in the world.', description: 'Create on-brand content and campaigns with Clara’s chat and Plays. Scale your marketing with visual workflows, agents, and the autonomy you choose.' },
   { route: 'how-it-works', file: 'how-it-works.html', title: 'How Clara works — From product knowledge to published story', description: 'Explore content creation, workflows, agents, and Clara’s marketing planner. Choose how independently Clara works, from Assistant to Autopilot.' },
-  { route: 'pricing', file: 'pricing.html', title: 'Clara pricing — Free, Starter, Growth and Custom', description: 'Clara’s plans: Free, Starter at $39 a month, Growth at $69 a month, and Custom. Credits are the only limit on paid plans. See what a credit buys.' },
+  { route: 'pricing', file: 'pricing.html', title: 'Clara pricing — Free, Starter and Custom', description: 'Clara’s plans: Free, Starter at $39 a month, and Custom. Credits are the only limit on paid plans. See what a credit buys.' },
   { route: 'about', file: 'about.html', title: 'About Clara — Good products deserve to be understood', description: 'Meet Clara, the AI marketing team from Abstract Machines, the team behind Atomic.' },
   { route: 'early-access', file: 'early-access.html', title: 'Get early access to Clara', description: 'Tell the Clara team about your product and the content you want to create, and request early access to Clara.' },
   { route: 'contact', file: 'contact.html', title: 'Contact the Clara team', description: 'Questions, partnerships, press, or privacy requests: send the team behind Clara a message.' },
