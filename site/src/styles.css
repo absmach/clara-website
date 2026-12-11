@@ -1045,3 +1045,67 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
 @media(min-width:1001px) and (max-height:760px){.hero{padding-top:20px;padding-bottom:24px}}
 @media(min-width:1001px) and (max-width:1150px){.hero-art{transform:scale(.8);transform-origin:0 45%;margin-right:0}}
 @media(max-width:650px){.product-tour .screenshot-tabs{overflow-x:auto;scrollbar-width:none;min-width:0}.product-tour .screenshot-tabs::-webkit-scrollbar{display:none}.product-tour .screenshot-tabs button{flex:0 0 auto;padding:8px 12px}}
+
+/* Pricing page */
+.visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.button-outline{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.pricing-section{padding-top:clamp(48px,6vw,80px)}
+.billing-switch{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:#fff;margin-bottom:36px}
+.billing-switch button{border:0;background:transparent;color:var(--ink);font-size:16px;font-weight:600;min-height:44px;padding:8px 22px;border-radius:999px}
+.billing-switch button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.billing-switch button[aria-pressed="false"]:hover{color:var(--accent)}
+.billing-switch button span{font-size:13px;font-weight:500;opacity:.8;margin-left:6px}
+.plan-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.plan-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;background:#fff;padding:28px 26px 30px}
+.plan-card-feature{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent);background:linear-gradient(180deg,#f3f1ff 0,#fff 340px)}
+.plan-card h3{font-size:26px;letter-spacing:-.02em}
+.plan-for{font-size:16px;line-height:1.5;color:var(--muted);margin-top:8px;min-height:3em}
+.plan-cost{margin:22px 0 22px}
+.plan-price{font-size:15px;color:var(--muted);line-height:1.2}.plan-card:last-child .plan-price strong{font-size:44px}
+.plan-price strong{font-size:58px;letter-spacing:-.06em;color:var(--ink);font-weight:650;line-height:1.15}
+.price-unit{position:relative;margin-left:4px}
+.price-tag{position:absolute;left:0;bottom:calc(100% + 6px);padding:2px 8px;border-radius:999px;background:var(--tint);color:var(--accent);font-size:11px;font-weight:650;letter-spacing:.02em;white-space:nowrap}
+.plan-note{font-size:14px;line-height:1.5;color:var(--muted);margin-top:8px}
+.plan-allowances{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px -26px 0;padding:20px 26px;border-block:1px solid var(--line)}
+.plan-allowances>div{display:flex;flex-direction:column;gap:2px}
+.plan-allowances>div+div{padding-left:18px;border-left:1px solid var(--line)}
+.plan-allowances dt{order:2;font-size:13px;line-height:1.5;color:var(--muted)}
+.plan-allowances dd{margin:0;font-size:24px;font-weight:700;letter-spacing:-.03em;line-height:1.3;color:var(--ink)}
+.plan-card .button{align-self:stretch;min-height:48px;padding:12px 20px}
+.plan-list{list-style:none;padding:0;margin:10px 0 0}
+.plan-list li{font-size:16px;line-height:1.5;color:var(--muted);padding:12px 0 0 22px;position:relative}
+.plan-list li:before{content:"\2713";position:absolute;left:0;top:12px;color:var(--accent);font-weight:700}
+.plan-list li.plan-list-lead{padding-left:0;font-weight:600;color:var(--ink)}
+.plan-list li.plan-list-lead:before{content:none}
+/* Billing: monthly shows by default, so the page works without JavaScript. */
+.p-yearly{display:none}
+[data-billing="yearly"] .p-monthly{display:none}
+[data-billing="yearly"] .plan-price .p-yearly{display:inline}
+[data-billing="yearly"] .plan-note.p-yearly{display:block}
+.pricing-footnote{font-size:16px;color:var(--muted);margin-top:28px;max-width:46em}
+.pricing-footnote a{text-decoration:underline;text-underline-offset:4px;color:var(--accent)}
+.compare-note{margin:0 0 18px;font-size:15px;color:var(--muted)}
+.compare-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-top:1px solid var(--line)}
+.compare-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.compare-table{border-collapse:collapse;width:100%;min-width:760px;font-size:15px}
+.compare-table th,.compare-table td{padding:20px 18px;text-align:center;vertical-align:middle;line-height:1.45}
+.compare-table td,.compare-table thead th+th{border-left:1px solid var(--line);width:20%}
+.compare-table thead th{padding:22px 18px;font-family:var(--serif);font-size:26px;font-weight:400;letter-spacing:-.03em;background:var(--paper);border-bottom:1px solid var(--line)}
+.compare-table thead th span{display:block;margin-top:4px;font-family:var(--sans);font-size:13px;letter-spacing:0;color:var(--muted)}
+.compare-table tbody th[scope="row"]{text-align:left;font-weight:400;width:40%;position:sticky;left:0;background:inherit}
+.compare-table tbody th[scope="row"] strong{display:block;font-size:17px;font-weight:550;color:var(--ink)}
+.compare-table tbody th[scope="row"] span{display:block;margin-top:4px;max-width:440px;font-size:14px;color:var(--muted)}
+.compare-table td{color:var(--ink);font-weight:500}
+.compare-table .yes{font-size:18px;font-weight:700;color:var(--accent)}
+.compare-table .no{color:#a3a7b3}
+.compare-table tbody{background:var(--g-bg)}
+.compare-table tbody tr:nth-child(odd):not(.compare-group){background:var(--g-band)}
+.compare-table .compare-group th{padding:44px 18px 18px;text-align:left;font-family:var(--serif);font-size:clamp(28px,2.6vw,36px);font-weight:400;letter-spacing:-.04em;color:var(--ink);border-top:1px solid var(--line)}
+.compare-table .g-peach{--g-bg:#fef8f4;--g-band:#fcebe1}
+.compare-table .g-lilac{--g-bg:#f8f7ff;--g-band:#eeecff}
+.compare-table .g-sand{--g-bg:#fdfaf4;--g-band:#f8efdf}
+.compare-table .g-mist{--g-bg:#f6f8fb;--g-band:#e9eef5}
+.faq-list details ul{margin:0 0 12px;padding:0 44px 0 22px;font-size:17px;line-height:1.65;color:var(--muted)}
+@media(min-width:1001px){.plan-cards{gap:0 20px}.plan-card{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:0}.plan-card .button{align-self:start;justify-self:stretch}}
+@media(max-width:1000px){.plan-cards{grid-template-columns:1fr;max-width:560px;margin-inline:auto}.plan-for{min-height:0}}
+@media(max-width:650px){.plan-cards{grid-template-columns:1fr}.billing-switch{display:flex}.billing-switch button{flex:1;padding:8px 10px}.billing-switch button span{display:block;margin:0}.compare-table{font-size:14px;min-width:640px}.compare-table tbody th[scope="row"]{min-width:220px}.compare-table thead th{font-size:20px}.compare-table th,.compare-table td{padding:16px 12px}}

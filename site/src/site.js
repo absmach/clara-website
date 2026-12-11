@@ -352,3 +352,15 @@ for (const gallery of document.querySelectorAll('[data-screenshot-gallery]')) {
   }, { threshold: [0, 0.35] }).observe(gallery);
   syncPlayback();
 }
+
+// Pricing page: the monthly/yearly switch. The page opens on yearly prices, with or without JavaScript.
+const billingSwitch = document.querySelector('.billing-switch');
+if (billingSwitch) {
+  billingSwitch.hidden = false;
+  billingSwitch.addEventListener('click', event => {
+    const choice = event.target.closest('[data-billing-choice]');
+    if (!choice) return;
+    document.querySelector('.pricing-section').dataset.billing = choice.dataset.billingChoice;
+    billingSwitch.querySelectorAll('[data-billing-choice]').forEach(button => button.setAttribute('aria-pressed', String(button === choice)));
+  });
+}
