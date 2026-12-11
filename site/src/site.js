@@ -353,7 +353,7 @@ for (const gallery of document.querySelectorAll('[data-screenshot-gallery]')) {
   syncPlayback();
 }
 
-// Pricing page: the monthly/yearly switch. Without JavaScript the page shows monthly prices.
+// Pricing page: the monthly/yearly switch. The page opens on yearly prices, with or without JavaScript.
 const billingSwitch = document.querySelector('.billing-switch');
 if (billingSwitch) {
   billingSwitch.hidden = false;

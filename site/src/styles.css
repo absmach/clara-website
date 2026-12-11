@@ -1068,6 +1068,8 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
 .plan-list{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--line)}
 .plan-list li{font-size:16px;line-height:1.5;color:var(--muted);padding:12px 0 0 22px;position:relative}
 .plan-list li:before{content:"\2713";position:absolute;left:0;top:12px;color:var(--accent);font-weight:700}
+.plan-list li.plan-list-lead{padding-left:0;font-weight:600;color:var(--ink)}
+.plan-list li.plan-list-lead:before{content:none}
 /* Billing: monthly shows by default, so the page works without JavaScript. */
 .p-yearly{display:none}
 [data-billing="yearly"] .p-monthly{display:none}
