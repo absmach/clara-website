@@ -1055,17 +1055,21 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
 .billing-switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .billing-switch button span{font-size:13px;font-weight:500;opacity:.8;margin-left:6px}
 .plan-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
-.plan-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;background:#fff;padding:28px 24px}
-.plan-card-feature{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.plan-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;background:#fff;padding:28px 26px 30px}
+.plan-card-feature{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent);background:linear-gradient(180deg,#f3f1ff 0,#fff 340px)}
 .plan-card h3{font-size:26px;letter-spacing:-.02em}
 .plan-for{font-size:16px;line-height:1.5;color:var(--muted);margin-top:8px;min-height:3em}
-.plan-cost{margin-top:24px}
-.plan-price{font-size:17px;color:var(--muted)}.plan-card:last-child .plan-price strong{font-size:32px;line-height:1.6}
-.plan-price strong{font-size:40px;letter-spacing:-.03em;color:var(--ink);font-weight:650}
-.plan-note{font-size:15px;line-height:1.5;color:var(--muted);margin-top:4px}
-.plan-credits{font-size:17px;line-height:1.45;font-weight:600;margin:6px 0 22px;min-height:2.9em}
-.plan-card .button{align-self:flex-start;min-height:48px;padding:12px 20px}
-.plan-list{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--line)}
+.plan-cost{margin:22px 0 22px}
+.plan-price{font-size:15px;color:var(--muted);line-height:1.2}.plan-card:last-child .plan-price strong{font-size:44px}
+.plan-price strong{font-size:58px;letter-spacing:-.06em;color:var(--ink);font-weight:650;line-height:1.15}
+.plan-note{font-size:14px;line-height:1.5;color:var(--muted);margin-top:8px}
+.plan-allowances{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px -26px 0;padding:20px 26px;border-block:1px solid var(--line)}
+.plan-allowances>div{display:flex;flex-direction:column;gap:2px}
+.plan-allowances>div+div{padding-left:18px;border-left:1px solid var(--line)}
+.plan-allowances dt{order:2;font-size:13px;line-height:1.5;color:var(--muted)}
+.plan-allowances dd{margin:0;font-size:24px;font-weight:700;letter-spacing:-.03em;line-height:1.3;color:var(--ink)}
+.plan-card .button{align-self:stretch;min-height:48px;padding:12px 20px}
+.plan-list{list-style:none;padding:0;margin:10px 0 0}
 .plan-list li{font-size:16px;line-height:1.5;color:var(--muted);padding:12px 0 0 22px;position:relative}
 .plan-list li:before{content:"\2713";position:absolute;left:0;top:12px;color:var(--accent);font-weight:700}
 .plan-list li.plan-list-lead{padding-left:0;font-weight:600;color:var(--ink)}
@@ -1099,6 +1103,6 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
 .compare-table .g-sand{--g-bg:#fdfaf4;--g-band:#f8efdf}
 .compare-table .g-mist{--g-bg:#f6f8fb;--g-band:#e9eef5}
 .faq-list details ul{margin:0 0 12px;padding:0 44px 0 22px;font-size:17px;line-height:1.65;color:var(--muted)}
-@media(min-width:1001px){.plan-cards{gap:0 20px}.plan-card{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:0}.plan-card .button{align-self:start;justify-self:start}}
-@media(max-width:1000px){.plan-cards{grid-template-columns:1fr;max-width:560px;margin-inline:auto}.plan-for,.plan-credits{min-height:0}}
+@media(min-width:1001px){.plan-cards{gap:0 20px}.plan-card{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:0}.plan-card .button{align-self:start;justify-self:stretch}}
+@media(max-width:1000px){.plan-cards{grid-template-columns:1fr;max-width:560px;margin-inline:auto}.plan-for{min-height:0}}
 @media(max-width:650px){.plan-cards{grid-template-columns:1fr}.billing-switch{display:flex}.billing-switch button{flex:1;padding:8px 10px}.billing-switch button span{display:block;margin:0}.compare-table{font-size:14px;min-width:640px}.compare-table tbody th[scope="row"]{min-width:220px}.compare-table thead th{font-size:20px}.compare-table th,.compare-table td{padding:16px 12px}}
