@@ -13,6 +13,8 @@ const WORDS_PER_MINUTE = 220;
 const UNSAFE = /^\s*(?:javascript|data|vbscript):/i;
 
 export const imageDir = slug => `/assets/blog/${slug}/`;
+// An image address must sit directly inside the post's folder: no "..", backslashes, queries or encoded dots.
+export const inPostFolder = (url, slug) => url.startsWith(imageDir(slug)) && !/[\\?#%]|(?:^|\/)\.\.?(?:\/|$)/.test(url.slice(imageDir(slug).length - 1));
 
 // Real calendar date in YYYY-MM-DD, or null.
 export function parseDate(value) {
@@ -83,17 +85,33 @@ export function postProblems(post, fileExists) {
   if (post.draft !== undefined && !['true', 'false'].includes(String(post.draft))) need('"draft" must be true or false');
   if (post.cover) {
     if (!post.cover_alt) need('"cover" needs a "cover_alt" that describes the image');
-    if (!post.cover.startsWith(imageDir(post.slug))) need(`cover ${post.cover} must live under ${imageDir(post.slug)}`);
+    if (!inPostFolder(post.cover, post.slug)) need(`cover ${post.cover} must live under ${imageDir(post.slug)}`);
     else if (!fileExists(post.cover)) need(`cover ${post.cover} doesn't exist`);
   } else if (post.cover_alt) need('"cover_alt" is set but there is no "cover"');
+  for (const message of headingProblems(post.body)) need(message);
   if (hasH1(post.body)) need('the title comes from the front matter: start headings at "## "');
   for (const image of imagesIn(post.body)) {
     if (!image.alt?.trim()) need(`image ${image.src} needs alt text: ![describe the image](${image.src})`);
-    if (!image.src.startsWith(imageDir(post.slug))) need(`image ${image.src} must live under ${imageDir(post.slug)}`);
+    if (!inPostFolder(image.src, post.slug)) need(`image ${image.src} must live under ${imageDir(post.slug)}`);
     else if (!fileExists(image.src)) need(`image ${image.src} doesn't exist`);
   }
   if (hasUnsafeUrl(post.body)) need('links and images can\'t use javascript:, data: or vbscript: addresses');
   if (retiredName.test(`${post.title} ${post.description} ${post.author} ${post.author_role} ${post.cover_alt ?? ''} ${post.body}`)) need('uses the retired product name; the product is Clara');
+  return problems;
+}
+
+// Front matter keys a post may use. Anything else is probably a typo.
+export const POST_KEYS = ['title', 'description', 'date', 'author', 'author_role', 'cover', 'cover_alt', 'draft'];
+
+// Headings must not skip a level: "## " then "#### " reads badly and confuses screen readers.
+function headingProblems(body) {
+  const problems = [];
+  let previous = 1;
+  for (const t of new Marked().lexer(body)) {
+    if (t.type !== 'heading') continue;
+    if (t.depth > previous + 1) problems.push(`heading "${t.text}" skips a level (after h${previous}, use h${previous + 1})`);
+    previous = t.depth;
+  }
   return problems;
 }
 
@@ -103,7 +121,8 @@ const slugify = text => text.toLowerCase().replace(/<[^>]+>/g, '').replace(/&[a-
 
 // `info(src)` returns { width, height } for a post image.
 export function renderPostBody(body, info = () => null) {
-  const used = new Map();
+  let inLink = false;
+  const used = new Map([['main', 1]]); // the page's own #main
   const marked = new Marked({
     renderer: {
       heading({ tokens, depth }) {
@@ -116,12 +135,14 @@ export function renderPostBody(body, info = () => null) {
       },
       html({ text }) { return keepOrEscapeHtml(text); },
       link({ href, title, tokens }) {
+        inLink = true;
         const text = this.parser.parseInline(tokens);
+        inLink = false;
         if (UNSAFE.test(href)) return text;
         const external = /^https?:\/\//i.test(href);
         return `<a href="${escapeHtml(href)}"${title ? ` title="${escapeHtml(title)}"` : ''}${external ? ' rel="noopener"' : ''}>${text}</a>`;
       },
-      image({ href, title, text }) { return imageHtml({ src: href, alt: text, title }, info(href)); },
+      image({ href, title, text }) { return imageHtml({ src: href, alt: text, title }, info(href), inLink); },
       paragraph({ tokens }) {
         const inline = this.parser.parseInline(tokens);
         const only = tokens.length === 1 && tokens[0].type === 'image';
@@ -130,13 +151,15 @@ export function renderPostBody(body, info = () => null) {
     },
   });
   // Tables scroll sideways inside their own box on small screens.
-  return marked.parse(body).replace(/<table>/g, '<div class="blog-table" tabindex="0" role="region" aria-label="Table"><table>').replace(/<\/table>/g, '</table></div>');
+  // Scrollable boxes can take keyboard focus, so people without a mouse can scroll them.
+  return marked.parse(body).replace(/<table>/g, '<div class="blog-table" tabindex="0" role="region" aria-label="Scrollable table"><table>').replace(/<\/table>/g, '</table></div>').replace(/<pre>/g, '<pre tabindex="0">');
 }
 
-function imageHtml({ src, alt, title }, size) {
+function imageHtml({ src, alt, title }, size, bare = false) {
   if (UNSAFE.test(src)) return '';
   const dims = size ? ` width="${size.width}" height="${size.height}"` : '';
   const img = `<img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}"${dims} loading="lazy" decoding="async"/>`;
+  if (bare) return img;
   return `<figure class="blog-figure"><a class="blog-zoom" href="${escapeHtml(src)}" target="_blank" rel="noopener" title="Open full size">${img}</a>${title ? `<figcaption>${escapeHtml(title)}</figcaption>` : ''}</figure>\n`;
 }
 
@@ -161,6 +184,7 @@ export async function loadPosts(dir = blogRoot, assets = assetsRoot) {
     try { parsed = parseFrontMatter(raw); } catch (error) { problems.push(`blog/${file}: ${error.message}`); continue; }
     if (!parsed.data) { problems.push(`blog/${file}: missing front matter (title, description, date, author, author_role)`); continue; }
     const d = parsed.data;
+    for (const key of Object.keys(d)) if (!POST_KEYS.includes(key)) problems.push(`blog/${file}: unknown front matter key "${key}" (allowed: ${POST_KEYS.join(', ')})`);
     const post = { slug, route: `blog/${slug}`, raw, body: parsed.body, title: d.title, description: d.description, date: d.date, author: d.author, author_role: d.author_role, cover: d.cover || '', cover_alt: d.cover_alt || '', draft: d.draft };
     // Look the images up on disk once, then check against what was found.
     const sizes = new Map();
@@ -187,19 +211,20 @@ export async function loadPosts(dir = blogRoot, assets = assetsRoot) {
 export const publishedPosts = (posts, includeDrafts = false) => posts.filter(p => includeDrafts || !p.draft);
 
 const absolute = p => (/^https?:\/\//.test(p) ? p : `${siteUrl}${p}`);
+const DEFAULT_IMAGE = `${siteUrl}/assets/og-image.png`;
 export const postUrl = post => `${siteUrl}/${post.route}/`;
 
 function meta(post, withAuthor = true) {
   const parts = [];
-  if (withAuthor) parts.push(`<span class="blog-author">${escapeHtml(post.author)}</span><span class="blog-role">${escapeHtml(post.author_role)}</span>`);
+  if (withAuthor) parts.push(`<span class="blog-by"><span class="blog-author">${escapeHtml(post.author)}</span>, <span class="blog-role">${escapeHtml(post.author_role)}</span></span>`);
   parts.push(`<time datetime="${post.date}">${formatDate(post.date)}</time>`, `<span>${post.minutes} min read</span>`);
-  return parts.join('<span class="blog-dot" aria-hidden="true">·</span>');
+  return parts.join('');
 }
 
 export function blogIndex(posts) {
-  const cards = posts.map(post => {
+  const cards = posts.map((post, n) => {
     const art = post.cover
-      ? `<img src="${escapeHtml(post.cover)}" alt="${escapeHtml(post.cover_alt)}" width="${post.sizes.get(post.cover).width}" height="${post.sizes.get(post.cover).height}" loading="lazy" decoding="async"/>`
+      ? `<img src="${escapeHtml(post.cover)}" alt="${escapeHtml(post.cover_alt)}" width="${post.sizes.get(post.cover).width}" height="${post.sizes.get(post.cover).height}" loading="${n ? 'lazy' : 'eager'}" decoding="async"/>`
       : '<span class="blog-card-blank" aria-hidden="true"><img src="/assets/clara-bloom.svg" width="56" height="56" alt=""/></span>';
     return `<li><article class="blog-card"><a class="blog-card-media" href="/${post.route}/" tabindex="-1" aria-hidden="true">${art}</a><div class="blog-card-copy"><p class="blog-meta">${meta(post, false)}</p><h2><a href="/${post.route}/">${escapeHtml(post.title)}</a></h2><p>${escapeHtml(post.description)}</p><p class="blog-card-author">${escapeHtml(post.author)}, ${escapeHtml(post.author_role)}</p></div></article></li>`;
   }).join('');
@@ -228,11 +253,11 @@ export function blogPostHead(post) {
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     url,
     author: { '@type': 'Person', name: post.author, jobTitle: post.author_role },
-    publisher: { '@type': 'Organization', name: 'Clara by Abstract Machines', logo: { '@type': 'ImageObject', url: `${siteUrl}/assets/clara-favicon-rounded.svg` } },
+    publisher: { '@type': 'Organization', name: 'Clara by Abstract Machines', url: siteUrl },
     inLanguage: 'en',
   };
-  if (post.cover) data.image = [absolute(post.cover)];
-  return `<link rel="alternate" type="text/markdown" href="${siteUrl}/${post.route}.md"/>${feedLink}<meta property="article:published_time" content="${post.date}"/><meta property="article:author" content="${escapeHtml(post.author)}"/><script type="application/ld+json">${json(data)}</script>`;
+  data.image = [post.cover ? absolute(post.cover) : DEFAULT_IMAGE];
+  return `<link rel="alternate" type="text/markdown" href="${siteUrl}/${post.route}.md"/>${feedLink}<meta name="author" content="${escapeHtml(post.author)}"/><meta property="article:published_time" content="${post.date}"/><meta property="article:modified_time" content="${post.date}"/><meta property="article:author" content="${escapeHtml(post.author)}"/><script type="application/ld+json">${json(data)}</script>`;
 }
 
 export const feedLink = `<link rel="alternate" type="application/rss+xml" title="Clara blog" href="${siteUrl}/blog/feed.xml"/>`;
@@ -244,7 +269,7 @@ export const postImage = post => (post.cover ? { url: absolute(post.cover), widt
 const xml = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export function rssFeed(posts) {
-  const items = posts.map(p => `<item><title>${xml(p.title)}</title><link>${postUrl(p)}</link><guid isPermaLink="true">${postUrl(p)}</guid><pubDate>${rfc822(p.date)}</pubDate><dc:creator>${xml(p.author)}</dc:creator><description>${xml(p.description)}</description>${p.cover ? `<enclosure url="${xml(absolute(p.cover))}" length="0" type="${/\.png$/i.test(p.cover) ? 'image/png' : /\.jpe?g$/i.test(p.cover) ? 'image/jpeg' : /\.webp$/i.test(p.cover) ? 'image/webp' : /\.gif$/i.test(p.cover) ? 'image/gif' : 'image/svg+xml'}"/>` : ''}</item>`).join('');
+  const items = posts.map(p => `<item><title>${xml(p.title)}</title><link>${postUrl(p)}</link><guid isPermaLink="true">${postUrl(p)}</guid><pubDate>${rfc822(p.date)}</pubDate><dc:creator>${xml(p.author)}</dc:creator><description>${xml(p.description)}</description></item>`).join('');
   const updated = posts[0] ? `<lastBuildDate>${rfc822(posts[0].date)}</lastBuildDate>` : '';
   return `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel><title>Clara blog</title><link>${siteUrl}/blog/</link><description>Telling your product’s story, making useful content, and what we’re building along the way.</description><language>en</language>${updated}<atom:link href="${siteUrl}/blog/feed.xml" rel="self" type="application/rss+xml"/>${items}</channel></rss>\n`;
 }

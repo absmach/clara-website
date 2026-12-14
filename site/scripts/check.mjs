@@ -113,12 +113,13 @@ if (feed === null) problems.push('blog/feed.xml missing from dist');
 if (sitemap === null) problems.push('sitemap.xml missing from dist');
 if (!pages.has(path.join(root, 'blog/index.html'))) problems.push('blog/index.html missing from dist');
 if (sitemap !== null && !sitemap.includes('<loc>https://claragtm.com/blog/</loc>')) problems.push('sitemap.xml doesn\'t list /blog/');
-if (sitemap !== null && /\/404\//.test(sitemap)) problems.push('sitemap.xml lists the 404 page');
+if (sitemap !== null && sitemap.includes('/404')) problems.push('sitemap.xml lists the 404 page');
 for (const post of allPosts) {
   const built = files.includes(path.join(root, post.route, 'index.html'));
   if (post.draft && !buildsDrafts) {
     if (built || files.includes(path.join(root, `${post.route}.md`))) problems.push(`${post.route}: is a draft but was built`);
-    if ([feed, sitemap, llms].some(text => text?.includes(`/${post.route}`))) problems.push(`${post.route}: is a draft but is listed in the feed, sitemap or llms.txt`);
+    if ([feed, sitemap, llms].some(text => text?.includes(`/${post.route}/`) || text?.includes(`/${post.route}.md`))) problems.push(`${post.route}: is a draft but is listed in the feed, sitemap or llms.txt`);
+    if (files.some(file => file.startsWith(path.join(root, 'assets/blog', post.slug) + path.sep))) problems.push(`${post.route}: is a draft but its images were copied to dist`);
   }
 }
 for (const post of posts) {

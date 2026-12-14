@@ -160,7 +160,6 @@ test('feed, sitemap and llms lines', async () => {
   assert.match(feed, /<title>First &amp; &lt;best&gt;<\/title>/);
   assert.match(feed, /<description>Say &quot;hi&quot; &amp; more<\/description>/);
   assert.match(feed, /<pubDate>Sun, 01 Feb 2026 00:00:00 GMT<\/pubDate>/);
-  assert.match(feed, /<enclosure url="https:\/\/claragtm.com\/assets\/blog\/first\/c.png"/);
   assert.doesNotMatch(rssFeed([]), /<item>/);
   const map = sitemapXml([{ route: '' }, { route: 'blog' }, { route: 'blog/first', lastmod: '2026-02-01' }]);
   assert.match(map, /<loc>https:\/\/claragtm.com\/<\/loc>/);
@@ -171,4 +170,37 @@ test('feed, sitemap and llms lines', async () => {
 
 test('imagesIn ignores code', () => {
   assert.deepEqual(imagesIn('![a](/x.png "t")\n\n```\n![b](/y.png)\n```').map(i => i.src), ['/x.png']);
+});
+
+test('image addresses cannot climb out of the post folder', () => {
+  const have = () => true;
+  const run = body => postProblems({ slug: 'p', title: 't', description: 'd', date: '2026-01-01', author: 'a', author_role: 'r', body }, have).join();
+  for (const src of ['/assets/blog/p/../q/a.png', '/assets/blog/p/../../og-image.png', '/assets/blog/p/%2e%2e/a.png', '/assets/blog/p/a.png?x=1', '/assets/blog/p/..\\a.png']) assert.match(run(`![Alt](${src})`), /must live under/, src);
+  assert.equal(run('![Alt](/assets/blog/p/sub/a.png)'), '');
+  assert.match(postProblems({ slug: 'p', title: 't', description: 'd', date: '2026-01-01', author: 'a', author_role: 'r', body: 'x', cover: '/assets/blog/p/../x.png', cover_alt: 'c' }, have).join(), /must live under/);
+});
+
+test('unknown front matter keys and skipped heading levels are reported', async () => {
+  const { blog, assets } = await fixture({ 'a.md': post({ 'cover-alt': 'x' }, '## One\n\n#### Four') });
+  await assert.rejects(() => loadPosts(blog, assets), error => /unknown front matter key "cover-alt"/.test(error.message) && /skips a level/.test(error.message));
+});
+
+test('a linked image has no nested link or figure, and a heading called Main gets its own id', () => {
+  const html = renderPostBody('[![Alt text](/assets/blog/p/a.png)](https://example.com)\n\n## Main', () => ({ width: 10, height: 10 }));
+  assert.doesNotMatch(html, /<figure/);
+  assert.equal([...html.matchAll(/<a /g)].length, 1);
+  assert.doesNotMatch(html, /id="main"/);
+});
+
+test('titles with ampersands are escaped in the feed and the head', async () => {
+  const [, first] = await sample();
+  assert.match(rssFeed([first]), /First &amp; &lt;best&gt;/);
+  assert.doesNotMatch(rssFeed([first]), /<enclosure/);
+  assert.match(blogPostHead(first), /<meta name="author" content="Ada"\/>/);
+});
+
+test('a post without a cover falls back to the default card in structured data', async () => {
+  const [second] = await sample();
+  const ld = JSON.parse(/<script type="application\/ld\+json">(.*?)<\/script>/.exec(blogPostHead(second))[1]);
+  assert.deepEqual(ld.image, ['https://claragtm.com/assets/og-image.png']);
 });
