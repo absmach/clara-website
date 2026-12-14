@@ -37,7 +37,6 @@ Set **How it starts** to **When something happens** and choose an event under **
 - **A competitor posts**: a competitor's page or post was seen for the first time, or changed.
 - **The calendar has a gap**: no post is planned on a channel in the next few days.
 - **Someone comments**: someone commented on a post Clara published, or mentioned a connected account.
-- **A meeting transcript is ready**: a transcript you opted in is ready to brief.
 
 You can narrow an event by channel, product or competitor. For the calendar gap you also set how many days with nothing planned count as a gap. Then save and activate the workflow.
 
@@ -51,7 +50,6 @@ Examples of how agents use events:
 - Social Manager's **Fill calendar gaps** starts on **The calendar has a gap** (three days by default) and writes one post for the quiet channel.
 - Competitor Analyst's **React to competitor moves** starts on **A competitor posts**.
 - Community Manager's **Reply to comments** starts on **Someone comments**.
-- Briefing's **Brief a meeting** starts on **A meeting transcript is ready**.
 
 > **Note:** If no publishing channel is connected, **The calendar has a gap** can't start. The block says so and links to **Open Connections**. A workflow doesn't react to its own posts: a **Content is published** trigger ignores posts that the same workflow planned. Events that arrive while an agent is paused are dropped, not saved for later.
 

@@ -94,7 +94,6 @@ To remove a custom connector you no longer need, an admin opens it and clicks **
 | WordPress (self-hosted) | Reads and creates posts on your own WordPress site | Site address and application password |
 | Strapi (CMS) | Reads and publishes CMS content | Paste an API token |
 | Google Calendar | Shows key dates, adds reminders after approval | Through Google |
-| Google Meet | Reads transcripts of meetings you allow, after they end, for the Briefing agent | Your own Workspace account, from the Briefing agent |
 | Slack | Answers in channels you pick, posts from workflows | Sign in with Slack |
 | Discord | Answers in channels you pick, posts from workflows | Paste a bot token |
 | Telegram | Answers in groups you add, posts from workflows | Paste a bot token |

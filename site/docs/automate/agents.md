@@ -42,7 +42,6 @@ The library holds ready-made agents. Each one comes with jobs that already have 
 - **Search Visibility**: checks your website every week, lists the fixes that matter most and writes articles for topics you're missing.
 - **Community Manager**: reads the comments and mentions on the posts Clara publishes, drafts replies and answers the safe ones under your autonomy settings.
 - **Release Notes Writer**: turns your product changes into clear release notes.
-- **Briefing**: turns meeting transcripts you opted in into briefs, knowledge suggestions and planner input.
 
 **Make a copy** creates your own editable copy, such as "Content Writer (copy)", with approval required for every action.
 
