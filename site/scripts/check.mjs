@@ -3,7 +3,8 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { loadMedia, manifestProblems, CDN_BASE } from './media.mjs';
-import { loadDocs, referenceProblems, pageKeys, redirectKeys, retiredName, REDIRECT_TARGET } from './docs.mjs';
+import { loadPosts, publishedPosts, postUrl } from './blog.mjs';
+import { loadDocs, siteUrl, referenceProblems, pageKeys, redirectKeys, retiredName, REDIRECT_TARGET } from './docs.mjs';
 
 // The strings that used to be shown to readers. A page may still mention LLMs in its own words.
 const BOT_TEXT = /\bllms(-full)?\.txt\b|View this page as Markdown|for assistants and other tools/i;
@@ -101,7 +102,39 @@ for (const file of files.filter(f => f.endsWith('.md') || f.endsWith('llms-full.
 for (const name of ['llms.txt', 'llms-full.txt']) if (!files.includes(path.join(root, name))) problems.push(`${name} missing from dist`);
 const llms = files.includes(path.join(root, 'llms.txt')) ? await readFile(path.join(root, 'llms.txt'), 'utf8') : '';
 for (const page of docs.pages) if (!llms.includes(`/${page.route}.md`)) problems.push(`llms.txt doesn't list ${page.route}`);
-assert.deepEqual(problems, [], `Docs problems:\n  - ${problems.join('\n  - ')}`);
+// Blog: every published post is built with its Markdown, feed entry, sitemap entry and share tags. Drafts are not built.
+const allPosts = await loadPosts().catch(error => assert.fail(error.message));
+const buildsDrafts = process.env.CLARA_BLOG_DRAFTS === '1';
+const posts = publishedPosts(allPosts, buildsDrafts);
+const read = async name => (files.includes(path.join(root, name)) ? readFile(path.join(root, name), 'utf8') : null);
+const feed = await read('blog/feed.xml');
+const sitemap = await read('sitemap.xml');
+if (feed === null) problems.push('blog/feed.xml missing from dist');
+if (sitemap === null) problems.push('sitemap.xml missing from dist');
+if (!pages.has(path.join(root, 'blog/index.html'))) problems.push('blog/index.html missing from dist');
+if (sitemap !== null && !sitemap.includes('<loc>https://claragtm.com/blog/</loc>')) problems.push('sitemap.xml doesn\'t list /blog/');
+if (sitemap !== null && /\/404\//.test(sitemap)) problems.push('sitemap.xml lists the 404 page');
+for (const post of allPosts) {
+  const built = files.includes(path.join(root, post.route, 'index.html'));
+  if (post.draft && !buildsDrafts) {
+    if (built || files.includes(path.join(root, `${post.route}.md`))) problems.push(`${post.route}: is a draft but was built`);
+    if ([feed, sitemap, llms].some(text => text?.includes(`/${post.route}`))) problems.push(`${post.route}: is a draft but is listed in the feed, sitemap or llms.txt`);
+  }
+}
+for (const post of posts) {
+  const html = pages.get(path.join(root, post.route, 'index.html'))?.html;
+  if (!html) { problems.push(`${post.route}: no HTML page in dist (run pnpm run build)`); continue; }
+  if (!files.includes(path.join(root, `${post.route}.md`))) problems.push(`${post.route}.md: not in dist`);
+  const url = postUrl(post);
+  for (const [name, text] of [['feed.xml', feed], ['sitemap.xml', sitemap], ['llms.txt', llms]]) if (text !== null && !text.includes(name === 'llms.txt' ? `/${post.route}.md` : url)) problems.push(`${post.route}: missing from ${name}`);
+  for (const [label, pattern] of [['canonical', `<link rel="canonical" href="${url}"/>`], ['og:type article', '<meta property="og:type" content="article"/>'], ['twitter:card', '<meta name="twitter:card" content="summary_large_image"/>'], ['og:image', '<meta property="og:image" content="https://claragtm.com/'], ['Markdown alternate', `rel="alternate" type="text/markdown" href="${siteUrl}/${post.route}.md"`], ['feed link', 'type="application/rss+xml"'], ['Get early access link', 'data-access']]) if (!html.includes(pattern)) problems.push(`${post.route}: missing ${label}`);
+  if (post.cover && !html.includes(`<meta property="og:image" content="https://claragtm.com${post.cover}"/>`)) problems.push(`${post.route}: og:image isn't the cover`);
+  const ld = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/.exec(html);
+  try { assert.equal(JSON.parse(ld?.[1] ?? 'null')?.['@type'], 'BlogPosting'); } catch { problems.push(`${post.route}: missing or invalid BlogPosting JSON-LD`); }
+  const body = /<div class="blog-body">([\s\S]*?)<\/div><footer/.exec(html)?.[1] ?? '';
+  for (const img of body.matchAll(/<img\b[^>]*>/g)) if (!/\bloading="lazy"/.test(img[0])) problems.push(`${post.route}: article image isn't lazy-loaded`);
+}
+assert.deepEqual(problems, [], `Docs and blog problems:\n  - ${problems.join('\n  - ')}`);
 const contributing = await readFile(new URL('../docs/CONTRIBUTING.md', import.meta.url), 'utf8');
 assert.doesNotMatch(contributing, retiredName, 'Retired brand: docs/CONTRIBUTING.md');
 assert.ok(!files.some(file => file.endsWith('CONTRIBUTING.md')), 'CONTRIBUTING.md must not be published');

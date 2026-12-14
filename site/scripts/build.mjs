@@ -1,9 +1,9 @@
 import { readFile, writeFile, mkdir, cp, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { resourcePages } from './resource-pages.mjs';
 import { applyManifest, loadMedia } from './media.mjs';
 import { loadDocs, docPage, docsIndex, llmsTxt, llmsFullTxt, searchIndex, redirectPage, escapeHtml, absoluteLinks } from './docs.mjs';
+import { loadPosts, publishedPosts, blogIndex, blogIndexHead, blogPostPage, blogPostHead, postImage, rssFeed, sitemapXml, blogLlmsLines } from './blog.mjs';
 import { CONTACT_TOPICS, NOTICE_VERSION } from '../../worker/forms.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -15,6 +15,9 @@ await rm(path.join(out, 'docs'), { recursive: true, force: true });
 await rm(path.join(out, 'assets/docs'), { recursive: true, force: true });
 const docs = await loadDocs();
 const media = await loadMedia();
+// CLARA_BLOG_DRAFTS=1 also builds posts marked `draft: true`, for previews on your own machine.
+const posts = publishedPosts(await loadPosts(), process.env.CLARA_BLOG_DRAFTS === '1');
+await rm(path.join(out, 'blog'), { recursive: true, force: true });
 await cp(path.join(src, 'assets'), path.join(out, 'assets'), { recursive: true });
 for (const file of ['styles.css', 'site.js', 'logo-directions.css', 'logo-directions.js', 'bloom-directions.css', 'bloom-directions.js', 'automation-redirect.js', 'docs.js', 'docs-search.js', 'docs-player.js', 'docs-toc.js']) await cp(path.join(src, file), path.join(out, file));
 const siteUrl = 'https://claragtm.com';
@@ -60,7 +63,8 @@ const docPages = docs.pages.map(page => ({ route: page.route, title: `${escapeHt
 const pages = [
   { route: 'docs', title: 'Docs — Get started with Clara', description: 'Clara’s user guide: sign up, give Clara your context, make drafts, review and publish, and automate.', head: llmsLink, body: docsIndex({ ...docs, media }) },
   ...docPages,
-  ...resourcePages,
+  { route: 'blog', title: 'Blog — Notes from Clara', description: 'Ideas on product storytelling, useful content, and the thinking behind Clara.', head: blogIndexHead, body: blogIndex(posts) },
+  ...posts.map(post => ({ route: post.route, title: `${escapeHtml(post.title)} — Clara Blog`, description: escapeHtml(post.description), head: blogPostHead(post), ogType: 'article', image: postImage(post), lastmod: post.date, body: blogPostPage(post) })),
   { route: '', file: 'home.html', title: 'Clara — Your product. Out in the world.', description: 'Create on-brand content and campaigns with Clara’s chat and Plays. Scale your marketing with visual workflows, agents, and the autonomy you choose.' },
   { route: 'how-it-works', file: 'how-it-works.html', title: 'How Clara works — From product knowledge to published story', description: 'Explore content creation, workflows, agents, and Clara’s marketing planner. Choose how independently Clara works, from Assistant to Autopilot.' },
   { route: 'pricing', file: 'pricing.html', title: 'Clara pricing — Free, Starter and Custom', description: 'Clara’s plans: Free, Starter at $39 a month, and Custom. Credits are the only limit on paid plans. See what a credit buys.' },
@@ -79,7 +83,7 @@ const legalContents = (html) => `<nav class="legal-contents" aria-label="On this
 for (const page of pages) {
   const source = page.body ?? await readFile(path.join(src, page.file), 'utf8');
   const body = source.replace('{{LEGAL_CONTENTS}}', () => legalContents(source)).replace('{{ACCESS_FORM}}', accessForm('page')).replace('{{CONTACT_FORM}}', contactForm);
-  let html = `<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="theme-color" content="#fffcf7"/><title>${page.title}</title><meta name="description" content="${page.description}"/><meta property="og:title" content="${page.title}"/><meta property="og:description" content="${page.description}"/><meta property="og:type" content="website"/>${page.route === '404' ? '' : `<link rel="canonical" href="${siteUrl}/${page.route ? page.route + '/' : ''}"/><meta property="og:url" content="${siteUrl}/${page.route ? page.route + '/' : ''}"/>`}<meta property="og:site_name" content="Clara"/><meta property="og:image" content="${shareImage}"/><meta property="og:image:type" content="image/png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="${shareImageAlt}"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:image" content="${shareImage}"/><meta name="twitter:image:alt" content="${shareImageAlt}"/><link rel="icon" type="image/svg+xml" href="/assets/clara-favicon-bloom.svg"/><link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin/><link rel="stylesheet" href="/styles.css"/>${page.head ?? ''}<script src="/site.js" defer></script>${page.route.startsWith('docs') ? '<script type="module" src="/docs.js"></script>' : ''}</head><body>${header(page.route)}<main id="main">${body}</main>${!['early-access','contact','privacy','dpa','data-deletion','legal-notice','terms','404'].includes(page.route) && !page.route.startsWith('docs') && !page.route.startsWith('blog/') ? closing : ''}${footer}<dialog id="access-dialog" aria-labelledby="access-title"><button class="dialog-close" type="button" aria-label="Close early access form">×</button><div class="dialog-body"><h2 id="access-title">A little clarity for your next chapter.</h2><p class="dialog-intro">Tell us about your product. We’ll talk about early access and how Clara could fit your team.</p>${accessForm('dialog')}</div></dialog></body></html>`;
+  let html = `<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="theme-color" content="#fffcf7"/><title>${page.title}</title><meta name="description" content="${page.description}"/><meta property="og:title" content="${page.title}"/><meta property="og:description" content="${page.description}"/><meta property="og:type" content="${page.ogType ?? 'website'}"/>${page.route === '404' ? '' : `<link rel="canonical" href="${siteUrl}/${page.route ? page.route + '/' : ''}"/><meta property="og:url" content="${siteUrl}/${page.route ? page.route + '/' : ''}"/>`}<meta property="og:site_name" content="Clara"/><meta property="og:image" content="${page.image?.url ?? shareImage}"/>${page.image ? `<meta property="og:image:width" content="${page.image.width}"/><meta property="og:image:height" content="${page.image.height}"/>` : '<meta property="og:image:type" content="image/png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>'}<meta property="og:image:alt" content="${escapeHtml(page.image?.alt ?? shareImageAlt)}"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="${page.title}"/><meta name="twitter:description" content="${page.description}"/><meta name="twitter:image" content="${page.image?.url ?? shareImage}"/><meta name="twitter:image:alt" content="${escapeHtml(page.image?.alt ?? shareImageAlt)}"/><link rel="icon" type="image/svg+xml" href="/assets/clara-favicon-bloom.svg"/><link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin/><link rel="stylesheet" href="/styles.css"/>${page.head ?? ''}<script src="/site.js" defer></script>${page.route.startsWith('docs') ? '<script type="module" src="/docs.js"></script>' : ''}</head><body>${header(page.route)}<main id="main">${body}</main>${!['early-access','contact','privacy','dpa','data-deletion','legal-notice','terms','404'].includes(page.route) && !page.route.startsWith('docs') && !page.route.startsWith('blog/') ? closing : ''}${footer}<dialog id="access-dialog" aria-labelledby="access-title"><button class="dialog-close" type="button" aria-label="Close early access form">×</button><div class="dialog-body"><h2 id="access-title">A little clarity for your next chapter.</h2><p class="dialog-intro">Tell us about your product. We’ll talk about early access and how Clara could fit your team.</p>${accessForm('dialog')}</div></dialog></body></html>`;
   // Keep trailing arrows on the same line as the word before them.
   html = html.replace(/(\w) ([↗→←↓])/g, '$1&nbsp;$2');
   const dir = page.route && page.route !== '404' ? path.join(out, page.route) : out;
@@ -98,11 +102,16 @@ for (const page of docs.pages) {
   await writeFile(path.join(out, `${page.route}.md`), absoluteLinks(applyManifest(page.raw, media)));
 }
 await writeFile(path.join(out, 'docs/search-index.json'), JSON.stringify(searchIndex(docs)));
-await writeFile(path.join(out, 'llms.txt'), llmsTxt(docs));
+for (const post of posts) await writeFile(path.join(out, `${post.route}.md`), absoluteLinks(post.raw));
+await writeFile(path.join(out, 'blog/feed.xml'), rssFeed(posts));
+// Every page worth indexing: not the 404, redirects or the private logo studies.
+await writeFile(path.join(out, 'sitemap.xml'), sitemapXml(pages.filter(p => p.route !== '404').map(p => ({ route: p.route, lastmod: p.lastmod }))));
+await writeFile(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n`);
+await writeFile(path.join(out, 'llms.txt'), llmsTxt(docs) + (posts.length ? '\n' : '') + blogLlmsLines(posts).join('\n'));
 await writeFile(path.join(out, 'llms-full.txt'), llmsFullTxt(docs, media));
 // Cloudflare static assets read _headers. Without it .md files may be served as plain text.
-await writeFile(path.join(out, '_headers'), '/docs/*.md\n  Content-Type: text/markdown; charset=utf-8\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n/llms-full.txt\n  Content-Type: text/plain; charset=utf-8\n');
-console.log(`Built ${docs.pages.length} docs pages, their Markdown, llms.txt and llms-full.txt.`);
+await writeFile(path.join(out, '_headers'), '/docs/*.md\n  Content-Type: text/markdown; charset=utf-8\n/blog/*.md\n  Content-Type: text/markdown; charset=utf-8\n/blog/feed.xml\n  Content-Type: application/rss+xml; charset=utf-8\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n/llms-full.txt\n  Content-Type: text/plain; charset=utf-8\n');
+console.log(`Built ${docs.pages.length} docs pages, ${posts.length} blog posts, their Markdown, the feed, sitemap, llms.txt and llms-full.txt.`);
 
 // The six first guides moved into sections. Keep their old addresses working.
 for (const [from, to] of Object.entries(docs.redirects)) {
