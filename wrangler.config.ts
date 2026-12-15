@@ -21,7 +21,7 @@ const isDev = process.argv[2] === "dev";
 export default defineWranglerConfig({
   build: {
     command: isDev ? "pnpm run build" : "pnpm run build && pnpm run check",
-    watchDir: ["site/src", "site/docs", "site/scripts", "worker/forms.js"],
+    watchDir: ["site/src", "site/docs", "site/blog", "site/scripts", "worker/forms.js"],
   },
   assetsDirectory: "./site/dist",
 });

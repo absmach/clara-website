@@ -29,7 +29,7 @@ Open **[localhost:4173](http://localhost:4173)**. After editing source files, ru
 
 - **Product homepage** with real app screenshots, an animated product tour, and interactive content examples.
 - **How it works and About** pages explaining Clara’s workflow and approach.
-- **Docs**: a Markdown user guide in `site/docs/` (each page also served as raw `.md`, plus `/llms.txt` and `/llms-full.txt`), and a **Blog** with introductory articles.
+- **Docs**: a Markdown user guide in `site/docs/` (each page also served as raw `.md`, plus `/llms.txt` and `/llms-full.txt`), and a **Blog** written as Markdown in `site/blog/` (with an RSS feed at `/blog/feed.xml`, a sitemap and `robots.txt`).
 - **Legal pages**: Privacy Policy, Terms of Service, Data Processing Agreement and Legal Notice, for the website and the Clara app.
 - **Early access** and **Contact** forms, protected by Cloudflare Turnstile. Early-access requests go to Listmonk; contact messages are emailed to info@absmach.eu.
 
@@ -41,11 +41,12 @@ The site is static HTML, CSS, and JavaScript, plus a small Worker that handles t
 worker/                     Form API (/api/early-access, /api/contact) and its tests
 site/
 ├── docs/                   User guide pages (Markdown) and sections.json; see docs/CONTRIBUTING.md
+├── blog/                   Blog posts (Markdown); see blog/README.md
 ├── src/                    Page content, styles, scripts, and assets
 ├── scripts/
 │   ├── build.mjs           Shared layout and page generation
 │   ├── docs.mjs            User guide: Markdown rendering, checks, llms files
-│   ├── resource-pages.mjs  Blog content
+│   ├── blog.mjs            Blog posts, pages, feed and sitemap
 │   ├── check.mjs           Static validation
 │   └── serve.mjs           Local preview server
 └── dist/                   Generated files for static hosting

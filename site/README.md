@@ -12,7 +12,8 @@ For setup and an overview, see the [repository README](../README.md).
 | User guide pages | `docs/<section>/<slug>.md`; sections in `docs/sections.json`, moved pages in `docs/redirects.json`. See [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) for the template, writing rules and recording guide |
 | Docs layout and sidebar, llms files | `scripts/docs.mjs`, `scripts/build.mjs`, styles under "Docs" in `src/styles.css`, clip script `src/docs.js` |
 | Docs clips | `src/assets/docs/<section>/` |
-| Blog | `scripts/resource-pages.mjs` |
+| Blog posts | `blog/<slug>.md`, images in `src/assets/blog/<slug>/`; see [blog/README.md](blog/README.md) |
+| Blog layout, feed, sitemap | `scripts/blog.mjs`, `scripts/build.mjs`, styles under "Blog" in `src/styles.css` |
 | Header, footer, metadata, shared inquiry form | `scripts/build.mjs` |
 | Layout, colors, responsive styles | `src/styles.css` |
 | Gallery, navigation, dialogs, sample interactions | `src/site.js` |
