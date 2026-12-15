@@ -986,7 +986,7 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
 .tone-goal .plan-chip-icon{background:#ffe6d8;color:#b04a32}
 .tone-offer .plan-chip-icon{background:#fff0aa;color:#6a5825}
 .tone-signal .plan-chip-icon{background:#eee6ff;color:#4f3aa8}
-.tone-meeting .plan-chip-icon{background:#dde8fb;color:#2f4f86}
+.tone-release .plan-chip-icon{background:#dde8fb;color:#2f4f86}
 .plan-lines{width:60px;height:340px;overflow:visible}
 .plan-lines path{fill:none;stroke:#b9a8dc;stroke-width:1.5;stroke-dasharray:3 4;vector-effect:non-scaling-stroke}
 .plan-week{background:#fffdfb;border:1px solid #ded6e7;border-radius:14px;box-shadow:0 16px 35px #4434590f;overflow:hidden;transform:rotate(1deg)}
