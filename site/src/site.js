@@ -368,5 +368,6 @@ if (billingSwitch) {
 // Launch banner: the inline script in <head> hides it before paint when it was dismissed; this remembers the choice.
 document.querySelector('[data-launch-banner-close]')?.addEventListener('click', () => {
   document.documentElement.classList.add('no-launch-banner');
+  document.querySelector('.site-header .brand')?.focus(); // the close button just disappeared
   try { localStorage.setItem('clara-launch-banner', 'dismissed'); } catch {}
 });

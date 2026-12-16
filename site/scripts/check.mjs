@@ -89,6 +89,7 @@ else {
   }
 }
 for (const [file, { html }] of pages) {
+  if (file.startsWith(path.join(root, 'docs') + path.sep)) continue; // the docs loop above reports these
   for (const [, url] of html.matchAll(/\b(?:src|poster)="(\/assets\/docs\/[^"]+)"/g)) problems.push(`${path.relative(root, file)}: clip address ${url} wasn't rewritten to a ${CDN_BASE} address (is it in docs/media.json?)`);
 }
 for (const [file, { html }] of pages) {
