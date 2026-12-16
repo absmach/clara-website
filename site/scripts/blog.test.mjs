@@ -204,3 +204,19 @@ test('a post without a cover falls back to the default card in structured data',
   const ld = JSON.parse(/<script type="application\/ld\+json">(.*?)<\/script>/.exec(blogPostHead(second))[1]);
   assert.deepEqual(ld.image, ['https://claragtm.com/assets/og-image.png']);
 });
+
+test('a post may embed a <video> clip, but other raw HTML is still shown as text', () => {
+  const html = renderPostBody('<video controls src="/assets/docs/launch/a.mp4"></video>\n\n<script>alert(1)</script>');
+  assert.doesNotMatch(html, /<p><video/);
+  assert.match(html, /<video controls src="\/assets\/docs\/launch\/a\.mp4"><\/video>/);
+  assert.doesNotMatch(html, /<script>/);
+});
+
+test('a <video> in a post may not carry event handlers, styles or script addresses', () => {
+  for (const bad of ['<video controls onloadstart="alert(1)"></video>', '<video controls style="x"></video>', '<video controls src="javascript:alert(1)"></video>', '<video controls poster="//evil.example/p.jpg"></video>', '<video controls><source src="/a.mp4" onerror="x"></video>']) {
+    const html = renderPostBody(bad);
+    assert.doesNotMatch(html, /<(?:video|source)\b[^>]*(?:\bon\w+=|\bstyle=|javascript:|\/\/evil)/, bad);
+    assert.match(html, /&quot;|&lt;/, bad);
+  }
+  assert.match(renderPostBody('<video controls preload="none" playsinline width="1280" height="720" poster="/a.jpg" aria-label="x"><source src="/a.mp4" type="video/mp4"></video>'), /<video controls/);
+});

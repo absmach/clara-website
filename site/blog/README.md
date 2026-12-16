@@ -49,6 +49,16 @@ Put a post's images in `site/src/assets/blog/<slug>/` and reference them with Ma
 - Images are lazy-loaded, never cropped, and open full size when clicked. They can run wider than the text (up to 960px), so use PNG, JPEG, WebP, GIF or SVG at 1200px wide or more for sharp results.
 - The build reads each image's size to avoid layout shift, and `pnpm run check` fails if an image is missing, outside the post's folder or has no alt text.
 
+## Video
+
+A post can embed one video clip as a single `<video>` line. Upload the clip and its poster like docs clips (`media/docs/launch/<name>.mp4` and `.jpg`, then `pnpm run media:upload`; see [docs/CONTRIBUTING.md](../docs/CONTRIBUTING.md)) and reference the logical paths:
+
+```
+<video controls preload="none" playsinline width="1280" height="720" poster="/assets/docs/launch/<name>.jpg" aria-label="What the video shows."><source src="/assets/docs/launch/<name>.mp4" type="video/mp4"></video>
+```
+
+Only `<video>`, `<source>` and `<track>` with plain playback attributes are kept; any other HTML, and any event handler or style, is shown as text. `pnpm run check` fails when a clip or poster isn't in `site/docs/media.json`.
+
 ## Drafts and preview
 
 Posts with `draft: true` are skipped by a normal build. To preview everything, including drafts, from the repository root:

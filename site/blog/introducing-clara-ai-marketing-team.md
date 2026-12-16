@@ -14,6 +14,8 @@ We're a small team of software engineers at Abstract Machines. We had several pr
 
 We didn't want to do less explaining. We wanted to stop starting from scratch every time we had something to say. So we built Clara, the AI marketing team we needed for our own products. Today we're opening early access to other teams.
 
+<video controls preload="none" playsinline width="1280" height="720" poster="/assets/docs/launch/clara-launch.jpg" aria-label="Clara in one minute: a walkthrough of Clara knowing your product, planning with agents, and keeping you in charge of what goes out."><source src="/assets/docs/launch/clara-launch.mp4" type="video/mp4"></video>
+
 ## The story was already there
 
 There are more channels than hours. A release can call for a post, an article, a newsletter, and something visual to show what changed. Each piece has a different job. Copying the release notes into all four doesn't do any of them particularly well.

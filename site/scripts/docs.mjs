@@ -177,7 +177,15 @@ export function faqAccordions(html) {
 // Raw HTML in a page is limited to clips and comments. Anything else that looks like a tag, such as a
 // placeholder in quoted UI text ("Delete <name>?"), is shown as text instead of vanishing as an unknown element.
 const RAW_HTML = /^\s*(?:<!--[\s\S]*?-->\s*|<\/?(?:video|source|track)\b[^>]*>\s*)+$/i;
-export const keepOrEscapeHtml = text => (RAW_HTML.test(text) ? text : escapeHtml(text));
+// A clip tag may only carry plain playback attributes. Event handlers, styles and unknown attributes make the whole text show as text.
+const CLIP_ATTRIBUTES = new Set(['src', 'poster', 'type', 'controls', 'autoplay', 'muted', 'loop', 'playsinline', 'preload', 'width', 'height', 'aria-label', 'title', 'kind', 'srclang', 'label', 'default']);
+const clipTagsAreSafe = text => [...text.matchAll(/<(?!\/|!--)[^>]*>/g)].every(([tag]) => {
+  const attributes = tag.replace(/^<\w+/, '').replace(/\/?>$/, '');
+  const pairs = [...attributes.matchAll(/\s+([^\s=\/>]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'))?/g)];
+  if (pairs.map(m => m[0]).join('') !== attributes) return false;
+  return pairs.every(([, name, double, single]) => CLIP_ATTRIBUTES.has(name.toLowerCase()) && !(['src', 'poster'].includes(name.toLowerCase()) && !/^(?:\/(?!\/)|https:\/\/)/.test(double ?? single ?? '')));
+});
+export const keepOrEscapeHtml = text => (RAW_HTML.test(text) && clipTagsAreSafe(text.replace(/<!--[\s\S]*?-->/g, '')) ? text : escapeHtml(text));
 
 export function renderMarkdown(body, page = {}) {
   const used = new Map();

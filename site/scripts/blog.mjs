@@ -4,7 +4,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { Marked } from 'marked';
-import { parseFrontMatter, escapeHtml, retiredName, siteUrl } from './docs.mjs';
+import { parseFrontMatter, escapeHtml, retiredName, siteUrl, keepOrEscapeHtml } from './docs.mjs';
 
 export const blogRoot = fileURLToPath(new URL('../blog/', import.meta.url));
 export const assetsRoot = fileURLToPath(new URL('../src/assets/', import.meta.url));
@@ -115,8 +115,7 @@ function headingProblems(body) {
   return problems;
 }
 
-// Raw HTML in a post is limited to comments. Anything else is shown as text.
-const keepOrEscapeHtml = text => (/^\s*(?:<!--[\s\S]*?-->\s*)+$/.test(text) ? text : escapeHtml(text));
+// Raw HTML in a post is limited to comments and <video> clips (see keepOrEscapeHtml in docs.mjs). Anything else is shown as text.
 const slugify = text => text.toLowerCase().replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, '').replace(/[^\p{L}\p{N}\s-]/gu, '').trim().replace(/\s+/g, '-');
 
 // `info(src)` returns { width, height } for a post image.
@@ -152,7 +151,7 @@ export function renderPostBody(body, info = () => null) {
   });
   // Tables scroll sideways inside their own box on small screens.
   // Scrollable boxes can take keyboard focus, so people without a mouse can scroll them.
-  return marked.parse(body).replace(/<table>/g, '<div class="blog-table" tabindex="0" role="region" aria-label="Scrollable table"><table>').replace(/<\/table>/g, '</table></div>').replace(/<pre>/g, '<pre tabindex="0">');
+  return marked.parse(body).replace(/<p>(<video\b[\s\S]*?<\/video>)<\/p>/g, '$1').replace(/<table>/g, '<div class="blog-table" tabindex="0" role="region" aria-label="Scrollable table"><table>').replace(/<\/table>/g, '</table></div>').replace(/<pre>/g, '<pre tabindex="0">');
 }
 
 function imageHtml({ src, alt, title }, size, bare = false) {
