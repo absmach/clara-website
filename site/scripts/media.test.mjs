@@ -95,3 +95,14 @@ test('each clip is wrapped in its player at build time, so the page does not shi
   assert.match(html, /<button type="button" class="docs-player-btn" aria-label="Play" disabled>/);
   assert.match(html, /role="slider"[^>]*aria-valuenow="0"/);
 });
+
+test('the launch video and poster are in the manifest and reach the homepage and the launch post as CDN addresses', async () => {
+  const manifest = await loadMedia();
+  for (const logical of ['/assets/docs/launch/clara-launch.mp4', '/assets/docs/launch/clara-launch.jpg']) assert.ok(manifest[logical], `${logical} is in media.json`);
+  const home = applyManifest(await readFile(new URL('../src/home.html', import.meta.url), 'utf8'), manifest);
+  assert.ok(home.includes(`src="${manifest['/assets/docs/launch/clara-launch.mp4']}"`));
+  assert.ok(home.includes(`poster="${manifest['/assets/docs/launch/clara-launch.jpg']}"`));
+  assert.match(home, /<video controls preload="none" playsinline[^>]*width="1280" height="720"/);
+  const post = await readFile(new URL('../blog/introducing-clara-ai-marketing-team.md', import.meta.url), 'utf8');
+  assert.ok(post.includes('/assets/docs/launch/clara-launch.mp4'));
+});

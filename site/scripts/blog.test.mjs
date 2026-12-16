@@ -204,3 +204,10 @@ test('a post without a cover falls back to the default card in structured data',
   const ld = JSON.parse(/<script type="application\/ld\+json">(.*?)<\/script>/.exec(blogPostHead(second))[1]);
   assert.deepEqual(ld.image, ['https://claragtm.com/assets/og-image.png']);
 });
+
+test('a post may embed a <video> clip, but other raw HTML is still shown as text', () => {
+  const html = renderPostBody('<video controls src="/assets/docs/launch/a.mp4"></video>\n\n<script>alert(1)</script>');
+  assert.doesNotMatch(html, /<p><video/);
+  assert.match(html, /<video controls src="\/assets\/docs\/launch\/a\.mp4"><\/video>/);
+  assert.doesNotMatch(html, /<script>/);
+});

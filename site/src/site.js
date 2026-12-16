@@ -364,3 +364,9 @@ if (billingSwitch) {
     billingSwitch.querySelectorAll('[data-billing-choice]').forEach(button => button.setAttribute('aria-pressed', String(button === choice)));
   });
 }
+
+// Launch banner: the inline script in <head> hides it before paint when it was dismissed; this remembers the choice.
+document.querySelector('[data-launch-banner-close]')?.addEventListener('click', () => {
+  document.documentElement.classList.add('no-launch-banner');
+  try { localStorage.setItem('clara-launch-banner', 'dismissed'); } catch {}
+});
