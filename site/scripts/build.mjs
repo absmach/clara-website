@@ -135,7 +135,7 @@ for (const [from, to] of Object.entries(docs.redirects)) {
 
 // The Slack page moved under /integrations/. The Slack Marketplace listing may still point at /slack/.
 await mkdir(path.join(out, 'slack'), { recursive: true });
-await writeFile(path.join(out, 'slack/index.html'), redirectPage('/integrations/slack/'));
+await writeFile(path.join(out, 'slack/index.html'), redirectPage('/integrations/slack/', { title: 'Clara for Slack has moved', description: 'The Clara for Slack page is now under Integrations.' }));
 
 // Preserve old Automation bookmarks while consolidating the explanation.
 const formerAutomation = path.join(out, 'automation');
