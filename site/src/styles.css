@@ -1191,3 +1191,17 @@ a.docs-card:hover{border-color:#b2a5e2;box-shadow:0 10px 28px #2723340f}
   .blog-body blockquote{font-size:1.15em;padding-left:1em}
 }
 @media(max-width:650px){.blog-head,.blog-body,.blog-foot,.blog-cover{width:calc(100% - 32px)}}
+.integrations-section{padding-top:0;padding-bottom:clamp(56px,7vw,96px)}
+.integration-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.integration-card{display:flex;flex-direction:column;gap:10px;height:100%;padding:28px;border:1px solid var(--line);border-radius:14px;background:var(--paper);transition:border-color .15s,transform .15s}
+.integration-card:hover,.integration-card:focus-visible{border-color:var(--accent);transform:translateY(-2px)}
+.integration-logo{display:grid;place-items:center;width:56px;height:56px;border:1px solid #ece6f3;border-radius:14px;background:#fffdfb;margin-bottom:6px}
+.integration-logo img{display:block;width:32px;height:32px}
+.integration-card h2{font-size:24px;line-height:1.2}
+.integration-card p{font-size:16px;line-height:1.6;color:var(--muted)}
+.integration-more{margin-top:auto;padding-top:8px;font-size:15px;font-weight:650;color:var(--accent)}
+.integrations-note{margin-top:36px;max-width:640px;font-size:16px;line-height:1.7;color:var(--muted)}
+.integrations-note a{color:var(--accent);text-decoration:underline}
+.legal-prose .legal-shot{margin:24px 0}
+.legal-prose .legal-shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+.legal-prose .legal-shot figcaption{margin-top:10px;font-size:15px;line-height:1.55;color:var(--muted)}

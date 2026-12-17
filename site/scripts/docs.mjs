@@ -391,7 +391,7 @@ export function llmsFullTxt({ pages }, media = {}) {
 
 export const REDIRECT_TARGET = /^\/docs\/[a-z0-9/-]+\/$/;
 
-export function redirectPage(to) {
+export function redirectPage(to, { title = 'This page has moved — Clara Docs', description = 'This Clara guide page has moved.' } = {}) {
   const target = escapeHtml(to);
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><script>if(location.hash)location.replace(${JSON.stringify(to).replace(/</g, '\\u003c')}+location.hash)</script><title>This page has moved — Clara Docs</title><meta name="description" content="This Clara guide page has moved."/><meta name="robots" content="noindex"/><link rel="canonical" href="${siteUrl}${target}"/><meta http-equiv="refresh" content="0;url=${target}"/><link rel="stylesheet" href="/styles.css"/></head><body><main class="container section"><h1>This page has moved.</h1><p><a href="${target}">Continue to the new page →</a></p></main></body></html>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><script>if(location.hash)location.replace(${JSON.stringify(to).replace(/</g, '\\u003c')}+location.hash)</script><title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(description)}"/><meta name="robots" content="noindex"/><link rel="canonical" href="${siteUrl}${target}"/><meta http-equiv="refresh" content="0;url=${target}"/><link rel="stylesheet" href="/styles.css"/></head><body><main class="container section"><h1>This page has moved.</h1><p><a href="${target}">Continue to the new page →</a></p></main></body></html>`;
 }
