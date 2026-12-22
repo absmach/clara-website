@@ -30,3 +30,25 @@ for that rename). No DOM substitutions or image edits were used. Nothing
 was sent, submitted, saved, activated, run, generated, published or connected, and no
 workspace settings or brand content were changed. Credentials and browser state are not
 included in the website.
+
+Connection pages, added 22 December 2026
+linkedin, x, facebook, instagram, threads, bluesky, mastodon, pinterest, discord, telegram,
+microsoft-teams, wordpress, strapi, github, mailchimp and listmonk (.webp).
+
+Source: the running Clara Phoenix application at http://localhost:4000, from the app's
+main branch at commit a8db211f, in a separate local database. Chrome driven by
+Playwright, light theme, 1440 x 900 CSS pixels at device scale factor 2.
+
+Each is /organizations/fieldnotes/connections/<provider> in a fictional "Fieldnotes"
+organization with a local demo account. The connections were written into the local
+database with placeholder tokens; none of them reaches a real account, and the names,
+handles, servers, groups and channels shown are fictional.
+
+Each capture was placed in the Clara + partner frame template at 1920 x 1200 and
+resized to 1600 x 1000 WebP.
+
+Two DOM changes were made before capture. microsoft-teams.webp: the local address
+http://localhost:4000 in the messaging endpoint was replaced with https://app.claragtm.com,
+the address customers see. linkedin.webp: the Tools card, which reads "This connector has
+no tools" for LinkedIn, was hidden. Nothing else was changed, and nothing was sent,
+published or connected on any platform.
