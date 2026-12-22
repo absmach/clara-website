@@ -75,7 +75,7 @@ To remove a custom connector you no longer need, an admin opens it and clicks **
 | TikTok | Prepares video drafts and reads account statistics | Sign in with TikTok |
 | YouTube | Uploads approved videos, reads statistics, reads and replies to comments | Through Google |
 | Pinterest | Publishes approved Pins, reads analytics | Sign in with Pinterest |
-| Bluesky | Publishes approved posts and threads, reads metrics | Continue to Bluesky, or an app password |
+| Bluesky | Publishes approved posts and threads, reads metrics | Sign in with Bluesky |
 | Mastodon | Publishes approved statuses and threads, reads metrics | Sign in on your Mastodon server |
 | Gmail | Searches mail you allow, reads replies, creates drafts | Through Google |
 | Mailchimp | Hands newsletters over as draft or scheduled campaigns | Sign in with Mailchimp |
@@ -91,14 +91,14 @@ To remove a custom connector you no longer need, an admin opens it and clicks **
 | Google Drive | Reads files you select as knowledge, saves output after approval | Through Google |
 | Notion | Reads shared pages as knowledge, sends articles to a database | Sign in with Notion |
 | WordPress (hosted) | Reads and creates posts on a WordPress.com site | Sign in with WordPress.com |
-| WordPress (self-hosted) | Reads and creates posts on your own WordPress site | Site address and application password |
+| WordPress (self-hosted) | Reads and creates posts on your own WordPress site | Approve on your site, or an application password |
 | Strapi (CMS) | Reads and publishes CMS content | Paste an API token |
 | Google Calendar | Shows key dates, adds reminders after approval | Through Google |
 | Slack | Answers in channels you pick, posts from workflows | Sign in with Slack |
-| Discord | Answers in channels you pick, posts from workflows | Paste a bot token |
-| Telegram | Answers in groups you add, posts from workflows | Paste a bot token |
+| Discord | Answers in channels you pick, posts from workflows | Add Clara's bot to your server |
+| Telegram | Answers in groups you add, posts from workflows | Add Clara's bot to your group |
 | Microsoft Teams | Answers when mentioned, posts from workflows | Paste app details |
-| GitHub | Reads repositories as knowledge, opens draft pull requests for approved website fixes | Sign in with GitHub, or your own GitHub App |
+| GitHub | Reads repositories as knowledge, opens draft pull requests for approved website fixes | Sign in with GitHub, or install Clara's GitHub App |
 | Jira | Reads product context, creates issues | Sign in with Jira |
 
 ## FAQ

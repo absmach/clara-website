@@ -21,10 +21,9 @@ Connect Slack with its card's **Connect** button.
 
 **Let Clara listen in Slack** lets Clara answer in the channels you pick. A model checks untagged messages first. Members can schedule, publish or revise a draft from Slack with the role they have in Clara, matched by their Slack email. Others get general marketing answers, but Clara won't draft or start anything for them.
 
-1. In your Slack app, copy the signing secret. In Clara, paste it into **Slack app signing secret** and click **Enable listening**.
-2. Copy Clara's **Events URL** and **Interactivity URL** into your Slack app. Subscribe to the bot events `message.channels`, `message.groups` and `app_mention`, and turn on Interactivity.
-3. Invite the bot to each channel.
-4. In Clara, choose a **Channel**, an **Engagement** level and a **Product context**, then click **Add or update channel**. Click **Refresh channels** if one is missing.
+1. On the Slack page, click **Enable listening**. If Slack asks for more permissions, approve them.
+2. Invite Clara to each channel you want: in the channel, type `/invite @Clara`.
+3. In Clara, choose a **Channel**, an **Engagement** level and a **Product context**, then click **Add or update channel**. Click **Refresh channels** if one is missing.
 
 **Engagement** sets how much Clara joins in:
 
@@ -32,17 +31,17 @@ Connect Slack with its card's **Connect** button.
 - **React when relevant**: she may also react to marketing talk.
 - **Reply when relevant**: she may also answer a relevant question nobody tagged her in.
 
-If Clara says "Add these bot scopes to your Slack app, then grant them", add the scopes in Slack and click **Grant listening permissions**. To change the signing secret, click **Update**. **Turn off** stops listening.
+If Clara asks for more Slack permissions, click **Grant listening permissions** and approve them in Slack. **Turn off** stops listening.
 
-<!-- CLIP: connections/slack-listening — On the Slack page, enter a signing secret, click Enable listening, choose a channel and click Add or update channel -->
+<!-- CLIP: connections/slack-listening — On the Slack page, click Enable listening, choose a channel and click Add or update channel -->
 
 ## Discord
 
-1. Open the **Discord** card and click **Connect**.
-2. In the Discord Developer Portal, create an application, open **Bot**, reset the token and copy it.
-3. In Clara, paste the **Bot token** and click **Connect Discord**.
-4. Follow **Set up Discord**: paste the **Interactions Endpoint URL** into the application, turn on **Message Content Intent** on its **Bot** page (without it Clara sees only messages that tag her), and add the bot to a server.
-5. Choose a **Channel**, **Engagement** level and **Context**, and click **Add channel**.
+Clara answers through its own Discord bot, so there is no bot to create.
+
+1. Open the **Discord** card, click **Connect**, then **Add to Discord**.
+2. Discord asks which server to add Clara to and shows the permissions she needs: to post, start threads and react in channels. You need the server's Manage Server permission.
+3. Back in Clara, choose a **Channel**, **Engagement** level and **Context**, and click **Add channel**.
 
 Members ask Clara by tagging her or typing `/clara` in the picked channels.
 
@@ -57,11 +56,12 @@ Discord doesn't tell Clara who you are. Until you link, Clara gives only general
 
 ## Telegram
 
-1. In Telegram, ask @BotFather for a new bot with `/newbot` and copy the token.
-2. Open the **Telegram** card, click **Connect**, paste the **Bot token** and click **Connect Telegram**.
-3. Under **Your Telegram account**, click **Link your account** and press Start in the chat with the bot.
-4. Add the bot to your group with the link on the page.
-5. In the group, an admin of your organization types `/clara_here`. Then pick the group's product on the page.
+Clara answers through its own Telegram bot, so there is no bot to create.
+
+1. Open the **Telegram** card, click **Connect**, then **Connect Telegram**.
+2. Under **Set up Telegram**, click **Add Clara to a group**, then **Open Telegram and pick a group**. The link works once, for ten minutes. You need to be allowed to add bots to the group.
+3. The group appears under **Groups**. Pick its **Context** and click **Save**.
+4. Under **Your Telegram account**, click **Link your account** and press Start in the chat with the bot.
 
 Members ask Clara with `/clara` or by replying to her messages. Until you link your own account, Clara gives only general advice and drafts nothing.
 
@@ -120,7 +120,7 @@ Some clicks don't go through:
 
 ## FAQ
 
-**Why does Clara not answer in my channel?** Clara answers only in channels you added on the tool's page, and in Slack and Discord only where the bot was invited or added. In Slack, check that listening is on and the events are subscribed. In Discord, check **Message Content Intent**.
+**Why does Clara not answer in my channel?** Clara answers only in channels you added on the tool's page, and in Slack and Discord only where she was invited or added. In Slack, check that listening is on.
 
 **Do I need to link my account?** In Discord and Telegram, yes, once. In Slack and Teams, Clara matches people by the email on their account.
 

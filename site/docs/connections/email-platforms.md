@@ -21,9 +21,10 @@ Click **Connect** on the **Mailchimp** card and approve Clara, then use **More o
 
 listmonk is an email tool you host yourself.
 
-1. In listmonk, open **Admin**, then **Users**. Create an API user and copy its token.
-2. Open the **listmonk** card and click **Connect**.
-3. Enter the **listmonk address** (for example https://lists.example.com), the **API user** and the **API token**, then click **Connect listmonk**. Clara checks the details before saving them.
+1. In listmonk, open **Users**, then **User roles**, click **New user role** and name it Clara. Tick only `lists:get_all`, `templates:get`, `campaigns:get_all`, `campaigns:manage_all` and `campaigns:send`.
+2. Open **Users**, then **Users**, and click **New user**. Set Type to **API**, give it a username such as clara and the role **Clara**, then save. Copy its token, which listmonk shows only once.
+3. In Clara, open the **listmonk** card and click **Connect**.
+4. Enter the **listmonk address** (for example https://lists.example.com), the **API user** and the **API token**, then click **Connect listmonk**. Clara checks that it can read your lists, templates and campaigns before saving.
 
 <!-- CLIP: connections/listmonk-connect — Click Connect on the listmonk card, fill in demo values and click Connect listmonk -->
 
