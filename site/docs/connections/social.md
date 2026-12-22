@@ -24,7 +24,7 @@ A personal profile belongs to you in this organization only. If you belong to se
 1. In the sidebar, click **My connections** and choose LinkedIn, X, Bluesky, Mastodon, Threads, YouTube, TikTok or Pinterest.
 2. Click **Connect personal profile** and sign in on the network. Bluesky first asks for your **Bluesky handle**, and Mastodon for your **Mastodon server**, for example mastodon.social.
 
-Any member can connect their own profile. LinkedIn and X need the Editor or Admin role. If the page says the provider app needs setting up, an organization admin sets it up first: **Open organization setup** goes to that page.
+Any member can connect their own profile. LinkedIn and X need the Editor or Admin role. If the page says the provider app needs setting up, ask the person who runs your Clara.
 
 Connecting lets Clara prepare drafts for your profile. It doesn't let Clara publish. That needs **Authorize publishing**, below.
 
@@ -57,14 +57,7 @@ Clara writes a separate draft for each person, in that person's voice, and they 
 
 ## LinkedIn and X company accounts
 
-LinkedIn and X need an app. Clara's own app is used when your operator has set it up. If the page says "Setup required. Ask your Clara operator to configure LinkedIn access, or ask an admin to set up a workspace app.", an admin sets up your organization's app first.
-
-### Set up the app (admin, once, only if asked)
-
-1. Register an app with LinkedIn or X, using the redirect address the dialog shows.
-2. Paste the **Client ID** and **Client Secret** in **Set up app** and save.
-
-For LinkedIn you can optionally add a separate app for personal profiles under **Use a separate app for personal profiles**.
+Clara connects through its own LinkedIn and X apps, so there is nothing to register. If the card says setup is required, the person who runs your Clara has to set the app up first.
 
 ### Connect a company page (admin)
 
@@ -77,13 +70,14 @@ X works the same way: click **Connect organization account**, without the page s
 
 ## Facebook, Instagram and Threads
 
-These use a Meta app that belongs to your organization. Only Pages are supported, not personal Facebook profiles.
+Only Pages are supported, not personal Facebook profiles.
 
 1. An admin opens the card and clicks **Connect**.
-2. Under **Add your Meta app**, enter the app ID and secret (the Threads app ID and secret for Threads). Add the redirect address shown in your Meta app, then click **Save Meta app**.
-3. Click **Log in with Facebook** (or **Log in with Threads**) and, in Facebook's dialog, choose the Pages Clara may use. For Instagram, choose the Pages whose linked Instagram professional accounts Clara may use.
+2. Click **Log in with Facebook** (or **Log in with Threads**) and, in Facebook's dialog, choose the Pages Clara may use. For Instagram, choose the Pages whose linked Instagram professional accounts Clara may use.
 
-Instead of logging in, you can paste a token: the Page ID and **Page access token** for Facebook, and the account ID and **Authorized access token** for Instagram and Threads.
+If the card says setup is required, the person who runs your Clara has to set up the Meta app first.
+
+Instead of logging in, you can paste a token: the **Facebook Page ID** and **Page access token** for Facebook, and the account or profile ID and **Authorized access token** for Instagram and Threads.
 
 Each channel's page lists its accounts. You can **Rename** an account, **Make default** one, or **Remove** it.
 
@@ -97,13 +91,11 @@ To add a second account, click **Add account** on the card's page. The current d
 
 ## Bluesky
 
-Click **Connect** on the Bluesky card, enter your **Bluesky handle or DID** and click **Continue to Bluesky**.
-
-To use an app password instead, open **Advanced: app password**. In Bluesky, go to Settings, Privacy and security, App passwords, and add one called Clara. Enter it with your handle and click **Connect with app password**. Never use your account password.
+Click **Connect** on the Bluesky card, enter your **Bluesky handle or DID** and click **Continue to Bluesky**. Approve Clara on your account's server, and you return to Clara. Clara never asks for your Bluesky password.
 
 ## Pinterest and TikTok
 
-- **Pinterest**: click **Connect** and approve Clara. If a dialog asks first, an admin enters a **Client ID** and **Client Secret**.
+- **Pinterest**: click **Connect** and approve Clara.
 - **TikTok**: click **Connect** and sign in. On the card, **Options** has **Upload to TikTok drafts** and **Read performance stats**. Both are off until you click **Turn on**, which reconnects TikTok to ask for the extra permission. Uploading sends an approved video to the account's TikTok inbox as a draft, and you finish and post it in TikTok. **Review TikTok posts** opens the page where you check each video, choose who can see it and confirm the creator settings before it is posted. See [Review a TikTok video](/docs/publish/tiktok). Until TikTok audits your organization's TikTok app, TikTok limits who can use it and keeps direct posts private.
 
 > **Note:** Every post still needs approval, and each personal profile also needs its owner's consent.

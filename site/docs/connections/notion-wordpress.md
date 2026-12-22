@@ -33,13 +33,42 @@ Clara reads only what you shared with it, as knowledge. If it can't see a page, 
 
 **WordPress (self-hosted)** is for your own server:
 
-1. In WordPress, open **Users**, then **Profile**, then **Application Passwords**. Add one named Clara and copy it now, because WordPress shows it once. Use an Author, Editor or Administrator account.
-2. Open the card, click **Connect**, and enter the **Site address** (for example https://blog.example.com), the **WordPress user** and the **Application password**.
-3. Click **Connect WordPress**. Clara checks the details before saving them.
+1. Open the card, click **Connect** and enter the **Site address** (for example https://blog.example.com).
+2. Click **Continue to WordPress**. Sign in as an Author, Editor or Administrator and approve Clara. WordPress sends you back to Clara.
+
+If your site can't approve Clara this way (it needs https, and some hosts turn it off), open **Use an application password instead**. In WordPress, open **Users**, then **Profile**, then **Application Passwords**, add one named Clara and copy it. Enter the **Site address**, **WordPress user** and **Application password**, then click **Connect with this password**. Clara checks the details before saving them.
 
 Clara can read posts, categories and tags, create drafts, upload images, and publish or update posts. Approval and your autonomy settings decide when it does.
 
 <!-- CLIP: connections/wordpress-self-hosted — Click Connect on WordPress (self-hosted), fill in the demo site address, user and application password, and click Connect WordPress -->
+
+### SEO title, description and focus keyword
+
+Clara writes an article's SEO title, description and focus keyword to Yoast SEO or Rank Math when the site lets it. Neither plugin opens these fields to Clara on its own, so on a self-hosted site add this small plugin. Save it as `wp-content/mu-plugins/clara-seo-fields.php` (a must-use plugin, always on):
+
+```php
+<?php
+/**
+ * Plugin Name: Clara SEO fields
+ * Description: Lets Clara set Yoast SEO and Rank Math titles, descriptions and focus keywords through the REST API.
+ */
+add_action('init', function () {
+    $keys = [
+        '_yoast_wpseo_title', '_yoast_wpseo_metadesc', '_yoast_wpseo_focuskw',
+        'rank_math_title', 'rank_math_description', 'rank_math_focus_keyword',
+    ];
+    foreach ($keys as $key) {
+        register_post_meta('post', $key, [
+            'show_in_rest' => true,
+            'single' => true,
+            'type' => 'string',
+            'auth_callback' => function () { return current_user_can('edit_posts'); },
+        ]);
+    }
+});
+```
+
+Without it, the post is still created or updated, and the article page says the search fields weren't set, so you can set them in WordPress. WordPress.com's free and lower plans don't allow plugins.
 
 ### Use more than one WordPress site
 
@@ -51,7 +80,14 @@ A product's articles go to the site chosen for it. Everything else goes to the d
 
 ## Connect Strapi
 
-Strapi is a content system for websites. Connect it with its base URL and an API token from the **Strapi (CMS)** card. Clara can read and publish content through it.
+Strapi is a content system for websites.
+
+1. In Strapi, open **Settings**, then **API Tokens**, and click **Create new API Token**. Name it Clara, set Token duration to **Unlimited** and Token type to **Custom**.
+2. Under Permissions, tick **find** (to read) and **create** (to publish) for each content type Clara should use. Nothing else is needed.
+3. Open the **Strapi (CMS)** card, click **Connect**, and enter your **Strapi address**, **A collection Clara uses** (its plural API ID, as in /api/articles) and the **API token**.
+4. Click **Connect Strapi**. Clara checks that the token can read that collection.
+
+Clara can read and publish content through it.
 
 > **Note:** If Clara says a site or Notion "needs reconnecting", open the card and click **Reconnect**. See [Connections overview](/docs/connections/overview).
 
